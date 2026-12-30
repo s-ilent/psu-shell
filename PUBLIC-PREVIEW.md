@@ -31,7 +31,7 @@ The shipped INI uses the original resolution table, normal camera FOV, original 
 
 ## Not in this snapshot
 
-Open PRs include character lab materials and tangent/sidecar work (#240/#241/#245/#252), dynamic receiver/self-shadow research (#251), temporal/spatial GTAO (#236/#244/#249), motion blur (#242/#250), HDR output/environment (#246/#231), particle lighting (#205), optical bloom follow-up (#217), replacement renderer reference harness (#254) and other outstanding changes. No promise that these are ready or that every overlapping PR is unique. Native variable-rate simulation (#130) is frozen research, not the integrated HighFPS feature. Wind and full renderer replacement are research, not release features.
+Unmerged follow-on work on character materials, dynamic receiver shadows, temporal and spatial GTAO, motion blur, HDR output, particle lighting, optical bloom and replacement renderer research remains in private development. These planned changes are not part of this public source snapshot. Native variable-rate simulation is separate from the integrated high-refresh rendering feature. Wind and full renderer replacement remain research.
 
 ## Release gate
 

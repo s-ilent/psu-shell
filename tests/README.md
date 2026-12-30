@@ -11,6 +11,6 @@ Run tests from the repository root so relative reference-executable and archive 
 
 Graphics-specific suites stay in `graphics/`, native research verification stays beside its evidence in `research/`, and tool-specific suites stay beside the tool. Do not copy new tests into the repository root.
 
-No proprietary game executables, reference assets, downloaded toolchains, logs or generated test binaries belong in Git. Host, sanitizer, native object, mapped reference, linked build and actual Windows gameplay results are distinct acceptance levels. See [framework contract](../FRAMEWORK.md) and [workstreams](../docs/WORKSTREAMS.md).
+No proprietary game executables, reference assets, downloaded toolchains, logs or generated test binaries belong in Git. Host, sanitizer, native object, mapped reference, linked build and actual Windows gameplay results are distinct acceptance levels. See [framework contract](../FRAMEWORK.md) and [workstreams](../docs/agents/WORKSTREAMS.md).
 
 Historical documentation may show the former root test paths; the harness filenames have not changed, only their location under `tests/`.

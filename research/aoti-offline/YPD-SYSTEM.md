@@ -6,7 +6,7 @@ Scope: original AOTI offline PsuIlluminusOff.exe, SHA-256 97241f5e8a61e1a07da4d9
 
 | Source | Established scope |
 |---|---|
-| [Track B historical ledger](../../docs/track-b/HISTORY.md), sections "Particle draw provenance" and "Particle clock receipt correction" | Native effect clock, attachment and draw dispatch ABI, same-tick provenance, ordinary/replay distinction and transient vertex channels. |
+| [Track B historical ledger](../../docs/agents/track-b/HISTORY.md), sections "Particle draw provenance" and "Particle clock receipt correction" | Native effect clock, attachment and draw dispatch ABI, same-tick provenance, ordinary/replay distinction and transient vertex channels. |
 | [Velocity, depth of field and particle lighting](../../docs/research/particle-lighting-and-velocity.md), especially pass 14 | Persistent particle array, readiness, matrix and update/draw separation; historical findings outside revalidated subset explicitly provisional. |
 | [Particle lighting PR #205](https://github.com/s-ilent/psu-shell-dev/pull/205), sprints 15–18 | Packed/list storage, renderer families, color and additive/subtractive modes, texture resolution, draft collector/receiver. The implementation and gameplay remain unaccepted. |
 | [Xbox 360 screen-effect research PR #208](https://github.com/s-ilent/psu-shell-dev/pull/208) | Separate 2006 console executable: authored YPD parameter effects and post-processing; not the same address space or necessarily the same runtime semantics. |

@@ -57,7 +57,7 @@ unmodeled time remaps and unsupported cubic formats are excluded.
 The tests exercise curve math and a mock material graph, including
 same-time parity, ownership, exact draw bytes and source preservation.
 They do not demonstrate native in-game parity or coverage. See
-[Track B integration](../../docs/track-b/INTEGRATION.md) for current
+[Track B integration](../../docs/agents/track-b/INTEGRATION.md) for current
 implementation and runtime gates.
 
 ## Time-solved scalar cubic (type 0x10)

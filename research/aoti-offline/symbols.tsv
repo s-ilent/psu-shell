@@ -78,7 +78,7 @@ va	kind	label	abi_or_type	evidence
 0x00779E20	function	Vector_Scale	cdecl; dst,src,scalar; EAX=dst	evidence/combat-number-centring.md
 0x00779E40	function	Vector_Subtract	cdecl; dst,left,right	evidence/combat-number-centring.md; modules/dialogue_tail.inc
 0x0075E9B0	function	FramePacer	unknown	profiles/aoti_offline.h; core/timing.inc
-0x00775B43	site	FramePacer_Call	call site	profiles/aoti_offline.h; docs/WORKSTREAMS.md
+0x00775B43	site	FramePacer_Call	call site	profiles/aoti_offline.h; docs/agents/WORKSTREAMS.md
 0x0075FD9D	site	FinalDeviceCreate_Site	COM call context	profiles/aoti_offline.h; features/render_install.inc
 0x00775AB1	site	BeginScene_Site	COM call site	profiles/aoti_offline.h
 0x00775AD2	site	EndScene_Site	COM call site	profiles/aoti_offline.h

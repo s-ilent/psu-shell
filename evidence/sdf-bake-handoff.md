@@ -4,7 +4,7 @@ The maintainer has local original font files or close replicas. Keep them local.
 
 ## Goal
 
-Produce a deterministic offline bake from original typeface outlines (replicas explicitly identified), not SDF reconstruction from the game's 2-bit glyph bitmaps. Work with the local PSU AOTI offline installation, existing font resources and repo. Read AGENTS.md, docs/WORKSTREAMS.md and the SDF prototype at commit 0e3a1f2 (evidence/sdf-font.md, graphics/modules/graphics_font_sdf.inc). The current main 194ca62 integrated live material effects but not the SDF prototype. Do not independently patch the runtime, Track A's layout hooks, or publish source fonts.
+Produce a deterministic offline bake from original typeface outlines (replicas explicitly identified), not SDF reconstruction from the game's 2-bit glyph bitmaps. Work with the local PSU AOTI offline installation, existing font resources and repo. Read AGENTS.md, docs/agents/WORKSTREAMS.md and the SDF prototype at commit 0e3a1f2 (evidence/sdf-font.md, graphics/modules/graphics_font_sdf.inc). The current main 194ca62 integrated live material effects but not the SDF prototype. Do not independently patch the runtime, Track A's layout hooks, or publish source fonts.
 
 ## Native identity and placement
 

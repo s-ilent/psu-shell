@@ -2,11 +2,11 @@
 
 A shared x86 Windows compatibility and enhancement plugin for Phantasy Star Universe. This repository contains the source and development evidence, not game executables or prebuilt releases.
 
-**Public preview preparation:** This branch uses conservative startup settings. See [feature status and release gate](../PUBLIC-PREVIEW.md) before distributing. Experimental options are opt-in; no Windows acceptance is claimed.
+**Development preview:** This repository uses conservative startup settings. See [feature status and release gate](../PUBLIC-PREVIEW.md) before distributing. Experimental options are opt-in; no Windows acceptance is claimed.
 
 ## What is in the integrated build
 
-The current development baseline integrates the shared architecture restructuring on E47; see [the integration receipt](../evidence/g-baseline-integration.md) and [current workstreams](WORKSTREAMS.md). AOTI offline is the primary implementation and validation target.
+The shared architecture supports native hooks, feature configuration and a separate settings app. See the [integration evidence](../evidence/g-baseline-integration.md) for historical validation. AOTI offline is the primary implementation and validation target.
 
 - Resolution and uniform-fit landscape UI scaling, including radar, dialogue and native font paths; reference-axis landscape modes and ordinary offline camera aspect/FOV correction.
 - High-refresh field rendering with native 60 Hz simulation preserved; F9 turbo remains separate.
@@ -35,7 +35,7 @@ For a quick host smoke test: `python3 tests/test_components.py`, `python3 tests/
 
 ## Installation and compatibility
 
-Use a verified package from this release branch, not a mixture of DLLs from different builds. Place its single owned `dinput8.dll` and `psu-fix.ini` beside the game executable. Modern controllers require the matching x86 SDL3 runtime and license at game root. Optional font data and separately reviewed external audio dependencies have their own acceptance and distribution requirements; game assets are not distributed here.
+Use a verified package from this repository, not a mixture of DLLs from different builds. Place its single owned `dinput8.dll` and `psu-fix.ini` beside the game executable. Modern controllers require the matching x86 SDL3 runtime and license at game root. Optional font data and separately reviewed external audio dependencies have their own acceptance and distribution requirements; game assets are not distributed here.
 
 The shipped [preview INI](../psu-fix.ini) defaults unfinished features off, retains native resolution and detail settings, and enables core UI, turbo, modern controller support, forced mesh AF, MSAA and alpha-to-coverage; the runtime still verifies the executable and each native patch. The supplied PSUC (newer than AOTI) has narrow renderer lifecycle/presentation capability only. The normal package leaves online reference builds, unknown layouts and unverified original PSU layouts unadmitted. A separate integration-only compile flag permits checked AOTI online spatial audio and diagnostics; no other online native features are enabled. See [executable admission](../research/executable-admission.md).
 
@@ -57,6 +57,6 @@ Routine diagnostics are written beside `dinput8.dll` to a per-session `psu-fix.l
 | `third_party/` | Pinned external source and notices |
 | `docs/`, `research/`, `evidence/` | Current guidance, recovered native semantics, binary-verifiable records and historical validation |
 
-Start development with [AGENTS.md](../AGENTS.md), [workstreams](WORKSTREAMS.md), and the [framework contract](../FRAMEWORK.md). For native analysis start with [semantic catalog](../research/README.md) and [AOTI offline reference](../research/aoti-offline/README.md). The [renderer design](../graphics/research/RENDERER-DESIGN.md) and [original shader reconstruction](../graphics/research/native-shaders/README.md) are authoritative research inputs.
+Start development with the [framework contract](../FRAMEWORK.md) and [technical documentation](README.md). Internal coordination is in [agent and workstream notes](agents/README.md). For native analysis start with [semantic catalog](../research/README.md) and [AOTI offline reference](../research/aoti-offline/README.md). The [renderer design](../graphics/research/RENDERER-DESIGN.md) and [original shader reconstruction](../graphics/research/native-shaders/README.md) are authoritative research inputs.
 
 The former release-by-release README and historical framework notes remain available in [the history index](HISTORY.md). Do not use historical test counts as evidence for current main.

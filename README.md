@@ -17,6 +17,8 @@ Core settings default conservatively; unfinished features are opt-in. See [featu
 
 ## Documentation
 
+[Documentation index](docs/README.md)
+
 - [Getting started](docs/User/Getting-started.md)
 - [Build from source](docs/User/Building.md)
 - [Settings application](docs/SETTINGS-APP.md)

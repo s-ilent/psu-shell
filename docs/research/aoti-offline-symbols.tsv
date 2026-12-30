@@ -76,41 +76,41 @@ address	kind	analyst_name	abi_or_layout	native_role	confidence	evidence
 0x00D5CFD8	global	Alpha capability	byte	Used by effect eligibility	static	evidence/scene-precision.md
 0x007248B3	callsite	Indexed mesh draw A	COM DrawIndexedPrimitive	Native submission	static	evidence/mesh-filter.md
 0x00724947	callsite	Indexed mesh draw B	COM DrawIndexedPrimitive	Native submission	static	evidence/mesh-filter.md
-0x00544FA0	function	Dynamic actor LOD producer	EDI actor; EBX owner; EAX actor+194; EDX actor+1A0; RET 16	Called at 5355FF	static	docs/track-b/INTEGRATION.md
-0x005355FF	callsite	Dynamic actor producer call	four stack arguments	Targets 544FA0	static	docs/track-b/INTEGRATION.md
-0x00420C01	callsite	Static LOD producer	unknown	Distinct static scene path	static	docs/track-b/INTEGRATION.md
-0x007333F0	function	Baked LOD palette multiply	cdecl	Calls at 549A66 and 549CF0	static	docs/track-b/INTEGRATION.md
-0x007333B0	function	LOD world matrix multiply	unknown	Native translation/basis dependency	static	docs/track-b/INTEGRATION.md
-0x00549C17	instruction	Native LOD animation advance	unknown	Ordinary animation mutation	static	docs/track-b/INTEGRATION.md
-0x00549C72	instruction	LOD hide	unknown	Visibility mutation	static	docs/track-b/INTEGRATION.md
-0x00549C7C	instruction	LOD show	unknown	Visibility mutation	static	docs/track-b/INTEGRATION.md
-0x00727570	function	Direct NN palette A	unknown	Called at 4F47AF	static	docs/track-b/INTEGRATION.md
-0x00726930	function	Direct NN palette B	unknown	Called at 4F47C4	static	docs/track-b/INTEGRATION.md
-0x00728F00	function	Direct NN rigid A	unknown	Called at 4F47E2	static	docs/track-b/INTEGRATION.md
-0x00728850	function	Direct NN rigid B	unknown	Called at 4F47F7	static	docs/track-b/INTEGRATION.md
-0x00722850	function	Motion evaluator	unknown	Call at 4F959B; motion unit EDI	static	docs/track-b/INTEGRATION.md
-0x004FBE80	function	Motion work	unknown	Call at 4F9575	static	docs/track-b/INTEGRATION.md
-0x00722760	function	Motion node	unknown	Four native call boundaries	static	docs/track-b/INTEGRATION.md
-0x00721BB0	function	Hierarchy builder	unknown	Call at 4F5613	static	docs/track-b/INTEGRATION.md
-0x00723620	function	Alternate motion path	unknown	Call at 4F5605	static	docs/track-b/INTEGRATION.md
-0x00721D90	function	Final palette builder	unknown	Calls 4F5689 / 4F6383	static	docs/track-b/INTEGRATION.md
+0x00544FA0	function	Dynamic actor LOD producer	EDI actor; EBX owner; EAX actor+194; EDX actor+1A0; RET 16	Called at 5355FF	static	docs/agents/track-b/INTEGRATION.md
+0x005355FF	callsite	Dynamic actor producer call	four stack arguments	Targets 544FA0	static	docs/agents/track-b/INTEGRATION.md
+0x00420C01	callsite	Static LOD producer	unknown	Distinct static scene path	static	docs/agents/track-b/INTEGRATION.md
+0x007333F0	function	Baked LOD palette multiply	cdecl	Calls at 549A66 and 549CF0	static	docs/agents/track-b/INTEGRATION.md
+0x007333B0	function	LOD world matrix multiply	unknown	Native translation/basis dependency	static	docs/agents/track-b/INTEGRATION.md
+0x00549C17	instruction	Native LOD animation advance	unknown	Ordinary animation mutation	static	docs/agents/track-b/INTEGRATION.md
+0x00549C72	instruction	LOD hide	unknown	Visibility mutation	static	docs/agents/track-b/INTEGRATION.md
+0x00549C7C	instruction	LOD show	unknown	Visibility mutation	static	docs/agents/track-b/INTEGRATION.md
+0x00727570	function	Direct NN palette A	unknown	Called at 4F47AF	static	docs/agents/track-b/INTEGRATION.md
+0x00726930	function	Direct NN palette B	unknown	Called at 4F47C4	static	docs/agents/track-b/INTEGRATION.md
+0x00728F00	function	Direct NN rigid A	unknown	Called at 4F47E2	static	docs/agents/track-b/INTEGRATION.md
+0x00728850	function	Direct NN rigid B	unknown	Called at 4F47F7	static	docs/agents/track-b/INTEGRATION.md
+0x00722850	function	Motion evaluator	unknown	Call at 4F959B; motion unit EDI	static	docs/agents/track-b/INTEGRATION.md
+0x004FBE80	function	Motion work	unknown	Call at 4F9575	static	docs/agents/track-b/INTEGRATION.md
+0x00722760	function	Motion node	unknown	Four native call boundaries	static	docs/agents/track-b/INTEGRATION.md
+0x00721BB0	function	Hierarchy builder	unknown	Call at 4F5613	static	docs/agents/track-b/INTEGRATION.md
+0x00723620	function	Alternate motion path	unknown	Call at 4F5605	static	docs/agents/track-b/INTEGRATION.md
+0x00721D90	function	Final palette builder	unknown	Calls 4F5689 / 4F6383	static	docs/agents/track-b/INTEGRATION.md
 0x004FF098	callsite	Material evaluator call	cdecl caller cleanup; 4 args	Calls 0x72C990 with destination/base/clip/time	static	research/aoti-offline/MATERIALS.md
-0x0072F131	callsite	Stock texture-stage callback	unknown	Targets 72E4B0	static	docs/track-b/INTEGRATION.md
-0x0072E4B0	function	Native texture-stage submission	unknown	32-byte records; UV +8/+C	static	docs/track-b/INTEGRATION.md
-0x0050C5B0	function	Effect update	unknown	Advances state, not replayed	static	docs/track-b/INTEGRATION.md
-0x004A4AA0	function	Effect update path	unknown	Advances state, not replayed	static	docs/track-b/INTEGRATION.md
-0x004A4F10	function	Effect draw wrapper	unknown	Six calls to 7CA350	static	docs/track-b/INTEGRATION.md
-0x007CA350	function	Effect draw dispatch	thiscall ECX effect; ESI emitter; EDI attachment; RET 8	Two stack args attachment/pass	static	docs/track-b/INTEGRATION.md
-0x007CA2F0	function	Effect attachment gate	unknown	Recursive attached-effect test	static	docs/track-b/INTEGRATION.md
-0x007C9D87	instruction	Effect clock advance	unknown	Clock +F8	static	docs/track-b/INTEGRATION.md
-0x004A3A00	function	Particle vertex callback	unknown	Classes 8AD93C/8AD950	static	docs/track-b/INTEGRATION.md
-0x004A3A0E	callsite	Particle vertex submission	primitive 1, source, count	Targets 71DD40	static	docs/track-b/INTEGRATION.md
-0x0071DD40	function	Particle vertex output	unknown	Mode 2 XYZ/color; mode 4 XYZ/color/UV	static	docs/track-b/INTEGRATION.md
-0x00A36598	global	Particle vertex layout mode	u32 observed	Mode selector	static	docs/track-b/INTEGRATION.md
-0x0071E53C	data	Mode-4 jump entry A	jump table entry	Branch for textured vertices	static	docs/track-b/INTEGRATION.md
-0x0071E54C	data	Mode-4 jump entry B	jump table entry	Branch for textured vertices	static	docs/track-b/INTEGRATION.md
-0x0071DF3B	instruction	Mode-4 format branch A	unknown	24-byte layout	static	docs/track-b/INTEGRATION.md
-0x0071E291	instruction	Mode-4 format branch B	unknown	24-byte layout	static	docs/track-b/INTEGRATION.md
+0x0072F131	callsite	Stock texture-stage callback	unknown	Targets 72E4B0	static	docs/agents/track-b/INTEGRATION.md
+0x0072E4B0	function	Native texture-stage submission	unknown	32-byte records; UV +8/+C	static	docs/agents/track-b/INTEGRATION.md
+0x0050C5B0	function	Effect update	unknown	Advances state, not replayed	static	docs/agents/track-b/INTEGRATION.md
+0x004A4AA0	function	Effect update path	unknown	Advances state, not replayed	static	docs/agents/track-b/INTEGRATION.md
+0x004A4F10	function	Effect draw wrapper	unknown	Six calls to 7CA350	static	docs/agents/track-b/INTEGRATION.md
+0x007CA350	function	Effect draw dispatch	thiscall ECX effect; ESI emitter; EDI attachment; RET 8	Two stack args attachment/pass	static	docs/agents/track-b/INTEGRATION.md
+0x007CA2F0	function	Effect attachment gate	unknown	Recursive attached-effect test	static	docs/agents/track-b/INTEGRATION.md
+0x007C9D87	instruction	Effect clock advance	unknown	Clock +F8	static	docs/agents/track-b/INTEGRATION.md
+0x004A3A00	function	Particle vertex callback	unknown	Classes 8AD93C/8AD950	static	docs/agents/track-b/INTEGRATION.md
+0x004A3A0E	callsite	Particle vertex submission	primitive 1, source, count	Targets 71DD40	static	docs/agents/track-b/INTEGRATION.md
+0x0071DD40	function	Particle vertex output	unknown	Mode 2 XYZ/color; mode 4 XYZ/color/UV	static	docs/agents/track-b/INTEGRATION.md
+0x00A36598	global	Particle vertex layout mode	u32 observed	Mode selector	static	docs/agents/track-b/INTEGRATION.md
+0x0071E53C	data	Mode-4 jump entry A	jump table entry	Branch for textured vertices	static	docs/agents/track-b/INTEGRATION.md
+0x0071E54C	data	Mode-4 jump entry B	jump table entry	Branch for textured vertices	static	docs/agents/track-b/INTEGRATION.md
+0x0071DF3B	instruction	Mode-4 format branch A	unknown	24-byte layout	static	docs/agents/track-b/INTEGRATION.md
+0x0071E291	instruction	Mode-4 format branch B	unknown	24-byte layout	static	docs/agents/track-b/INTEGRATION.md
 0x005672A0	function	Native text wrapper	unknown	Calls layout at 5672EA	static	evidence/nested-map-prompts.md
 0x004B8090	function	Text layout	unknown	Copies 64-byte layout block; can recurse	static	evidence/nested-map-prompts.md
 0x005672EA	callsite	Text wrapper inner call	unknown	Targets 4B8090	static	evidence/nested-map-prompts.md
@@ -219,25 +219,25 @@ address	kind	analyst_name	abi_or_layout	native_role	confidence	evidence
 0x00726392	instruction	Native buffer Lock	COM stdcall Lock, RET 20	6 verified instruction bytes; not function entry	static	graphics/profiles/aoti_upload_mirror.inc
 0x007263E2	instruction	Native CPU upload copy tail	REP MOVSD / MOV ECX,EBP / AND ECX,3 / REP MOVSB	9 verified instruction bytes; not function entry	static	graphics/profiles/aoti_upload_mirror.inc
 0x00726415	instruction	Native buffer Unlock	COM stdcall Unlock, RET 4	6 verified instruction bytes; not function entry	static	graphics/profiles/aoti_upload_mirror.inc
-0x007781B0	function	Native joystick enumeration callback	stdcall RET 8	At most two pads; calls 778210	static	docs/track-d/D01.md
-0x00778210	function	Native joystick setup	cdecl index and GUID; caller cleanup 20	Native device creation and format/axis setup	static	docs/track-d/D01.md
+0x007781B0	function	Native joystick enumeration callback	stdcall RET 8	At most two pads; calls 778210	static	docs/agents/track-d/D01.md
+0x00778210	function	Native joystick setup	cdecl index and GUID; caller cleanup 20	Native device creation and format/axis setup	static	docs/agents/track-d/D01.md
 0x00778270	instruction	Native joystick SetDataFormat sequence	COM	Descriptor 86C53C, state 272 bytes	static	features/input_install.inc
 0x0086C53C	data	Native joystick data format	24-byte header	16-byte object records; 164 objects	static	features/input_install.inc
-0x00778460	function	Native axis enumeration callback	stdcall RET 8	GetProperty range before recording GUID/range	static	docs/track-d/D01.md
+0x00778460	function	Native axis enumeration callback	stdcall RET 8	GetProperty range before recording GUID/range	static	docs/agents/track-d/D01.md
 0x007784A7	callsite	Native GetProperty range	COM vtable +14h	DIPROP_RANGE; -1000..1000 initial range	static	features/input_install.inc
 0x00777D22	callsite	Native joystick Poll	COM vtable +64h	Native joystick poll	static	features/input_install.inc
 0x00777D7E	callsite	Native joystick Acquire retry	COM vtable +1Ch	Retry when not acquired	static	features/input_install.inc
 0x00A712F0	global	Native pad count	u32	Maximum two pads	static	features/input_install.inc
-0x00A712F8	data	Native pad record array	0x84-byte stride	Device pointer +2C	static	docs/track-d/D01.md
-0x007C9D50	function	Native effect clock update	thiscall RET 4	Consumes pending increment; may clamp	static	docs/track-b/INTEGRATION.md
-0x004A4BDE	callsite	Native effect clock update call	ECX effect; EBP emitter; one stack arg	Targets 7C9D50	static	docs/track-b/INTEGRATION.md
-0x007CA2C6	instruction	Clear pending effect increment	unknown	Effect+F8 consumed before draw	static	docs/track-b/INTEGRATION.md
-0x0072C990	function	Native material evaluator	unknown	Deep-copies nested records before applying tracks	static	docs/track-b/INTEGRATION.md
-0x0072BB90	function	Native nested material copy	unknown	Copies 80/64/32-byte nested records	static	docs/track-b/INTEGRATION.md
-0x0072C780	function	Native material track application	unknown	40-byte tracks	static	docs/track-b/INTEGRATION.md
-0x004A3880	function	Native particle renderer init A	unknown	Channel-pointer descriptors, not stable particle IDs	static	docs/track-b/INTEGRATION.md
-0x004A3660	function	Native particle renderer init B	unknown	Channel-pointer descriptors, not stable particle IDs	static	docs/track-b/INTEGRATION.md
-0x0071D160	function	Native screen-space vertex path	unknown	XY layout, not XYZ	static	docs/track-b/INTEGRATION.md
+0x00A712F8	data	Native pad record array	0x84-byte stride	Device pointer +2C	static	docs/agents/track-d/D01.md
+0x007C9D50	function	Native effect clock update	thiscall RET 4	Consumes pending increment; may clamp	static	docs/agents/track-b/INTEGRATION.md
+0x004A4BDE	callsite	Native effect clock update call	ECX effect; EBP emitter; one stack arg	Targets 7C9D50	static	docs/agents/track-b/INTEGRATION.md
+0x007CA2C6	instruction	Clear pending effect increment	unknown	Effect+F8 consumed before draw	static	docs/agents/track-b/INTEGRATION.md
+0x0072C990	function	Native material evaluator	unknown	Deep-copies nested records before applying tracks	static	docs/agents/track-b/INTEGRATION.md
+0x0072BB90	function	Native nested material copy	unknown	Copies 80/64/32-byte nested records	static	docs/agents/track-b/INTEGRATION.md
+0x0072C780	function	Native material track application	unknown	40-byte tracks	static	docs/agents/track-b/INTEGRATION.md
+0x004A3880	function	Native particle renderer init A	unknown	Channel-pointer descriptors, not stable particle IDs	static	docs/agents/track-b/INTEGRATION.md
+0x004A3660	function	Native particle renderer init B	unknown	Channel-pointer descriptors, not stable particle IDs	static	docs/agents/track-b/INTEGRATION.md
+0x0071D160	function	Native screen-space vertex path	unknown	XY layout, not XYZ	static	docs/agents/track-b/INTEGRATION.md
 0x0072C3E0	function	Material ApplyUVTrack	cdecl; material pair, track, mapped float time	See research/aoti-offline/MATERIALS.md; native 0x72C926; 0x72C3E0-0x72C614	static	research/aoti-offline/MATERIALS.md
 0x0072BC90	function	Material ApplyRGBTrack	cdecl; material pair, track, mapped float time	See research/aoti-offline/MATERIALS.md; native 0x72C891; 0x72BC90-0x72BDA4	static	research/aoti-offline/MATERIALS.md
 0x0072BDE0	function	Material ApplyAlphaTrack	cdecl; material pair, track, mapped float time	See research/aoti-offline/MATERIALS.md; native 0x72C8A7; 0x72BDE0-0x72BE67	static	research/aoti-offline/MATERIALS.md

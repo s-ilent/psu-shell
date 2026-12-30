@@ -554,7 +554,7 @@ full 28-wrapper suite, combined mapped plan and Windows parity remain
 pending; git clone cannot resolve github.com in this runtime. Native
 reference binary is available locally and matches the pinned SHA.
 
-The new material research is indexed in [the native map](../../research/aoti-offline/MATERIALS.md). The 51-byte scalar dispatch table signature was corrected after comparing the committed profile with the PE (an extra 0x04 had slipped into the original copied array). The 12 new direct call edges were checked against the original rel32 operands. The complete map verifier and shared DLL remain pending.
+The new material research is indexed in [the native map](../../../research/aoti-offline/MATERIALS.md). The 51-byte scalar dispatch table signature was corrected after comparing the committed profile with the PE (an extra 0x04 had slipped into the original copied array). The 12 new direct call edges were checked against the original rel32 operands. The complete map verifier and shared DLL remain pending.
 
 ### Time-solved scalar UV curves
 
@@ -789,7 +789,7 @@ The shared log sink previously opened, appended and closed psu-ui-trace.log for 
 
 E35 integrated #76 through 39fb1c8, including all model/clock/actor history lookups, full 65,536 mixed and 1,152 HighFPS mapped plans and five x86 targets. The outstanding log batching is reconciled with E35's formatted core/log.inc without reverting its appenders. Reran 1,005 ASan/UBSan log batches and focused x86 import inspection (only six existing Win32 imports) against the exact new sink blob.
 
-Pinned AOTI offline executable, 6 native body hashes, 56 ordered bucket calls, 7 direct calls and 13 COM call receipts pass; see [HIGHFPS-REPLAY-PASSES.md](../../research/aoti-offline/HIGHFPS-REPLAY-PASSES.md). Bucket 2 is embedded in a conditional shadow setup/dispatch/composite transaction, including clear of color/depth, 1024-square viewport, device/COM restoration and camera restore. Skipping the bucket alone destroys its contents; skipping the whole transaction is not established safe. Preserve both complete native traversals and shared graphics post owner. No reuse of stale depth/normal/AO, predicted casters or UI. No new patch sites.
+Pinned AOTI offline executable, 6 native body hashes, 56 ordered bucket calls, 7 direct calls and 13 COM call receipts pass; see [HIGHFPS-REPLAY-PASSES.md](../../../research/aoti-offline/HIGHFPS-REPLAY-PASSES.md). Bucket 2 is embedded in a conditional shadow setup/dispatch/composite transaction, including clear of color/depth, 1024-square viewport, device/COM restoration and camera restore. Skipping the bucket alone destroys its contents; skipping the whole transaction is not established safe. Preserve both complete native traversals and shared graphics post owner. No reuse of stale depth/normal/AO, predicted casters or UI. No new patch sites.
 
 Unarmed group hook now bypasses register/FPU observer save/restore, executing the exact signed EDI compare and original fall/taken branch. Active path unchanged, including thread guard, camera lease, LOD lifecycle and group provenance; deliberately excludes unarmed no-op group entries from developer hook attribution. Focused i686 clang-cl /WX object inspection verified both branch pairs relocate to the original fall/taken addresses, one active callback ID 20, balanced flags/registers/FPU, zero inactive calls. Full verifier updated, not rerun on whole proxy here.
 

@@ -1,23 +1,27 @@
-# Documentation map
+# PSU Shell documentation
 
-Use the root [README](../README.md), [framework contract](../FRAMEWORK.md) and [workstreams](WORKSTREAMS.md) as current development guidance. [AGENTS.md](../AGENTS.md) defines contribution boundaries. The latest integrated receipt at this revision is [E37](../evidence/e37-integration.md).
+PSU Shell is a Windows x86 compatibility and enhancement plugin for Phantasy Star Universe: Ambition of the Illuminus.
 
-## Current subsystem entry points
+## Using PSU Shell
 
-| Area | Starting point |
-|---|---|
-| UI and original engine | [Native semantic catalog](research/README.md), [offline native reference](../research/aoti-offline/README.md) |
-| High FPS | [Track B status](track-b/INTEGRATION.md) |
-| Graphics | [Renderer design](../graphics/research/RENDERER-DESIGN.md), [quality extension receipts](track-c/NATIVE-QUALITY.md) |
-| Controllers | [Track D index](track-d/README.md) |
-| Compatibility | [Executable admission](research/executable-admission.md), [cross-build evidence](../research/compatibility/README.md) |
-| Diagnostics | [Debug workspace](DEBUG-WORKSPACE.md) |
-| Audio | [H11 persistent positioning](track-h/H11.md), [E36](../evidence/e36-integration.md) |
-| Settings | [Settings App](SETTINGS-APP.md), [Track I index](track-i/README.md) |
-| Code quality | [Track G tooling](../quality/README.md) |
+- [Getting started](User/Getting-started.md): installing the plugin, configuration, and uninstalling.
+- [Settings App](SETTINGS-APP.md): configurable display, input and graphics options.
+- [Build from source](User/Building.md): compiler requirements and build commands.
+- [Feature and compatibility status](../PUBLIC-PREVIEW.md): what's available in the development preview and what remains untested.
+- [Third-party notices and reference inputs](Third-party-and-reference-inputs.md): libraries and optional data required locally.
 
-## History and evidence
+## Developing PSU Shell
 
-[HISTORY.md](HISTORY.md) links superseded root guidance at an immutable revision. Per-track dated notes live in their own directories; `evidence/` records combined integration and feature verification. `research/` and `docs/research/` contain native binary-verifiable and semantic research, respectively. These are not interchangeable with current implementation instructions.
+- [Development overview](DEVELOPMENT-OVERVIEW.md): architecture, build and repository map.
+- [Framework contract](../FRAMEWORK.md): native ABI, patch planning, lifecycle and compatibility boundaries.
+- [Developer workspace](DEBUG-WORKSPACE.md) and [debug socket](DEBUG-SOCKET.md): diagnostic tools.
+- [Code quality](../quality/README.md) and [tests](../tests/README.md): reproducible verification.
+- [Agent and workstream notes](agents/README.md): internal coordination, implementation receipts and release handoffs.
 
-Keep test counts, binary identities and unresolved observations attached to the revision and fixture that produced them. Move obsolete guidance into history rather than appending conflicting instructions to current entry points. Preserve unique research and original shader identities, even when two records have identical bytes.
+## Research and history
+
+- [Native semantic catalog](research/README.md) and [AOTI Offline binary reference](../research/aoti-offline/README.md).
+- [Renderer design](../graphics/research/RENDERER-DESIGN.md), [shader reference](../graphics/research/native-shaders/README.md), [executable admission](research/executable-admission.md) and [cross-build evidence](../research/compatibility/README.md).
+- [Validation evidence](../evidence/README.md) and [historical index](HISTORY.md). Historical records describe their own version and environment, not the latest source preview.
+
+The source repository does not contain game executables or original game data.

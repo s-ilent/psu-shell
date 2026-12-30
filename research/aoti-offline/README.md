@@ -67,7 +67,7 @@ The generator retains raw MSVC type names, type descriptors, complete-object loc
 
 ## Cross-track starting points
 
-- Track B: [native scheduler, motion, palette and draw research](../../docs/track-b/INTEGRATION.md); migrate its native facts into dedicated timing/animation pages as those systems are revisited.
+- Track B: [native scheduler, motion, palette and draw research](../../docs/agents/track-b/INTEGRATION.md); migrate its native facts into dedicated timing/animation pages as those systems are revisited.
 - Track C: [renderer notes](../../graphics/research/renderer-notes.md), [renderer anchors](../../graphics/research/native-renderer-anchors.json), [shader manager](../../graphics/research/shader-manager-table.json), [skin palette](../../graphics/research/skin-palette-anchors.json), and [graphics port](../../evidence/graphics-port.md). Shader names and shader assembly are distinct from CPU functions; preserve the distinction.
 - Track D/E: [native joystick research](INPUT.md), [shared framework](../../FRAMEWORK.md), profile, and native render/input ABI verification scripts. Physical presentation, UI and simulation remain separate domains.
 

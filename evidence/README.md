@@ -15,14 +15,14 @@ Earlier integration records: [E36](e36-integration.md), [E35](e35-integration.md
 | Native patch ownership | [Combined patch claims](patch-claims-aoti-offline-all.csv), [base UI claims](patch-claims-aoti-offline.csv), subsystem claim tables |
 | UI | [Coverage reports](coverage/README.md), [UI affine policy](ui-affine.md), [arbitrary aspect](ui-arbitrary-aspect.md), [large map projection](large-map-projection.md) |
 | Graphics | [Graphics port](graphics-port.md), [GTAO performance audit](gtao-performance-audit.md), [E36 GTAO notes](gtao-performance-e36.md), [transparency continuity](transparency-depth-continuity.md), [SDF activation](sdf-runtime-activation.md) |
-| Timing | [Timing profile](timing-aoti-offline.json), [CSD sampling](csd-trace-sampling.md), [Track B](../docs/track-b/INTEGRATION.md) |
+| Timing | [Timing profile](timing-aoti-offline.json), [CSD sampling](csd-trace-sampling.md), [Track B](../docs/agents/track-b/INTEGRATION.md) |
 | Input | [Controller fusion](controller-fusion-d23.md), [E26 integration](controller-integration-e26.md), [input receipts](input-aoti-offline.json) |
 | Native reference | [Original engine research](../research/aoti-offline/README.md), [semantic catalog](../docs/research/README.md) |
 | Older release verification | [Versioned receipts](historical/README.md) |
 
 Feature evidence is intentionally kept at its existing stable paths: native catalogs, tests and prior PRs refer to it. Do not move or delete a unique receipt without checking consumers. Preserve exact old claims and provenance. Keep raw captures, game binaries/assets and generated test outputs outside Git.
 
-For current development instructions see [README](../README.md), [FRAMEWORK](../FRAMEWORK.md) and [workstreams](../docs/WORKSTREAMS.md). Add dated integration receipts as main advances; avoid rewriting old validation counts.
+For current development instructions see [README](../README.md), [FRAMEWORK](../FRAMEWORK.md) and [workstreams](../docs/agents/WORKSTREAMS.md). Add dated integration receipts as main advances; avoid rewriting old validation counts.
 
 [E45](e45-integration.md) integrates the live scene-camera FOV control with E44's existing runtime fixes.
 

@@ -1,4 +1,4 @@
-> Historical implementation and validation receipts. Current test defaults are in [psu-fix.ini](../../psu-fix.ini); current combined acceptance is in [E36](../../evidence/e36-integration.md). Do not interpret early stock-default or pending-integration statements as current main status.
+> Historical implementation and validation receipts. Current test defaults are in [psu-fix.ini](../../../psu-fix.ini); current combined acceptance is in [E36](../../../evidence/e36-integration.md). Do not interpret early stock-default or pending-integration statements as current main status.
 
 # Experimental native quality extension
 

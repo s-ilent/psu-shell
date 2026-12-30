@@ -1,6 +1,6 @@
 # Track C — Velocity shaders, depth of field and particle lighting
 
-2026-12-15. Consolidation of the targeted motion-vector / particle-lighting investigation (passes 1–13) and maintainer feedback. See [established renderer design](../../graphics/research/RENDERER-DESIGN.md), [native research index](README.md), [native shader archive](../../graphics/research/native-shaders/README.md), [Track B integration](../track-b/INTEGRATION.md) and [Track C #3](https://github.com/s-ilent/psu-shell-dev/issues/3).
+2026-12-15. Consolidation of the targeted motion-vector / particle-lighting investigation (passes 1–13) and maintainer feedback. See [established renderer design](../../graphics/research/RENDERER-DESIGN.md), [native research index](README.md), [native shader archive](../../graphics/research/native-shaders/README.md), [Track B integration](../agents/track-b/INTEGRATION.md) and [Track C #3](https://github.com/s-ilent/psu-shell-dev/issues/3).
 
 ## Evidence scope
 

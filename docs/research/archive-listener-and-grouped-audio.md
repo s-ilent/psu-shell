@@ -29,10 +29,10 @@ H24 retained the earlier Track F decoder and request-publication evidence for PS
 
 | Original document | Blob SHA |
 |---|---|
-| [H19.md](../../docs/track-h/H19.md) | `9aaac2730b6a5e2a12f43569d119033ee8c51f1d` |
-| [H21.md](../../docs/track-h/H21.md) | `657fbe8f48307fea398d8c31d1c4adc1323dedd7` |
-| [H23.md](../../docs/track-h/H23.md) | `f0b606fc58fb06a4c4ff2f61a1692ea503856a3d` |
-| [H27.md](../../docs/track-h/H27.md) | `b2c7f340b525ff48418ab85e803b27b07e24b9c0` |
-| [H24.md](../../docs/track-h/H24.md) | `6d0204c3e472660877fbe3fe63d91bbc02a14f29` |
+| [H19.md](../agents/track-h/H19.md) | `9aaac2730b6a5e2a12f43569d119033ee8c51f1d` |
+| [H21.md](../agents/track-h/H21.md) | `657fbe8f48307fea398d8c31d1c4adc1323dedd7` |
+| [H23.md](../agents/track-h/H23.md) | `f0b606fc58fb06a4c4ff2f61a1692ea503856a3d` |
+| [H27.md](../agents/track-h/H27.md) | `b2c7f340b525ff48418ab85e803b27b07e24b9c0` |
+| [H24.md](../agents/track-h/H24.md) | `6d0204c3e472660877fbe3fe63d91bbc02a14f29` |
 
 H19 includes H20; H21, H23 and H27 preserve the opt-in historical test gates and negative acceptance boundaries. The actual matrix path's use in ordinary gameplay, audible localization, real backend and PSUC runtime were not established. H22/H26/H28–H30 are backend deployment/GUI integration work and remain in their source branches; not copied because they are not new native game-system findings. No fresh Windows or host integration tests, no raw assets, no patch or feature changes.

@@ -31,9 +31,9 @@ LOCAL_DIRS = {
 }
 ACTIVE_GUIDES = (
     "README.md", "AGENTS.md", "FRAMEWORK.md", "docs/README.md",
-    "docs/WORKSTREAMS.md", "docs/SETTINGS-APP.md", "docs/DEBUG-WORKSPACE.md",
-    "docs/HISTORY.md", "docs/track-b/INTEGRATION.md", "docs/track-d/README.md",
-    "docs/track-i/README.md", "tests/README.md", "tools/README.md",
+    "docs/agents/WORKSTREAMS.md", "docs/agents/README.md", "docs/agents/AGENT-GUIDE.md", "docs/agents/RELEASE-CHECKLIST.md", "docs/SETTINGS-APP.md", "docs/DEBUG-WORKSPACE.md",
+    "docs/HISTORY.md", "docs/agents/track-b/INTEGRATION.md", "docs/agents/track-d/README.md",
+    "docs/agents/track-i/README.md", "tests/README.md", "tools/README.md",
     "quality/README.md", "evidence/README.md",
 )
 LINK = re.compile(r"\]\(\s*(?:<([^>\n]+)>|([^)\s]+))")

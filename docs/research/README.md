@@ -1,6 +1,6 @@
 # Native game research
 
-This directory is the durable native-engine research record. It describes the game independently of the injection DLL. This is a maintained reference to the original engine; individual observations identify their source and executable profile. For current plugin behavior use the [framework contract](../../FRAMEWORK.md), [workstreams](../WORKSTREAMS.md) and applicable source, not historical capture reports.
+This directory is the durable native-engine research record. It describes the game independently of the injection DLL. This is a maintained reference to the original engine; individual observations identify their source and executable profile. For current plugin behavior use the [framework contract](../../FRAMEWORK.md), [workstreams](../agents/WORKSTREAMS.md) and applicable source, not historical capture reports.
 
 ## Profiles
 
