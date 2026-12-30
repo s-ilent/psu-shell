@@ -1,0 +1,9 @@
+# Multiscale DoF and workspace integration
+
+This branch extends the existing live DoF branch. Classic and small enhanced radii (<8 reference pixels) retain their previous pass count. For wider enhanced radii, independently filter half-resolution preparation at half the requested aperture radius and its quarter-resolution reduction at full radius. Interpolate confidence-premultiplied outputs using the normalized native depth ramp (smoothstep .35.. .9), then retain native cubic opacity. This is approximate far-field multiscale filtering, not exact photographic CoC. The quarter stage adds three draws and the final composite adds one texture read; extra quarter-sized MRTs add temporary storage. At default radius 12, half-scale filtering may be oversampled; benchmark before changing tap counts. No measured speedup claimed.
+
+Colour targets use the shared workspace from PR #234 in the Sprint 1 integration candidate; INTZ remains DoF-owned. The graphics lifecycle alone retires the workspace. Lease all colour targets before changing native bindings; return only after restore. Failed restore quarantines workspace. No change to native activation, depth backend, or final RGB-only blend.
+
+The mock and plan tests cover seven-pass graphs, quarter dimensions, per-stage radius and cache reuse. Native compilation, runtime activation, GPU shader compilation and visual/temporal comparison remain required.
+
+Bloom now executes independently after DoF and before UI at the candidate ordered boundary. Enhanced DoF uses signed FP16; legacy bloom uses UNORM, while optional optical bloom uses FP16. Only exact matching idle targets can be reused. Classic DoF may reuse matching UNORM bloom targets. Actual cross-effect savings depend on format and dimensions. The exact-source multiscale planner passed 15 plan and lifecycle/capability/size cases under ASan/UBSan; this does not establish runtime GPU correctness.

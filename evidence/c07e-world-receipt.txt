@@ -1,0 +1,9 @@
+PASS world geometry 1 1 1 0.75 max=0
+world src/world_old.hlsl RGBA 0 0 0 0
+PASS world legacy unexpected discard 0 0 0 0 max=0
+world src/world_vector.hlsl RGBA 0.21000002 0.14000002 0.070000008 0.75
+PASS world vector gate disabled 0.21 0.14 0.07 0.75 max=2.980232e-08
+PASS world vector alpha reject 0 0 0 0 max=0
+PASS world vector opaque admit 0.21 0.14 0.07 1 max=2.980232e-08
+PASS world vector edge gate interior 0.21 0.14 0.07 0.75 max=2.980232e-08
+PASS world vector neutral discard 0 0 0 0 max=0

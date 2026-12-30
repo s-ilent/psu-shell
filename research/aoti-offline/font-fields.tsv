@@ -1,0 +1,29 @@
+owner	base_or_vtable	offset	type	meaning	evidence
+TFontBoardManager	0x8AEEEC	0x04	i32	board count	0x4B6998; 0x4B66D5
+TFontBoardManager	0x8AEEEC	0x08	i16	board width	0x4B699B; 0x4B66F7
+TFontBoardManager	0x8AEEEC	0x0A	i16	board height	0x4B69B2; 0x4B6709
+TFontBoardManager	0x8AEEEC	0x11C	u32	source stride flags	0x4B663D; 0x4B6717
+TFontBoardManager	0x8AEEEC	0x128	pointer[4]	locked page memory	0x4B68F7; 0x4B66DE
+TFontBoardManager	0x8AEEEC	0x139	u8	lock state byte	0x4B68FE; 0x4B6947
+TFontSeekManager	complete object	0x19A	i16	cache columns	0x4B7F2D; 0x4B8FE3
+TFontSeekManager	complete object	0x19C	i16	cache divisor	0x4B7F34; 0x4B8FEA
+TFontSeekManager	complete object	0x1A0	u32	slots per board	0x4B7F3B; 0x4B8FD7
+TFontSeekManager	complete object	0x1A4	u8[4]	dirty board flags	0x4B90C8; 0x4B90DF
+TFontSeekManager	complete object	0x1A8	record[576]	cache records stride 12	0x4B7F8E; 0x4B9112
+TFontSeekManager	complete object	0x1EEC	i32	source row dimension selector	0x4B7F10; 0x4B9090
+TFontSeekManager	complete object	0x39F0	i32	cache group count	0x4B7FAB; 0x4B8E59
+TFontSeekManager	complete object	0x39F4	u32[576]	cache generation ages	0x4B7FBF; 0x4B8EAE
+TFontSeekManager	complete object	0x42F4	u32	current generation	0x4B7FB5; 0x4B8EA5
+Font cache record	manager+0x1A8 + i*12	0x00	u16	character key	0x4B9118
+Font cache record	manager+0x1A8 + i*12	0x02	u8	raw width metric	0x4B9112
+Font cache record	manager+0x1A8 + i*12	0x04	u32	mode	0x4B911F
+Font display subobject	manager+0x13C	0x20	pointer[4]	list heads	0x4B6FC2; 0x4B7150
+Font display subobject	manager+0x13C	0x30	pointer[4]	list tails	0x4B6FD0; 0x4B7153
+Font display subobject	manager+0x13C	0x54	pointer	next glyph pool slot	0x4B6F1F; 0x4B6F2A
+Font display subobject	manager+0x13C	0x58	u32	glyph count maximum 2000	0x4B6F10; 0x4B6F38
+Deferred glyph	pool stride 0x3C	0x10	pointer	next glyph	0x4B6FB7; 0x4B6FD6
+Deferred glyph	pool stride 0x3C	0x34	u16	native key	0x4B6F46; 0x4B7201
+Deferred glyph	pool stride 0x3C	0x36	u16	draw filter	0x4B6FBE; 0x4B71E8
+Deferred glyph	pool stride 0x3C	0x38	u8	page-local slot	0x4B6F4E; 0x4B71F8
+Deferred glyph	pool stride 0x3C	0x39	u8	flags	0x4B6F85; 0x4B7216
+Deferred glyph	pool stride 0x3C	0x3A	u8	flags	0x4B6F8C

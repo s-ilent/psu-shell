@@ -1,0 +1,19 @@
+{
+  "disassembly_byte_checks": 4653,
+  "unique_instruction_addresses": 4557,
+  "direct_branch_checks": 25,
+  "curve_cases": 10000,
+  "curve_max_abs_error": 2.842170943040401e-14,
+  "glare_weight_cases": 10080,
+  "constants": {
+    "0x820009f0": 0.5,
+    "0x820009fc": 1.0,
+    "0x82006640": 255.0,
+    "0x82012a00": 1.2000000476837158,
+    "0x82012a04": 2.200000047683716,
+    "0x8200a268": 0.20000000298023224,
+    "0x82029ae8": 3.0,
+    "0x82012940": 0.8999999761581421
+  },
+  "limits": "Static source/branch checks and real-number arithmetic tests only; no GPU, Xenos floating-point bit equivalence, or game execution."
+}

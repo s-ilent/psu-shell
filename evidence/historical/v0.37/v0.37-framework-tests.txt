@@ -1,0 +1,15 @@
+config, verification, overlap, stale bytes, page split and rollback PASS
+features=0 planned=0, verified=0
+features=2 planned=374, verified=801
+features=4 planned=1, verified=2
+features=6 planned=375, verified=803
+v0.36 byte-for-byte patched image parity, 375 writes PASS
+full enabled/disabled/rollback/late signature failure PASS
+config, verification, overlap, stale bytes, page split and rollback PASS
+features=0 planned=0, verified=0
+features=2 planned=374, verified=801
+features=4 planned=1, verified=2
+features=6 planned=375, verified=803
+v0.36 byte-for-byte patched image parity, 375 writes PASS
+full enabled/disabled/rollback/late signature failure PASS
+375 claims; 0 overlaps

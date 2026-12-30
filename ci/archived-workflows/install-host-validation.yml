@@ -1,0 +1,21 @@
+name: Install host validation
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  host-install:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-2022]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Gate orchestration
+        run: python quality/test_install_gate.py
+      - name: Installer and synthetic profile fixtures (not a release gate)
+        run: python quality/verify_install_plan.py --host-only

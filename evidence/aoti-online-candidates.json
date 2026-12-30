@@ -1,0 +1,202 @@
+{
+  "file": "PsuIlluminus.exe",
+  "sha256": "7d6c807c90e3b5bb643f008a68f3de32c6f4e42d5bb51ba262ee86722e9fa1cd",
+  "image_base": "0x400000",
+  "image_size": "0x8be000",
+  "timestamp": "0x4920ec95",
+  "sections": [
+    {
+      "name": "",
+      "rva": "0x1000",
+      "virtual_size": "0x43c000",
+      "file_size": "0x43c000",
+      "flags": "0xc0000040",
+      "sha256": "20499f9af06fd4efe4e2b9acc3b73f4514864843ca7338009a49348a1b94df63"
+    },
+    {
+      "name": "",
+      "rva": "0x43d000",
+      "virtual_size": "0x2000",
+      "file_size": "0x2000",
+      "flags": "0xc0000040",
+      "sha256": "c0cfc53016f6da2a113fe2221fb425fbabee6f1462be0db26f2a5c5c13521354"
+    },
+    {
+      "name": "",
+      "rva": "0x43f000",
+      "virtual_size": "0xda000",
+      "file_size": "0xda000",
+      "flags": "0xc0000040",
+      "sha256": "38ab9eb4f7f9c0082ec6c906ea1b0511dbbd6e39d003a346b40c705c5c045529"
+    },
+    {
+      "name": "",
+      "rva": "0x519000",
+      "virtual_size": "0x38b000",
+      "file_size": "0x38b000",
+      "flags": "0xc0000040",
+      "sha256": "e944b8c198b2df0a4230b8b6a3c7b7d71f22daaedc5512144d5028ca4842d9df"
+    },
+    {
+      "name": ".rsrc",
+      "rva": "0x8a4000",
+      "virtual_size": "0x2000",
+      "file_size": "0x2000",
+      "flags": "0xc0000040",
+      "sha256": "3a6735ddbc605f60c6bac0fac0681470c87db77aa2768c77cc540504608dec58"
+    },
+    {
+      "name": ".data",
+      "rva": "0x8a6000",
+      "virtual_size": "0x13000",
+      "file_size": "0x13000",
+      "flags": "0xc0000040",
+      "sha256": "77a94b13d69eedce4c37cdf714bcb440a6291d76d051dfff90fe13bbf32ada2a"
+    },
+    {
+      "name": ".adata",
+      "rva": "0x8b9000",
+      "virtual_size": "0x1000",
+      "file_size": "0x1000",
+      "flags": "0xc0000040",
+      "sha256": "ad7facb2586fc6e966c004d7d1d16b024f5805ff7cb47c7a85dabd8b48892ca7"
+    },
+    {
+      "name": ".tls",
+      "rva": "0x8ba000",
+      "virtual_size": "0x2000",
+      "file_size": "0x2000",
+      "flags": "0xe00000e0",
+      "sha256": "ff8034ed5c0c950bee595947fd24aad6cdbdcd4a36dd8807797b1069fc743121"
+    },
+    {
+      "name": ".mackt",
+      "rva": "0x8bc000",
+      "virtual_size": "0x2000",
+      "file_size": "0x2000",
+      "flags": "0xe0000060",
+      "sha256": "9bb882bc937cb2bfa4bf3c158c5b3b8228ee5d8af7ff8d69c42e2e76df75a829"
+    }
+  ],
+  "reference": "97241f5e8a61e1a07da4d9269f393b98b06c22ffc5ca44297a3e34949e016f32",
+  "function_candidates": {
+    "SCREEN_SIZE_GETTER": {
+      "reference": "0x761150",
+      "pattern": "two absolute globals masked",
+      "matches": []
+    },
+    "SCREEN_SIZE_WRAPPER": {
+      "reference": "0x753bd0",
+      "pattern": "32 exact bytes",
+      "matches": []
+    },
+    "SAFE_AREA_OFFSET": {
+      "reference": "0x5645c0",
+      "pattern": "32 exact bytes",
+      "matches": []
+    },
+    "CSD_SET_CANVAS": {
+      "reference": "0x785580",
+      "pattern": "32 exact bytes",
+      "matches": []
+    },
+    "CSD_UPDATE": {
+      "reference": "0x493660",
+      "pattern": "32 exact bytes",
+      "matches": []
+    },
+    "CSD_DRAW_PROJECT": {
+      "reference": "0x784170",
+      "pattern": "32 exact bytes",
+      "matches": []
+    },
+    "DRAW_2D_VERTICES": {
+      "reference": "0x71d160",
+      "pattern": "32 exact bytes",
+      "matches": []
+    },
+    "TEXT_WRAPPER": {
+      "reference": "0x5672a0",
+      "pattern": "32 exact bytes",
+      "matches": []
+    },
+    "TEXT_LAYOUT": {
+      "reference": "0x4b8090",
+      "pattern": "32 exact bytes",
+      "matches": []
+    },
+    "FONT_ENQUEUE": {
+      "reference": "0x4b6f10",
+      "pattern": "32 exact bytes",
+      "matches": []
+    },
+    "ICON_ENQUEUE": {
+      "reference": "0x5c0b60",
+      "pattern": "32 exact bytes",
+      "matches": []
+    },
+    "CSD_FIND_ELEMENT": {
+      "reference": "0x782420",
+      "pattern": "32 exact bytes",
+      "matches": []
+    },
+    "BUBBLE_DRAW_FUNCTION": {
+      "reference": "0x584d60",
+      "pattern": "32 exact bytes",
+      "matches": []
+    }
+  },
+  "rtti_name_candidates": {
+    "TWindowCore": [
+      "0x99a2c0"
+    ],
+    "TWindowCSD": [
+      "0x99a4f4"
+    ],
+    "TWindowScreen": [
+      "0x99a5ac"
+    ],
+    "TSaveWindow": [
+      "0x99b77c"
+    ],
+    "TWindowTitle": [
+      "0x99aa30"
+    ],
+    "TFukidasiBase": [
+      "0x99aaa4"
+    ],
+    "TFukidasiNormal": [
+      "0x99aafc"
+    ],
+    "TQuestUnitTelop": [
+      "0x99cddc"
+    ],
+    "TRadarMap": [
+      "0x99af94"
+    ],
+    "TRadarMapCompass": [
+      "0x99afd0"
+    ],
+    "TRadarMapFrame": [
+      "0x99aff0"
+    ],
+    "TRadarMapMaskDisplayer": [
+      "0x99b9e0"
+    ]
+  },
+  "rtti_vtable_candidates": {
+    "TWindowCore": [],
+    "TWindowCSD": [],
+    "TWindowScreen": [],
+    "TSaveWindow": [],
+    "TWindowTitle": [],
+    "TFukidasiBase": [],
+    "TFukidasiNormal": [],
+    "TQuestUnitTelop": [],
+    "TRadarMap": [],
+    "TRadarMapCompass": [],
+    "TRadarMapFrame": [],
+    "TRadarMapMaskDisplayer": []
+  },
+  "warning": "Candidate addresses only. No compatibility claim; verify ABI, stack layouts, callers, vtables and object offsets independently."
+}

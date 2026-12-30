@@ -1,0 +1,5 @@
+PE32 x86 DLL, native entry RVA 0xC6EF0; single undecorated export DirectInput8Create at RVA 0x1000 PASS
+Windows system imports only: user32.dll, kernel32.dll, api-ms-win-crt-convert-l1-1-0.dll, api-ms-win-crt-heap-l1-1-0.dll, api-ms-win-crt-math-l1-1-0.dll, api-ms-win-crt-private-l1-1-0.dll, api-ms-win-crt-runtime-l1-1-0.dll, api-ms-win-crt-stdio-l1-1-0.dll, api-ms-win-crt-string-l1-1-0.dll, api-ms-win-crt-time-l1-1-0.dll, api-ms-win-crt-utility-l1-1-0.dll, shell32.dll
+DX9 backend and actual panel markers, relocation directory PASS
+1340928 bytes; SHA-256 db448d68c34c88dd0c690d1a861d8c1c887b33b3bcd801ba4729ad8e876fb7da
+SUCCESS: cross-built ImGui-enabled x86 dinput8.dll

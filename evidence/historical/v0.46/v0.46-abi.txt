@@ -1,0 +1,17 @@
+create: stdcall stack cleanup 28 bytes (1 return paths) PASS
+begin: stdcall stack cleanup 4 bytes (1 return paths) PASS
+end: stdcall stack cleanup 4 bytes (1 return paths) PASS
+present: stdcall stack cleanup 20 bytes (1 return paths) PASS
+reset: stdcall stack cleanup 8 bytes (1 return paths) PASS
+release: stdcall stack cleanup 4 bytes (1 return paths) PASS
+factory: stdcall stack cleanup 20 bytes (1 return paths) PASS
+factory_release: stdcall stack cleanup 4 bytes (1 return paths) PASS
+mouse_create: stdcall stack cleanup 16 bytes (1 return paths) PASS
+keyboard_create: stdcall stack cleanup 16 bytes (1 return paths) PASS
+joystick_create: stdcall stack cleanup 16 bytes (1 return paths) PASS
+enum: stdcall stack cleanup 20 bytes (1 return paths) PASS
+mouse_state: stdcall stack cleanup 12 bytes (1 return paths) PASS
+joystick_state: stdcall stack cleanup 12 bytes (1 return paths) PASS
+mouse_release: stdcall stack cleanup 4 bytes (1 return paths) PASS
+keyboard_release: stdcall stack cleanup 4 bytes (1 return paths) PASS
+joystick_release: stdcall stack cleanup 4 bytes (1 return paths) PASS

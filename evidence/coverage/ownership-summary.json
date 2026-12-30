@@ -1,0 +1,15 @@
+{
+  "static_groups": 815,
+  "static_ownership": {
+    "unresolved": 454,
+    "candidate: 2 caller edges": 29,
+    "candidate: 0 caller edges": 188,
+    "candidate: 1 caller edges": 144
+  },
+  "runtime_flagged_groups": 8,
+  "runtime_ownership": {
+    "candidate: 0 caller edges": 7,
+    "candidate: 1 caller edges": 1
+  },
+  "warning": "Heuristic function boundaries (alignment/padding, decoded call targets and RTTI method candidates); direct or reverse-call proximity is not proof of ownership. Shared/inherited methods produce multiple classes; indirect calls are not followed. Never use as a patch address source."
+}

@@ -1,0 +1,387 @@
+address	kind	analyst_name	abi_or_layout	native_role	confidence	evidence
+0x00761150	function	Screen dimension getter	unknown	Native screen dimension accessor	profile	profiles/aoti_offline.h
+0x00753BD0	function	Screen dimension wrapper	unknown	Wrapper around native screen-size path	profile	profiles/aoti_offline.h
+0x005645C0	function	Safe area offset	unknown	Native safe-area path	profile	profiles/aoti_offline.h
+0x00493660	function	CSD project update	unknown	Project update and ownership source	profile	profiles/aoti_offline.h
+0x00785580	function	CSD canvas setter	unknown	Called at 4936B8	profile	profiles/aoti_offline.h
+0x00784170	function	CSD draw project	unknown	Project draw	profile	profiles/aoti_offline.h
+0x00782420	function	CSD find element	unknown	Element lookup	profile	profiles/aoti_offline.h
+0x00785662	instruction	CSD vertex submission	unknown	Vertex boundary; not function entry	profile	profiles/aoti_offline.h
+0x004B6F10	function	Font enqueue	unknown	Native glyph enqueue	profile	profiles/aoti_offline.h
+0x004B73DA	callsite	Font draw A	unknown	Glyph draw boundary	profile	profiles/aoti_offline.h
+0x004B75E5	callsite	Font draw B	unknown	Glyph draw boundary	profile	profiles/aoti_offline.h
+0x00584D44	callsite	Bubble projection	unknown	Calls 585F80	profile	profiles/aoti_offline.h
+0x00585F80	function	Bubble project method	unknown	Native projection method	profile	profiles/aoti_offline.h
+0x00584D60	function	Bubble draw	unknown	Native bubble draw	profile	profiles/aoti_offline.h
+0x0059ACA0	function	World marker method	unknown	Native marker method	profile	profiles/aoti_offline.h
+0x005726E0	function	Next-page update	unknown	TNextPage update	profile	profiles/aoti_offline.h
+0x005727B0	function	Next-page draw	unknown	TNextPage draw	profile	profiles/aoti_offline.h
+0x008B6EA4	vtable	TNextPage	RTTI identity	Primary address used in profile	profile	profiles/aoti_offline.h
+0x00A6C760	global	Final render device pointer	pointer	Native device	profile	profiles/aoti_offline.h
+0x00A6C76C	global	Game HWND	handle	Game window	profile	profiles/aoti_offline.h
+0x00859D2C	data	Native resolution table	6 pairs of u32	8-byte stride	static	evidence/resolution-slot.md
+0x00859D54	data	Resolution slot 5	width and height u32	Original 1280x720 launcher index	static	evidence/resolution-slot.md
+0x0075E7BA	instruction	Window dimension table read	unknown	Range-check and index	static	evidence/resolution-slot.md
+0x0075F114	instruction	Graphics dimension table read	unknown	Range-check and index	static	evidence/resolution-slot.md
+0x00A6C750	global	Screen width	u32	Engine width	static	evidence/resolution-slot.md
+0x00A6C754	global	Screen height	u32	Engine height	static	evidence/resolution-slot.md
+0x0075E926	instruction	Initialize timing	QPF then QPC	Frequency and saved counter	static	evidence/timing-aoti-offline.json
+0x0075E988	instruction	Native interval calculation	divide by 60	Store interval	static	evidence/timing-aoti-offline.json
+0x0075B4CA	instruction	Native rate expression	60 divided by divisor	Rate calculation	static	evidence/timing-aoti-offline.json
+0x0075E9D4	instruction	Read interval	unknown	Load interval and multiply by rate	static	evidence/timing-aoti-offline.json
+0x0075E9FE	instruction	Read saved counter	unknown	Read QPC	static	evidence/timing-aoti-offline.json
+0x0075EB55	instruction	Refresh saved counter	unknown	Store native QPC	static	evidence/timing-aoti-offline.json
+0x00A6C600	global	Timing frequency	64-bit	QPF	static	evidence/timing-aoti-offline.json
+0x00A6C608	global	Timing counter	64-bit	Saved QPC	static	evidence/timing-aoti-offline.json
+0x00A6C610	global	Timing interval	64-bit	Native interval	static	evidence/timing-aoti-offline.json
+0x0075F153	callsite	D3D factory	Direct3DCreate9 SDK 32	Thunk 7FE1B4	static	evidence/lifecycle-aoti-offline.json
+0x007FE1B4	thunk	Direct3DCreate9 thunk	IAT jump	FF2544348500	static	evidence/lifecycle-aoti-offline.json
+0x0075FD07	callsite	Probe CreateDevice	COM	Temporary device	static	evidence/lifecycle-aoti-offline.json
+0x0075FD45	callsite	Release probe	COM	Temporary device release	static	evidence/lifecycle-aoti-offline.json
+0x0075FDAB	callsite	Final CreateDevice	COM	Final device creation	static	evidence/lifecycle-aoti-offline.json
+0x0075FE44	callsite	Device Clear	COM	Clear	static	evidence/lifecycle-aoti-offline.json
+0x00775AB1	callsite	Device BeginScene	COM	Native scene begin	static	evidence/lifecycle-aoti-offline.json
+0x00775AD2	callsite	Device EndScene	COM	Native scene end	static	evidence/lifecycle-aoti-offline.json
+0x00775AEE	callsite	Device Present	COM	Native Present	static	evidence/lifecycle-aoti-offline.json
+0x00775B2B	callsite	Device Reset	COM	Conditional after failed Present	static	evidence/lifecycle-aoti-offline.json
+0x00769D77	callsite	Pacing dispatch	unknown	Task to pacing wrapper	static	evidence/lifecycle-aoti-offline.json
+0x00775B43	callsite	Native pacer call	unknown	Targets 75E9B0	static	evidence/lifecycle-aoti-offline.json
+0x004774A0	function	Field frame routine	unknown	Called at 477417	profile	modules/highfps.inc
+0x00477417	callsite	Field frame entry	unknown	Targets 4774A0	profile	modules/highfps.inc
+0x0075B420	function	Native begin wrapper	cdecl void(void) replay invocation	Called at 4774A1	profile	modules/highfps.inc
+0x0049B440	function	Native scene targets	cdecl void(void) replay invocation	Called at 4774A6	profile	modules/highfps.inc
+0x004F3400	function	Draw group A	cdecl void(void) replay invocation	Called at 469A2C	profile	modules/highfps.inc
+0x004F3630	function	Draw group B	cdecl void(void) replay invocation	Called at 469A31	profile	modules/highfps.inc
+0x0049B4D0	function	Native post process	cdecl void(void) replay invocation	Called at 4774E7	profile	modules/highfps.inc
+0x0075B3D0	function	Native Present wrapper	cdecl void(void) replay invocation	Called at 4774EC	profile	modules/highfps.inc
+0x0075B400	function	Native pace wrapper	unknown	Called at 4774F1	profile	modules/highfps.inc
+0x0075E9B0	function	Native pacer	unknown	Target of 775B43	profile	modules/highfps.inc
+0x0071F400	function	Native vertex allocator reset	cdecl void(void) replay invocation	Called at 4776BF	profile	modules/highfps.inc
+0x00489B50	function	Native camera submit	unknown	Called at 489EB4	profile	modules/highfps.inc
+0x009A3824	global	Simulation tick	u32 observed	Native tick	profile	modules/highfps.inc
+0x009A3830	global	Native rate	u32 observed	Native rate	profile	modules/highfps.inc
+0x00D532F8	global	Native field state	u32 observed	Field state 5	profile	modules/highfps.inc
+0x00D53320	global	Transition state	u32 observed	Transition guard	profile	modules/highfps.inc
+0x00D61C60	global	Field root	pointer observed	Field root identity	profile	modules/highfps.inc
+0x00D5CF5C	global	Camera index	u32 observed	Ten entries	profile	modules/highfps.inc
+0x00D50F30	data	Camera entry table	10 pointers	Entry +4 camera pointer	profile	modules/highfps.inc
+0x00A5DF70	global	Native view matrix	16 floats observed	Shared view	profile	modules/highfps.inc
+0x00D53580	global	LOD owner	pointer observed	Six child arrays	profile	modules/highfps.inc
+0x00D6F7C8	global	Vertex cursor	u32 observed	Allocator cursor	profile	modules/highfps.inc
+0x0049B214	instruction	Scene texture allocation loop	unknown	Four full and one half resolution pair	static	evidence/scene-precision.md
+0x00D51034	data	Scene texture/surface pairs	five pairs stride 8	Native allocation family	static	evidence/scene-precision.md
+0x0049B2D0	callsite	Post-allocation setter	cdecl caller cleanup 8	Targets 71FE60	static	evidence/scene-precision.md
+0x0071FE60	function	Native state setter	cdecl two stack args	Original setter	static	evidence/scene-precision.md
+0x0049B497	callsite	Scene A bind	COM	Scene target bind	static	evidence/scene-precision.md
+0x00D5CFD8	global	Alpha capability	byte	Used by effect eligibility	static	evidence/scene-precision.md
+0x007248B3	callsite	Indexed mesh draw A	COM DrawIndexedPrimitive	Native submission	static	evidence/mesh-filter.md
+0x00724947	callsite	Indexed mesh draw B	COM DrawIndexedPrimitive	Native submission	static	evidence/mesh-filter.md
+0x00544FA0	function	Dynamic actor LOD producer	EDI actor; EBX owner; EAX actor+194; EDX actor+1A0; RET 16	Called at 5355FF	static	docs/track-b/INTEGRATION.md
+0x005355FF	callsite	Dynamic actor producer call	four stack arguments	Targets 544FA0	static	docs/track-b/INTEGRATION.md
+0x00420C01	callsite	Static LOD producer	unknown	Distinct static scene path	static	docs/track-b/INTEGRATION.md
+0x007333F0	function	Baked LOD palette multiply	cdecl	Calls at 549A66 and 549CF0	static	docs/track-b/INTEGRATION.md
+0x007333B0	function	LOD world matrix multiply	unknown	Native translation/basis dependency	static	docs/track-b/INTEGRATION.md
+0x00549C17	instruction	Native LOD animation advance	unknown	Ordinary animation mutation	static	docs/track-b/INTEGRATION.md
+0x00549C72	instruction	LOD hide	unknown	Visibility mutation	static	docs/track-b/INTEGRATION.md
+0x00549C7C	instruction	LOD show	unknown	Visibility mutation	static	docs/track-b/INTEGRATION.md
+0x00727570	function	Direct NN palette A	unknown	Called at 4F47AF	static	docs/track-b/INTEGRATION.md
+0x00726930	function	Direct NN palette B	unknown	Called at 4F47C4	static	docs/track-b/INTEGRATION.md
+0x00728F00	function	Direct NN rigid A	unknown	Called at 4F47E2	static	docs/track-b/INTEGRATION.md
+0x00728850	function	Direct NN rigid B	unknown	Called at 4F47F7	static	docs/track-b/INTEGRATION.md
+0x00722850	function	Motion evaluator	unknown	Call at 4F959B; motion unit EDI	static	docs/track-b/INTEGRATION.md
+0x004FBE80	function	Motion work	unknown	Call at 4F9575	static	docs/track-b/INTEGRATION.md
+0x00722760	function	Motion node	unknown	Four native call boundaries	static	docs/track-b/INTEGRATION.md
+0x00721BB0	function	Hierarchy builder	unknown	Call at 4F5613	static	docs/track-b/INTEGRATION.md
+0x00723620	function	Alternate motion path	unknown	Call at 4F5605	static	docs/track-b/INTEGRATION.md
+0x00721D90	function	Final palette builder	unknown	Calls 4F5689 / 4F6383	static	docs/track-b/INTEGRATION.md
+0x004FF098	callsite	Material evaluator call	cdecl caller cleanup; 4 args	Calls 0x72C990 with destination/base/clip/time	static	research/aoti-offline/MATERIALS.md
+0x0072F131	callsite	Stock texture-stage callback	unknown	Targets 72E4B0	static	docs/track-b/INTEGRATION.md
+0x0072E4B0	function	Native texture-stage submission	unknown	32-byte records; UV +8/+C	static	docs/track-b/INTEGRATION.md
+0x0050C5B0	function	Effect update	unknown	Advances state, not replayed	static	docs/track-b/INTEGRATION.md
+0x004A4AA0	function	Effect update path	unknown	Advances state, not replayed	static	docs/track-b/INTEGRATION.md
+0x004A4F10	function	Effect draw wrapper	unknown	Six calls to 7CA350	static	docs/track-b/INTEGRATION.md
+0x007CA350	function	Effect draw dispatch	thiscall ECX effect; ESI emitter; EDI attachment; RET 8	Two stack args attachment/pass	static	docs/track-b/INTEGRATION.md
+0x007CA2F0	function	Effect attachment gate	unknown	Recursive attached-effect test	static	docs/track-b/INTEGRATION.md
+0x007C9D87	instruction	Effect clock advance	unknown	Clock +F8	static	docs/track-b/INTEGRATION.md
+0x004A3A00	function	Particle vertex callback	unknown	Classes 8AD93C/8AD950	static	docs/track-b/INTEGRATION.md
+0x004A3A0E	callsite	Particle vertex submission	primitive 1, source, count	Targets 71DD40	static	docs/track-b/INTEGRATION.md
+0x0071DD40	function	Particle vertex output	unknown	Mode 2 XYZ/color; mode 4 XYZ/color/UV	static	docs/track-b/INTEGRATION.md
+0x00A36598	global	Particle vertex layout mode	u32 observed	Mode selector	static	docs/track-b/INTEGRATION.md
+0x0071E53C	data	Mode-4 jump entry A	jump table entry	Branch for textured vertices	static	docs/track-b/INTEGRATION.md
+0x0071E54C	data	Mode-4 jump entry B	jump table entry	Branch for textured vertices	static	docs/track-b/INTEGRATION.md
+0x0071DF3B	instruction	Mode-4 format branch A	unknown	24-byte layout	static	docs/track-b/INTEGRATION.md
+0x0071E291	instruction	Mode-4 format branch B	unknown	24-byte layout	static	docs/track-b/INTEGRATION.md
+0x005672A0	function	Native text wrapper	unknown	Calls layout at 5672EA	static	evidence/nested-map-prompts.md
+0x004B8090	function	Text layout	unknown	Copies 64-byte layout block; can recurse	static	evidence/nested-map-prompts.md
+0x005672EA	callsite	Text wrapper inner call	unknown	Targets 4B8090	static	evidence/nested-map-prompts.md
+0x005672EF	return	Text wrapper inner return	return address	Native provenance	static	evidence/nested-map-prompts.md
+0x004B8463	callsite	Recursive text layout	unknown	Targets layout	static	evidence/nested-map-prompts.md
+0x004B8468	return	Nested text return	return address	Single frame 0x140 bytes	static	evidence/nested-map-prompts.md
+0x005D36A3	callsite	Map prompt text A	unknown	Targets 5672A0	static	evidence/nested-map-prompts.md
+0x005D3744	callsite	Map prompt text B	unknown	Targets 5672A0	static	evidence/nested-map-prompts.md
+0x005D37E6	callsite	Map prompt text C	unknown	Targets 5672A0	static	evidence/nested-map-prompts.md
+0x005563B0	function	Localized string lookup	unknown	Native map prompt string	static	evidence/nested-map-prompts.md
+0x007154A0	data	Fallback prompt table	unknown	Row 0 columns 8/9/2	static	evidence/nested-map-prompts.md
+0x008BDCFC	vtable	TStatusDispItem	RTTI class	Status item	static	evidence/item-status-text.md
+0x008BDB54	vtable	TStatusDispEquip	RTTI class	Status equipment	static	evidence/item-status-text.md
+0x005B3CC0	function	Shared status update	unknown	CSD origin cache	static	evidence/item-status-text.md
+0x005B3D7C	return	Status project update return	return address	Cached origin +CC/+D0	static	evidence/item-status-text.md
+0x005AEB70	function	Status text dispatcher	unknown	State +21; tail-dispatch +154	static	evidence/item-status-text.md
+0x005AEB80	function	Status graphics dispatcher	unknown	Panel and +158	static	evidence/item-status-text.md
+0x005B3020	function	Item status text	ECX=this; RET	Class-specific text	static	evidence/item-status-text.md
+0x005B0CC0	function	Equipment status text	ECX=this; RET	Class-specific text	static	evidence/item-status-text.md
+0x005B47E0	function	Common status text helper	unknown	Called by both	static	evidence/item-status-text.md
+0x005B55A0	function	Common status label helper	unknown	Called by both	static	evidence/item-status-text.md
+0x008B85F4	vtable	TWindowSelectSirent	RTTI class	Primary vtable	static	evidence/tutorial-cursor-lifetime.md
+0x0057D900	function	Choice constructor	unknown	Stores child pointer +F0	static	evidence/tutorial-cursor-lifetime.md
+0x005746E0	function	Cursor allocation/initialization	unknown	Called by constructor	static	evidence/tutorial-cursor-lifetime.md
+0x0057DD10	function	Choice text method	unknown	Updates separate cursor	static	evidence/tutorial-cursor-lifetime.md
+0x0057DF30	function	Choice graphics method	unknown	Does not directly call cursor draw	static	evidence/tutorial-cursor-lifetime.md
+0x0057DF1D	callsite	Choice child update	unknown	Targets 574EB0	static	evidence/tutorial-cursor-lifetime.md
+0x00574EB0	function	Cursor update	unknown	CSD wrapper +88	static	evidence/tutorial-cursor-lifetime.md
+0x00574F13	return	Cursor update return	return address	Project identity	static	evidence/tutorial-cursor-lifetime.md
+0x008B733C	vtable	TWindowCursor	RTTI class	Separate cursor	static	evidence/tutorial-cursor-lifetime.md
+0x00574F50	function	Cursor draw	unknown	Visibility +AD, project +90	static	evidence/tutorial-cursor-lifetime.md
+0x00574F79	callsite	Cursor project draw	unknown	Separate pass	static	evidence/tutorial-cursor-lifetime.md
+0x005FA6F0	function	Script selection creation	unknown	Position in conversation record +44/+48	static	evidence/tutorial-cursor-lifetime.md
+0x005FA7CB	callsite	Script choice position virtual	vtable +54	Parent association unknown	static	evidence/tutorial-cursor-lifetime.md
+0x008BABF4	vtable	TWindowNumber	RTTI class	Combat number window	static	evidence/combat-number-centring.md
+0x00595CB0	function	Combat-number draw	unknown	Animation helpers	static	evidence/combat-number-centring.md
+0x005960C0	function	Sprite number renderer	fastcall ECX value; EDX object; pos/alpha/scale; RET 12	Native measurement and extent	static	evidence/combat-number-centring.md
+0x00596351	callsite	Number measurement	unknown	Measures string	static	evidence/combat-number-centring.md
+0x0059636B	callsite	Half-width multiply	cdecl	Native scalar .5	static	evidence/combat-number-centring.md
+0x00779E20	function	Vector scale	cdecl out/in/scalar; EAX destination	Caller cleanup	static	evidence/combat-number-centring.md
+0x00779E40	function	Vector subtract	unknown	Native extent subtraction	static	evidence/combat-number-centring.md
+0x005965C0	instruction	Atlas-width accumulation	unknown	Measured width	static	evidence/combat-number-centring.md
+0x0059E190	function	Radar frame update	unknown	Opening and base rectangle	static	evidence/coverage/radar-notes.md
+0x008BB904	vtable	Radar frame class	profile identity	Update at +4	static	evidence/coverage/radar-notes.md
+0x008BB908	vtable-slot	Radar frame update slot	pointer	Targets 59E190	static	evidence/coverage/radar-notes.md
+0x0059E1FE	return	Radar frame update return	return address	Frame CSD	static	evidence/coverage/radar-notes.md
+0x0059DA58	return	Compass update return	return address	Compass CSD	static	evidence/coverage/radar-notes.md
+0x005D52C0	function	Temporary depth clear	unknown	Viewport and restore	static	evidence/coverage/radar-notes.md
+0x005D540B	callsite	Radar SetViewport	COM	Temporary depth-clear viewport	static	evidence/coverage/radar-notes.md
+0x005D543E	callsite	Restore full viewport	COM	Native restore	static	evidence/coverage/radar-notes.md
+0x005D2CB0	function	Marker clipping	unknown	Reads opening fields	static	evidence/coverage/radar-notes.md
+0x005D5450	function	Marker projection	unknown	Frame center	static	evidence/coverage/radar-notes.md
+0x005D59C7	instruction	Small-map direction submission	unknown	Small map only	static	evidence/coverage/radar-notes.md
+0x005D6100	function	Radar mask	unknown	Four outer rectangles	static	evidence/coverage/radar-notes.md
+0x005D4B00	function	Small radar preset setter	EAX state	Projection +120..+12C; dirty +130	static	evidence/small-map-scale.md
+0x0088F8C4	data	Small mode-28 translation	two floats	.75,-.6722222	static	evidence/small-map-scale.md
+0x0088F924	data	Small mode-28 scale	two floats	.5,.6666667	static	evidence/small-map-scale.md
+0x005D4A80	function	Large radar preset setter	unknown	Mode transition	static	evidence/large-map-projection-sync.md
+0x005D50B1	callsite	Large preset transition call	unknown	Previous optional patch; native in E10	static	evidence/large-map-projection-sync.md
+0x005D45C7	callsite	Per-update camera call	one stack arg; RET 4 callee	Targets 5D4B80	static	evidence/large-map-projection-sync.md
+0x005D4B80	function	Radar camera update	one stack arg; RET 4	Before marker processing	static	evidence/large-map-projection-sync.md
+0x008C2CB8	vtable	TRadarMapMainMenu	RTTI class	Large map menu	static	evidence/large-map-icons.md
+0x008C2CC0	vtable-slot	Map menu icon callback slot	pointer	Targets 5D3B30	static	evidence/large-map-icons.md
+0x005D3120	function	Map menu constructor	unknown	Seven 48-byte icon records	static	evidence/large-map-icons.md
+0x005D3B30	function	Map menu icon append	ECX=this; RET	High-atlas queue	static	evidence/large-map-icons.md
+0x005D3510	function	Map menu text	unknown	Called after icon append	static	evidence/large-map-icons.md
+0x005C1855	callsite	High-atlas draw A	unknown	Bypasses list enqueue	static	evidence/large-map-icons.md
+0x005C190B	callsite	High-atlas draw B	unknown	Bypasses list enqueue	static	evidence/large-map-icons.md
+0x0075F6FB	callsite	DirectInput factory	DirectInput8Create	Native creation	static	evidence/input-aoti-offline.json
+0x007FE1BA	thunk	DirectInput8Create thunk	IAT jump	FF255C308500	static	evidence/input-aoti-offline.json
+0x00A6C770	global	DirectInput factory	pointer	Native factory slot	static	evidence/input-aoti-offline.json
+0x0075F71C	instruction	Factory release sequence	COM Release	Checked sequence	static	evidence/input-aoti-offline.json
+0x007751FB	instruction	Mouse create sequence	COM CreateDevice	Native mouse	static	evidence/input-aoti-offline.json
+0x00778B20	instruction	Keyboard create sequence	COM CreateDevice	Native keyboard	static	evidence/input-aoti-offline.json
+0x0077824D	instruction	Joystick create sequence	COM CreateDevice	Native joystick	static	evidence/input-aoti-offline.json
+0x00777C61	instruction	Joystick enumeration sequence	COM EnumDevices	Native enumeration	static	evidence/input-aoti-offline.json
+0x007752D6	instruction	Mouse state sequence	COM GetDeviceState	Size 0x14	static	evidence/input-aoti-offline.json
+0x00777DAB	instruction	Joystick state sequence	COM GetDeviceState	Size 0x110	static	evidence/input-aoti-offline.json
+0x0077526F	instruction	Mouse release sequence	COM Release	Native mouse release	static	evidence/input-aoti-offline.json
+0x00778BCF	instruction	Keyboard release sequence	COM Release	Native keyboard release	static	evidence/input-aoti-offline.json
+0x0077811B	instruction	Joystick release sequence	COM Release	Object+2C device	static	evidence/input-aoti-offline.json
+0x00A71528	global	Keyboard device pointer	pointer	Native keyboard slot	static	evidence/input-aoti-offline.json
+0x00553CE5	instruction	Render-list callback dispatch	cdecl one argument; caller cleanup 4	ESI list node; EDI category; call [ESI+10h]	static	graphics/modules/graphics_render_bucket.inc
+0x0096D1C0	global	Native render category	u32 observed	Category of active callback	profile	graphics/modules/graphics_render_bucket.inc
+0x007252A6	instruction	Native buffer Lock	COM stdcall Lock, RET 20	6 verified instruction bytes; not function entry	static	graphics/profiles/aoti_upload_mirror.inc
+0x007252BA	instruction	Native CPU upload copy tail	REP MOVSD / MOV ECX,EDX / AND ECX,3 / REP MOVSB	9 verified instruction bytes; not function entry	static	graphics/profiles/aoti_upload_mirror.inc
+0x007252C7	instruction	Native buffer Unlock	COM stdcall Unlock, RET 4	6 verified instruction bytes; not function entry	static	graphics/profiles/aoti_upload_mirror.inc
+0x007253AB	instruction	Native buffer Lock	COM stdcall Lock, RET 20	6 verified instruction bytes; not function entry	static	graphics/profiles/aoti_upload_mirror.inc
+0x007253BF	instruction	Native CPU upload copy tail	REP MOVSD / MOV ECX,EAX / AND ECX,3 / REP MOVSB	9 verified instruction bytes; not function entry	static	graphics/profiles/aoti_upload_mirror.inc
+0x007253CC	instruction	Native buffer Unlock	COM stdcall Unlock, RET 4	6 verified instruction bytes; not function entry	static	graphics/profiles/aoti_upload_mirror.inc
+0x007255EF	instruction	Native buffer Lock	COM stdcall Lock, RET 20	6 verified instruction bytes; not function entry	static	graphics/profiles/aoti_upload_mirror.inc
+0x00725603	instruction	Native CPU upload copy tail	REP MOVSD / MOV ECX,EAX / AND ECX,3 / REP MOVSB	9 verified instruction bytes; not function entry	static	graphics/profiles/aoti_upload_mirror.inc
+0x00725610	instruction	Native buffer Unlock	COM stdcall Unlock, RET 4	6 verified instruction bytes; not function entry	static	graphics/profiles/aoti_upload_mirror.inc
+0x0072591C	instruction	Native buffer Lock	COM stdcall Lock, RET 20	5 verified instruction bytes; not function entry	static	graphics/profiles/aoti_upload_mirror.inc
+0x0072592F	instruction	Native CPU upload copy tail	REP MOVSD / MOV ECX,EAX / AND ECX,3 / REP MOVSB	9 verified instruction bytes; not function entry	static	graphics/profiles/aoti_upload_mirror.inc
+0x0072593C	instruction	Native buffer Unlock	COM stdcall Unlock, RET 4	6 verified instruction bytes; not function entry	static	graphics/profiles/aoti_upload_mirror.inc
+0x00725A2A	instruction	Native buffer Lock	COM stdcall Lock, RET 20	6 verified instruction bytes; not function entry	static	graphics/profiles/aoti_upload_mirror.inc
+0x00725A3E	instruction	Native CPU upload copy tail	REP MOVSD / MOV ECX,EAX / AND ECX,3 / REP MOVSB	9 verified instruction bytes; not function entry	static	graphics/profiles/aoti_upload_mirror.inc
+0x00725A4B	instruction	Native buffer Unlock	COM stdcall Unlock, RET 4	6 verified instruction bytes; not function entry	static	graphics/profiles/aoti_upload_mirror.inc
+0x0072606F	instruction	Native buffer Lock	COM stdcall Lock, RET 20	5 verified instruction bytes; not function entry	static	graphics/profiles/aoti_upload_mirror.inc
+0x0072614C	instruction	Native CPU upload copy tail	REP MOVSD / MOV ECX,EBP / AND ECX,3 / REP MOVSB	9 verified instruction bytes; not function entry	static	graphics/profiles/aoti_upload_mirror.inc
+0x007261DB	instruction	Native buffer Unlock	COM stdcall Unlock, RET 4	6 verified instruction bytes; not function entry	static	graphics/profiles/aoti_upload_mirror.inc
+0x00726263	instruction	Native buffer Lock	COM stdcall Lock, RET 20	5 verified instruction bytes; not function entry	static	graphics/profiles/aoti_upload_mirror.inc
+0x00726320	instruction	Native CPU upload copy tail	REP MOVSD / MOV ECX,EBP / AND ECX,3 / REP MOVSB	9 verified instruction bytes; not function entry	static	graphics/profiles/aoti_upload_mirror.inc
+0x0072637B	instruction	Native buffer Unlock	COM stdcall Unlock, RET 4	6 verified instruction bytes; not function entry	static	graphics/profiles/aoti_upload_mirror.inc
+0x00726392	instruction	Native buffer Lock	COM stdcall Lock, RET 20	6 verified instruction bytes; not function entry	static	graphics/profiles/aoti_upload_mirror.inc
+0x007263E2	instruction	Native CPU upload copy tail	REP MOVSD / MOV ECX,EBP / AND ECX,3 / REP MOVSB	9 verified instruction bytes; not function entry	static	graphics/profiles/aoti_upload_mirror.inc
+0x00726415	instruction	Native buffer Unlock	COM stdcall Unlock, RET 4	6 verified instruction bytes; not function entry	static	graphics/profiles/aoti_upload_mirror.inc
+0x007781B0	function	Native joystick enumeration callback	stdcall RET 8	At most two pads; calls 778210	static	docs/track-d/D01.md
+0x00778210	function	Native joystick setup	cdecl index and GUID; caller cleanup 20	Native device creation and format/axis setup	static	docs/track-d/D01.md
+0x00778270	instruction	Native joystick SetDataFormat sequence	COM	Descriptor 86C53C, state 272 bytes	static	features/input_install.inc
+0x0086C53C	data	Native joystick data format	24-byte header	16-byte object records; 164 objects	static	features/input_install.inc
+0x00778460	function	Native axis enumeration callback	stdcall RET 8	GetProperty range before recording GUID/range	static	docs/track-d/D01.md
+0x007784A7	callsite	Native GetProperty range	COM vtable +14h	DIPROP_RANGE; -1000..1000 initial range	static	features/input_install.inc
+0x00777D22	callsite	Native joystick Poll	COM vtable +64h	Native joystick poll	static	features/input_install.inc
+0x00777D7E	callsite	Native joystick Acquire retry	COM vtable +1Ch	Retry when not acquired	static	features/input_install.inc
+0x00A712F0	global	Native pad count	u32	Maximum two pads	static	features/input_install.inc
+0x00A712F8	data	Native pad record array	0x84-byte stride	Device pointer +2C	static	docs/track-d/D01.md
+0x007C9D50	function	Native effect clock update	thiscall RET 4	Consumes pending increment; may clamp	static	docs/track-b/INTEGRATION.md
+0x004A4BDE	callsite	Native effect clock update call	ECX effect; EBP emitter; one stack arg	Targets 7C9D50	static	docs/track-b/INTEGRATION.md
+0x007CA2C6	instruction	Clear pending effect increment	unknown	Effect+F8 consumed before draw	static	docs/track-b/INTEGRATION.md
+0x0072C990	function	Native material evaluator	unknown	Deep-copies nested records before applying tracks	static	docs/track-b/INTEGRATION.md
+0x0072BB90	function	Native nested material copy	unknown	Copies 80/64/32-byte nested records	static	docs/track-b/INTEGRATION.md
+0x0072C780	function	Native material track application	unknown	40-byte tracks	static	docs/track-b/INTEGRATION.md
+0x004A3880	function	Native particle renderer init A	unknown	Channel-pointer descriptors, not stable particle IDs	static	docs/track-b/INTEGRATION.md
+0x004A3660	function	Native particle renderer init B	unknown	Channel-pointer descriptors, not stable particle IDs	static	docs/track-b/INTEGRATION.md
+0x0071D160	function	Native screen-space vertex path	unknown	XY layout, not XYZ	static	docs/track-b/INTEGRATION.md
+0x0072C3E0	function	Material ApplyUVTrack	cdecl; material pair, track, mapped float time	See research/aoti-offline/MATERIALS.md; native 0x72C926; 0x72C3E0-0x72C614	static	research/aoti-offline/MATERIALS.md
+0x0072BC90	function	Material ApplyRGBTrack	cdecl; material pair, track, mapped float time	See research/aoti-offline/MATERIALS.md; native 0x72C891; 0x72BC90-0x72BDA4	static	research/aoti-offline/MATERIALS.md
+0x0072BDE0	function	Material ApplyAlphaTrack	cdecl; material pair, track, mapped float time	See research/aoti-offline/MATERIALS.md; native 0x72C8A7; 0x72BDE0-0x72BE67	static	research/aoti-offline/MATERIALS.md
+0x0073D530	function	Curve LinearScalar	cdecl; keys, count, float time, output	See research/aoti-offline/MATERIALS.md; native 0x73D530-0x73D5A7	static	research/aoti-offline/MATERIALS.md
+0x0073F020	function	Curve LinearPair	cdecl; keys, count, float time, output	See research/aoti-offline/MATERIALS.md; native 0x73F020-0x73F0A8	static	research/aoti-offline/MATERIALS.md
+0x0073D3C0	function	Curve StepScalar	cdecl; keys, count, float time, output	See research/aoti-offline/MATERIALS.md; native 0x73D3C0-0x73D40F	static	research/aoti-offline/MATERIALS.md
+0x0073EFD0	function	Curve StepPair	cdecl; keys, count, float time, output	See research/aoti-offline/MATERIALS.md; native 0x73EFD0-0x73F01D	static	research/aoti-offline/MATERIALS.md
+0x0073EC00	function	Curve HermiteScalar	cdecl; keys, count, float time, output	See research/aoti-offline/MATERIALS.md; native 0x73EC00-0x73ECA7	static	research/aoti-offline/MATERIALS.md
+0x0073DD10	function	Curve TimeSolvedScalar	cdecl; keys, count, float time, output; 24-byte scalar Bezier keys	See research/aoti-offline/MATERIALS.md; native 0x73DD10-0x73DDC8; calls 0x73D950	static	research/aoti-offline/MATERIALS.md
+0x00762DF0	function	Mouse_Allocate	0x1C byte object	Native input/subtitle topology; see domain reference; 0x762E2F	static	research/aoti-offline/INPUT.md
+0x00761D70	function	Mouse_Construct	ECX this	Native input/subtitle topology; see domain reference; 0x761DA0	static	research/aoti-offline/INPUT.md
+0x00761F90	function	Mouse_Poll	ECX this; present and state output pointers; RET 8	Native input/subtitle topology; see domain reference; 0x761F90-0x7620B0	static	research/aoti-offline/INPUT.md
+0x00762500	function	Mouse_CursorClientPosition	absolute coordinates minus window origin; full ABI pending	Native input/subtitle topology; see domain reference; 0x76251B	static	research/aoti-offline/INPUT.md
+0x00763190	function	Mouse_IsAvailable	AL boolean	Native input/subtitle topology; see domain reference; 0x5484D4	static	research/aoti-offline/INPUT.md
+0x007631B0	function	Mouse_Buttons	current mask	Native input/subtitle topology; see domain reference	static	research/aoti-offline/INPUT.md
+0x007631C0	function	Mouse_Pressed	new press mask	Native input/subtitle topology; see domain reference	static	research/aoti-offline/INPUT.md
+0x007631D0	function	Mouse_Released	new release mask	Native input/subtitle topology; see domain reference	static	research/aoti-offline/INPUT.md
+0x007631E0	function	Mouse_RelativeDelta	three output pointers; caller cleanup	Native input/subtitle topology; see domain reference	static	research/aoti-offline/INPUT.md
+0x00763250	function	Mouse_GetClientPosition	ECX device; two int pointers; RET 8	Native input/subtitle topology; see domain reference; 0x763257-0x7632AF	static	research/aoti-offline/INPUT.md
+0x007632B0	function	Mouse_GetGamePosition	ECX device; two int pointers; RET 8	Native input/subtitle topology; see domain reference; 0x7632C2/0x7632E2	static	research/aoti-offline/INPUT.md
+0x00762190	function	Mouse_ClientToGame	ECX device; two int pointers; RET 8	Native input/subtitle topology; see domain reference; 0x7621B4/0x7621E1/0x7621F2	static	research/aoti-offline/INPUT.md
+0x00762240	function	Mouse_GameToClient	ECX device; two int pointers; RET 8	Native input/subtitle topology; see domain reference; 0x762273	static	research/aoti-offline/INPUT.md
+0x00548470	function	Pointing_Allocate	0x24 byte object	Native input/subtitle topology; see domain reference; 0x476F61	static	research/aoti-offline/INPUT.md
+0x005484C0	function	Pointing_Update	frame dispatch	Native input/subtitle topology; see domain reference; 0x4776BA	static	research/aoti-offline/INPUT.md
+0x005487D0	function	Pointing_UpdateWorldRay	EBX pointing object; one stack device pointer; RET 4	Native input/subtitle topology; see domain reference; 0x5484ED	static	research/aoti-offline/INPUT.md
+0x005485B0	function	Pointing_GetVectorA	EBX pointing object; EDI output float3; AL success	Native input/subtitle topology; see domain reference; 0x52DF33	static	research/aoti-offline/INPUT.md
+0x005485F0	function	Pointing_GetVectorB	EBX pointing object; EDI output float3; AL success	Native input/subtitle topology; see domain reference; 0x52DF44	static	research/aoti-offline/INPUT.md
+0x00548680	function	Pointing_DispatchLists	EAX mouse; EDI pointing object; RET	Native input/subtitle topology; see domain reference; 0x5484FA	static	research/aoti-offline/INPUT.md
+0x00548750	function	Pointing_EventMask	one stack mouse pointer; RET 4	Native input/subtitle topology; see domain reference; 0x548689	static	research/aoti-offline/INPUT.md
+0x00548AA0	function	Pointing_DispatchRectangles	EAX list head; five stack words; RET 0x14	Native input/subtitle topology; see domain reference; 0x5486C3/0x54870B	static	research/aoti-offline/INPUT.md
+0x00548A70	function	Pointing_CopyRectangle	EAX dst; ECX src; one stack word; RET 4	Native input/subtitle topology; see domain reference; 0x548B0A	static	research/aoti-offline/INPUT.md
+0x00548BF0	function	Pointing_PruneList	ECX node; EAX surviving head	Native input/subtitle topology; see domain reference; 0x5486D4/0x54871C	static	research/aoti-offline/INPUT.md
+0x00D5DECC	global	PointingDevicePointer	pointer	Native input/subtitle topology; see domain reference; 0x5484C0	static	research/aoti-offline/INPUT.md
+0x00A6C9A8	global	PointingMouseInterface	pointer	Native input/subtitle topology; see domain reference; 0x5484CA	static	research/aoti-offline/INPUT.md
+0x00A6C7CC	global	PolledMousePointer	pointer	Native input/subtitle topology; see domain reference; 0x760BD3	static	research/aoti-offline/INPUT.md
+0x00556D00	function	Subtitle_Construct	ECX object; full ABI pending	Native input/subtitle topology; see domain reference; 0x556D6E/0x556D76	static	research/aoti-offline/SUBTITLE.md
+0x00557010	function	Subtitle_Update	ECX this; CSD update	Native input/subtitle topology; see domain reference; 0x55703A	static	research/aoti-offline/SUBTITLE.md
+0x00557050	function	Subtitle_Text	ECX this; RET	Native input/subtitle topology; see domain reference; 0x557204	static	research/aoti-offline/SUBTITLE.md
+0x00557240	function	Subtitle_Draw	ECX this; project draw	Native input/subtitle topology; see domain reference; 0x557298	static	research/aoti-offline/SUBTITLE.md
+0x00557209	return	Subtitle_TextReturn	return address, not function entry	Native input/subtitle topology; see domain reference; 0x557204	static	research/aoti-offline/SUBTITLE.md
+0x004B9FE0	function	Text_Measure	EAX string; ESI output float2; two stack words; caller cleanup	Native input/subtitle topology; see domain reference; 0x557159	static	research/aoti-offline/SUBTITLE.md
+0x00789190	function	CSD_CalculateCastPosition	full ABI and coordinate domain pending	Native input/subtitle topology; see domain reference; 0x785699	static	research/aoti-offline/SUBTITLE.md
+0x00785350	function	CSD_CanvasSetDimensions	ECX record; width,height on stack; RET 8	writes dimensions, reciprocals and aspect	static	research/aoti-offline/CSD-CAST-COORDINATES.md
+0x00785390	function	CSD_CanvasGetDimensions	ECX record; two output pointers; RET 8	reads width and height	static	research/aoti-offline/CSD-CAST-COORDINATES.md
+0x007853B0	function	CSD_CanvasGetOrigin	ECX record; two output pointers; RET 8	reads origin X/Y at +10/+14	static	research/aoti-offline/CSD-CAST-COORDINATES.md
+0x007853D0	function	CSD_CanvasSetPrimary	cdecl width,height	sets record A715FC	static	research/aoti-offline/CSD-CAST-COORDINATES.md
+0x007853F0	function	CSD_CanvasSetSecondary	cdecl width,height	sets record A71618	static	research/aoti-offline/CSD-CAST-COORDINATES.md
+0x00785410	function	CSD_CanvasToPixelsPrimary	cdecl two in/out float pointers	normalized coordinates plus origin then multiply dimensions	static	research/aoti-offline/CSD-CAST-COORDINATES.md
+0x00785440	function	CSD_CanvasToPixelsSecondary	cdecl two in/out float pointers	normalized coordinates plus origin then multiply dimensions	static	research/aoti-offline/CSD-CAST-COORDINATES.md
+0x00785470	function	CSD_CanvasFromPixelsPrimary	cdecl two in/out float pointers	multiply reciprocals then subtract origin	static	research/aoti-offline/CSD-CAST-COORDINATES.md
+0x007854B0	function	CSD_CanvasFromPixelsSecondary	cdecl two in/out float pointers	multiply reciprocals then subtract origin	static	research/aoti-offline/CSD-CAST-COORDINATES.md
+0x00785530	function	CSD_CanvasOrigin	cdecl wrapper	calls native origin getter	static	research/aoti-offline/CSD-CAST-COORDINATES.md
+0x00785550	function	CSD_CanvasScaleOrigin	cdecl wrapper	multiplies by current canvas dimensions	static	research/aoti-offline/CSD-CAST-COORDINATES.md
+0x00785570	function	CSD_CanvasAspect	x87 float return	reads secondary canvas aspect at A71630	static	research/aoti-offline/CSD-CAST-COORDINATES.md
+0x007855A0	function	CSD_CanvasPixelOrigin	cdecl wrapper	combines normalized origin and dimensions	static	research/aoti-offline/CSD-CAST-COORDINATES.md
+0x007855C0	function	CSD_CanvasAddOffset	cdecl two vec2 pointers	adds current canvas offset	static	research/aoti-offline/CSD-CAST-COORDINATES.md
+0x0078AB40	function	CSD_AffineTransformVec2	cdecl dst,matrix,src	transforms source vec2 by 2x3 matrix	static	research/aoti-offline/CSD-CAST-COORDINATES.md
+0x00A715FC	global	CSD_PrimaryCanvas	7 floats; 28 bytes	dimensions, reciprocals, origin, aspect	static	research/aoti-offline/CSD-CAST-COORDINATES.md
+0x00A71618	global	CSD_SecondaryCanvas	7 floats; 28 bytes	dimensions, reciprocals, origin, aspect	static	research/aoti-offline/CSD-CAST-COORDINATES.md
+0x0073D950	function	Curve SolveBezierTime	cdecl five floats; ST0 parameter	See research/aoti-offline/MATERIALS.md; native 0x73D950-0x73DD06	static	research/aoti-offline/MATERIALS.md
+0x004699B0	function	Field update and draw callback	no stack arguments; partial ABI	Updates 5545A0/554600 then draws 4F3400/4F3630; cleanup follows	static	research/aoti-offline/TIMING.md
+0x004775D0	function	Frame maintenance and tick advance	one stack argument; caller cleanup	Increments 9A3824 after the state callback and before post/Present	static	research/aoti-offline/TIMING.md
+0x004B6220	function	Font_Startup	AL success	Native font pipeline; see domain reference; 0x476F73; FONT.md	static	research/aoti-offline/FONT.md
+0x004B62E0	function	Font_BindArchive	stack archive; caller cleanup	Native font pipeline; see domain reference; 0x4B62E0-0x4B631B	static	research/aoti-offline/FONT.md
+0x004B6320	function	Font_Shutdown	unknown	Native font pipeline; see domain reference; 0x4B6320-0x4B63B7	static	research/aoti-offline/FONT.md
+0x004B65A0	function	Font_ConvertCharacter	stack u16; AX key; caller cleanup	Native font pipeline; see domain reference; 0x4B65A0-0x4B65F6	static	research/aoti-offline/FONT.md
+0x004B6600	function	FontBoard_Construct	EAX board; EAX result	Native font pipeline; see domain reference; 0x4B6600-0x4B667F	static	research/aoti-offline/FONT.md
+0x004B66B0	function	FontBoard_UploadBitmap	EAX page; six stack words; RET 0x18	Native font pipeline; see domain reference; 0x4B66B0-0x4B68A2	static	research/aoti-offline/FONT.md
+0x004B68B0	function	FontBoard_LockPage	ECX board; stack page; RET 4	Native font pipeline; see domain reference; 0x4B68B0-0x4B690C	static	research/aoti-offline/FONT.md
+0x004B6910	function	FontBoard_UnlockPage	ECX board; stack page; RET 4	Native font pipeline; see domain reference; 0x4B6910-0x4B6952	static	research/aoti-offline/FONT.md
+0x004B6990	function	FontBoard_Init	ESI board; ECX width; EDX count; stack height	Native font pipeline; see domain reference; 0x4B6990-0x4B6B3E	static	research/aoti-offline/FONT.md
+0x004B6B40	function	FontBoard_CreateTextures	ESI board; stack count; RET 4	Native font pipeline; see domain reference; 0x4B6B40-0x4B6C63	static	research/aoti-offline/FONT.md
+0x004B7130	function	Font_DrawAndReset	ECX display subobject; RET	Native font pipeline; see domain reference; 0x4B7130-0x4B7179	static	research/aoti-offline/FONT.md
+0x004B7180	function	Font_DrawDeferredList	EDI manager; stack filter; cleanup not restated	Native font pipeline; see domain reference; 0x4B7148; 0x4B7180	static	research/aoti-offline/FONT.md
+0x004B76B0	function	Font_Allocate	EAX manager pointer	Native font pipeline; see domain reference; 0x4B76B0-0x4B771F	static	research/aoti-offline/FONT.md
+0x004B7720	function	Font_Construct	two stack words; RET 8	Native font pipeline; see domain reference; 0x4B7720-0x4B77FA	static	research/aoti-offline/FONT.md
+0x004B7CB0	function	Font_UnlockDirtyPages	stack manager pointer; RET 4	Native font pipeline; see domain reference; 0x4B7CB0-0x4B7D0B	static	research/aoti-offline/FONT.md
+0x004B7D10	function	Font_AdvanceGeneration	ECX display subobject; RET	Native font pipeline; see domain reference; 0x4B7D10-0x4B7D1F	static	research/aoti-offline/FONT.md
+0x004B7D20	function	Font_PreDrawStage	ECX display subobject; RET	Native font pipeline; see domain reference; 0x4B7D20-0x4B7D40	static	research/aoti-offline/FONT.md
+0x004B7D50	function	Font_DrawStage	tail jump 0x4B7130	Native font pipeline; see domain reference; 0x4B7D50	static	research/aoti-offline/FONT.md
+0x004B7E90	function	FontSeek_Construct	two stack words; RET 8	Native font pipeline; see domain reference; 0x4B7E90-0x4B7FE4	static	research/aoti-offline/FONT.md
+0x004B8DC0	function	Font_LookupMetric	BX character key; EAX index; DL metric	Native font pipeline; see domain reference; 0x4B8DC0-0x4B8E3A	static	research/aoti-offline/FONT.md
+0x004B8E50	function	Font_SeekCache	EAX manager; key/mode stack; RET 8	Native font pipeline; see domain reference; 0x4B8E50-0x4B8FC1	static	research/aoti-offline/FONT.md
+0x004B8FD0	function	Font_PopulateCache	ESI manager; key/slot/mode stack; RET 12	Native font pipeline; see domain reference; 0x4B8FD0-0x4B912B	static	research/aoti-offline/FONT.md
+0x004B9130	function	Font_BindBitmapMetrics	ESI archive; AL success	Native font pipeline; see domain reference; 0x4B9130-0x4B9194	static	research/aoti-offline/FONT.md
+0x004BA410	function	Font_LayoutMetricLookup	BX key; EAX index; DL metric	Native font pipeline; see domain reference; 0x4BA410-0x4BA49D	static	research/aoti-offline/FONT.md
+0x004BA4A0	function	Font_BindLayoutMetrics	ESI archive; AL success	Native font pipeline; see domain reference; 0x4BA4A0-0x4BA508	static	research/aoti-offline/FONT.md
+0x00D5D0A8	global	FontManagerPointer	pointer	Native font pipeline; see domain reference; 0x4B623B	static	research/aoti-offline/FONT.md
+0x00D5D09C	global	FontConversionPointer	pointer	Native font pipeline; see domain reference; 0x4B630A	static	research/aoti-offline/FONT.md
+0x00D5D0A0	global	FontConversionCount	u32	Native font pipeline; see domain reference; 0x4B630F	static	research/aoti-offline/FONT.md
+0x00D51390	global	FontBitmapPointer	pointer	Native font pipeline; see domain reference; 0x4B9150	static	research/aoti-offline/FONT.md
+0x00D5138C	global	FontMetricPointer	pointer	Native font pipeline; see domain reference; 0x4B9166	static	research/aoti-offline/FONT.md
+0x00D51388	global	FontMetricCount	u32	Native font pipeline; see domain reference; 0x4B9179	static	research/aoti-offline/FONT.md
+0x0072FFF0	function	Camera copy global view	cdecl one pointer	Copies 64 bytes to 0xA5DF70	static	research/aoti-offline/TIMING.md
+0x007304B0	function	Rebuild native view lighting	no explicit stack args; RET	Eight 0xC8-byte light records; submits device state	static	research/aoti-offline/TIMING.md
+0x007211D0	function	Camera set projection	cdecl matrix and mode	Projection globals and derived clipping planes	static	research/aoti-offline/TIMING.md
+0x005D08B0	function	Shadow prepare	partial ABI	Conditional group 2 preparation	static	research/aoti-offline/TIMING.md
+0x005D0A30	function	Shadow composite	partial ABI	Conditional shadow composite; restores camera selection	static	research/aoti-offline/TIMING.md
+0x00489320	function	Camera select and submit	EAX index	Stores selected camera and calls submit	static	research/aoti-offline/TIMING.md
+0x005D49A0	function	Radar_ConstructCamera	EDI radar state; EAX state; RET	creates camera slot 7	static-disassembly	research/aoti-offline/RADAR-CAMERA.md
+0x00488470	function	Camera_Allocate	ESI slot index; EAX TCamera pointer; RET	allocates 16-byte wrapper	static-disassembly	research/aoti-offline/RADAR-CAMERA.md
+0x004884E0	function	Camera_Register	EBX wrapper, ECX slot; EAX wrapper; RET	constructs core and pushes slot list	static-disassembly	research/aoti-offline/RADAR-CAMERA.md
+0x00489A60	function	CameraCore_Construct	EDI core, EAX optional source; EAX core; RET	constructs or copies 0x140-byte TCameraCore	static-disassembly	research/aoti-offline/RADAR-CAMERA.md
+0x00489AE0	function	CameraCore_RebuildDirty	EBX core; RET	bit 0 view rebuild, bit 1 projection rebuild, clear dirty word	static-disassembly	research/aoti-offline/RADAR-CAMERA.md
+0x004896D0	function	Camera_BuildView	EAX params, ESI/EDI output vectors; two stack args; caller cleanup	build view and inverse matrices and direction vectors	static-disassembly	research/aoti-offline/RADAR-CAMERA.md
+0x00488670	function	Camera_RebuildAll	RET	walks ten slot lists	static-disassembly	research/aoti-offline/RADAR-CAMERA.md
+0x00489E90	function	Camera_ScheduledRefresh	RET/tail dispatch; exact entry owner pending	rebuild all then submit selected camera	static-disassembly	research/aoti-offline/RADAR-CAMERA.md
+0x00489040	function	Camera_GetViewMatrix	EAX slot, ECX output; RET	copies cached view or default	static-disassembly	research/aoti-offline/RADAR-CAMERA.md
+0x0071F620	function	Camera_BuildPerspectiveDescriptor	two stack args; caller cleanup	dispatch tagged projection descriptor	static-disassembly	research/aoti-offline/RADAR-CAMERA.md
+0x0071BAF0	function	Camera_BuildPerspectiveRH	five stack args; caller cleanup	fixed angle to radians; call D3DXMatrixPerspectiveFovRH	static-disassembly	research/aoti-offline/RADAR-CAMERA.md
+0x00D50F4C	global	CameraSlot7Head	TCamera pointer	head of camera slot 7	static-disassembly	research/aoti-offline/RADAR-CAMERA.md
+0x0088F89C	data	SmallRadarTranslations23To28	float[6][2]	small radar native translation table	static-disassembly	research/aoti-offline/RADAR-CAMERA.md
+0x0088F8CC	data	LargeRadarTranslations23To28	float[6][2]	large radar native translation table	static-disassembly	research/aoti-offline/RADAR-CAMERA.md
+0x0088F8FC	data	RadarScales23To28	float[6][2]	native normalized scale table	static-disassembly	research/aoti-offline/RADAR-CAMERA.md
+0x00909B10	data	RadarSafeAspect	float	bits 0x3faaaaaa; near 4/3	static-disassembly	research/aoti-offline/RADAR-CAMERA.md
+0x00564480	function	GetPhysicalAnchorDimensions	ESI output float2; EAX output; RET	physical screen dimensions or reference fallback	static-disassembly	research/aoti-offline/ASPECT.md
+0x005644D0	function	GetAnchorReferenceDimensions	EAX output float2; RET	lazy 640x480 reference dimensions	static-disassembly	research/aoti-offline/ASPECT.md
+0x00564510	function	GetPhysicalSafeMargin	ESI output float2; RET	physical dimensions multiplied by approximately 0.15	static-disassembly	research/aoti-offline/ASPECT.md
+0x00564580	function	GetReferenceSafeMargin	EAX output float2; RET	lazy reference margin 96x72	static-disassembly	research/aoti-offline/ASPECT.md
+0x0075B4B0	function	StoreResolutionMode	one stack argument; caller cleanup; AL=1	store native resolution mode at 0x93FE90	static-disassembly	research/aoti-offline/ASPECT.md
+0x00477744	site	ClassifyResolutionMode	EAX width; stack height	native resolution classifier with fallback 23	static-disassembly	research/aoti-offline/ASPECT.md
+0x00489350	function	ProjectPhysicalScreenPoint	three stack arguments; caller cleanup; full ABI pending	normalized projection to physical screen pixels	static-disassembly	research/aoti-offline/ASPECT.md
+0x00648300	function	QuestUnitTelop_Construct	ESI object; EAX object; RET	TQuestUnitTelop constructor and inline string initialization	static-disassembly	research/aoti-offline/TELOP.md
+0x00648410	function	QuestUnitTelop_Draw	ECX object; RET	text and animated underline	static-disassembly	research/aoti-offline/TELOP.md
+0x004B7AA0	function	Font_QueueWithDrawId	by-value font parameters; caller cleanup; AX draw ID	queues font via 0x4B8090	static-disassembly	research/aoti-offline/TELOP.md
+0x004B7AF0	function	Font_DrawQueuedId	AX draw ID; RET	dispatches matching font draw ID	static-disassembly	research/aoti-offline/TELOP.md
+0x0059D3F0	function	TRadarMap constructor	stack object; RET 4	constructs and publishes manager; owns frame at +88	static RTTI	research/aoti-offline/RADAR-FRAME-OWNER.md
+0x0059DE40	function	TRadarMapFrame constructor	EDX manager; stack object; RET 4	publishes frame pointer	static RTTI	research/aoti-offline/RADAR-FRAME-OWNER.md
+0x005D56D0	function	Radar direction triangle draw	EAX camera state; RET	uses already projected buffer offsets; rotates and translates around clamped marker	static	research/aoti-offline/RADAR-FRAME-OWNER.md
+0x00595EB0	function	Combat-number animation A	fastcall ECX projected XY; EDX object; RET 16	Native animation and vertical rise	static	evidence/combat-number-rise.md
+0x00595F80	function	Combat-number animation B	fastcall ECX projected XY; EDX object; RET 8	Native animation and vertical rise	static	evidence/combat-number-rise.md
+0x00596000	function	Combat-number animation C	fastcall ECX projected XY; EDX object; RET 16	Native animation and vertical rise	static	evidence/combat-number-rise.md
+0x005EBD20	function	Script dialogue close-current dispatcher	ESI conversation owner; AL; RET	Closes active task before replacement	static	research/aoti-offline/DIALOGUE.md
+0x005FA6C0	function	Solo dialog close window	ECX TDialogSolo; tail virtual +40	Resolves native window handle before close	static	research/aoti-offline/DIALOGUE.md
+0x005B3320	function	Item status graphics	ECX this; RET	Appends rating and other native detail graphics	static	evidence/status-rating-icons.md
+0x005B0EE0	function	Equipment status graphics	ECX this; RET	Appends rating and other native detail graphics	static	evidence/status-rating-icons.md
+0x005C0EE0	function	Rating icon strip append	EBX template; one stack argument; caller cleanup	Fifteen low-atlas ID 89 records, 14 px pitch	static	evidence/status-rating-icons.md
+0x005B3460	function	Status_ItemSlotGraphics	EAX template; stack owner; RET 4	Status low-atlas icon generation; exact glyph semantics partial	static	evidence/status-rating-icons.md
+0x005B21F0	function	Status_EquipSlotGraphics	EAX template; two stack arguments; RET 8	Status low-atlas icon generation; exact glyph semantics partial	static	evidence/status-rating-icons.md
+0x005B1AC0	function	Status_EquipAttributeGraphics	EAX template; ESI item; stack owner; ABI partial	Status low-atlas icon generation; exact glyph semantics partial	static	evidence/status-rating-icons.md
+0x005B3690	function	Status_SpecializedGraphicsDispatch	EAX owner; ECX template; RET	Status low-atlas icon generation; exact glyph semantics partial	static	evidence/status-rating-icons.md
+0x005B56F0	function	Status_ColourGraphics	EAX template; stack owner; RET 4	Status low-atlas icon generation; exact glyph semantics partial	static	evidence/status-rating-icons.md
+0x005B52F0	function	Status_StatGraphics	EBX template; stack owner; RET 4	Status low-atlas icon generation; exact glyph semantics partial	static	evidence/status-rating-icons.md
+0x0056A460	function	Status_ElementIconLookup	CL selector; EAX icon ID; RET	Status low-atlas icon generation; exact glyph semantics partial	static	evidence/status-rating-icons.md
+0x00493310	function	CProject constructor	stack object; RET 4; EAX result	Installs CProject vtable and native lists	static	research/aoti-offline/CSD-PROJECT-LIFETIME.md
+0x004933D0	function	CProject scalar deleting destructor	ECX this; stack flags; RET 4	Calls complete destructor then optionally frees storage	static	research/aoti-offline/CSD-PROJECT-LIFETIME.md
+0x00784D70	function	CProject complete destructor	ECX this; RET	Tears down native scene and resource relationships	static	research/aoti-offline/CSD-PROJECT-LIFETIME.md

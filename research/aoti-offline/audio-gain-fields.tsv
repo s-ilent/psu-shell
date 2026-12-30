@@ -1,0 +1,14 @@
+owner	offset	type	meaning	evidence
+SNDF state	0xD9D	byte	native global gain	0x7CD328;0x7D6524
+SNDF spatial record (stride 0x2C)	0x48D9 relative to state + stride*index	byte	voice level low 7 bits	0x7CFD44
+SNDF spatial record	0x48F0 relative to state + stride*index	COM pointer	ordinary buffer interface	0x7CFD7C
+SNDF ordinary record (stride 0x30)	0x36F4 relative to state + stride*index	COM pointer	ordinary buffer interface	0x7D4DDE
+ADX stream	0xC4	DWORD	native level target/readback	0x801CFB;0x8010A4
+ADX stream	0xCC	DWORD	additional level	0x801455;0x80147B
+ADX stream	0xC8	pointer	per-channel additional level array	0x801446
+ADX envelope	0x1C	DWORD	current level	0x803FB4
+ADX envelope	0x20	DWORD	internal ramp position	0x8043EE
+ADX envelope	0x24	DWORD	target level	0x804477
+ADX instance	0x40	WORD	native stored level	0x7430F6
+ADX output	0x50	float	cached native applied level in dB	0x74C15C
+ADX multichannel output	0x58+4*channel	float	exponential gain	0x74D376

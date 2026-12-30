@@ -1,0 +1,20 @@
+# E47 — Settings App compact controls and display previews
+
+Base E46 `5af503d991f43a66222f3d7cd230a295b1708ea0`. Settings integration candidate `fa9b82e499d170dda6bd03874eea934259460a4a`, tree `e04d19143a99edd16e885967d00184e3b3e77b36`. Integrate #153 at 734076d778038884bdeba06e6961c24ba948e059 and stacked #178 at 7ac17bd8d5755fe45f6135ff0c0fa0415ccc20e9. All 25 changed paths use exact topic blobs. Three overlap paths had intervening formatting-only edits (including comment style and adjacent string-literal layout); adopt the topic versions retaining their normalized formatting and updated behavior/tests. Verified all 13 changed Settings production files and eight changed test files against exact Git blob hashes locally; four guidance/evidence blobs carried unchanged from topic. No new hosted workflows; no hosted source transfer. No other feature integration.
+
+## Behavior
+- Compact search/filter/Clear, full-width segmented options, separate binding conflict and modified indicators, improved review tables and stick plots.
+- Save/discard/cancel when closing, reloading or switching installations with dirty drafts, Ctrl+S outside capture/active editing. Failed saves do not authorize departure; partial committed changes acknowledged.
+- Schematic resolution/aspect/HUD previews using shared display policy and illustrative FOV wedge; preferred resolution stages existing grouped fields, missing native resolution default recovered without writing it.
+- Identify displays uses temporary nonactivating owned labels, intended 3-second cleanup or topology/destruction cleanup; real Windows behavior still needs acceptance. Monitor-aware rate suggestion chooses admitted exact refresh match, whole divisor or closest lower rate. No output-monitor control, refresh-rate change, automatic HighFPS enable, or native-rate change.
+- Settings schema, INI, runtime code and native claims unchanged. E46 game DLL and all existing runtime features retained.
+
+## Local validation
+- GCC and Clang ASan/UBSan: 4,205 display geometry/rate cases per compiler plus edge assertions; 12 departure cases and invalid choice rejected per compiler.
+- All eleven native-helper groups passed (hash/UTF boundary, pacing, buffered file reads, config snapshot, keyboard tokens, search, monitor modes, edit workflow, change review, departure, preview).
+- Actual repository ImGui + stdlib with Clang ASan/UBSan: 144 theme frames across eight pages/three DPI scales/three logical sizes; 132 fields/792 frames and 42 actual segmented clicks; 24 shared controller editor frames and single/double-click/reset/jump checks; 3,680 compact geometry cases/81 real frames with search and Clear mouse input; 24 review table frames and 24 stick plot frames.
+- Both Windows x86 targets freshly cross-built locally with Zig 0.15.2; PE32 GUI/console entry and exact 46,980-byte RCDATA schema pass. Package Settings binary exact. No Windows execution. Full controller runner as a unit and full native patch matrix not repeated (no runtime changes); carry E46 verified runtime binary rather than needless relink. No claim of actual monitor overlay focus/lifetime, file dialog behavior, or in-game preview parity.
+
+## Package
+`psu-shell-e47-combined.zip`, 3,108,775 bytes, SHA256 `9df3d073cb64158902bd159b636d72c2806483d3ad03c7c6db7a9d5546c61d7c`.
+Fresh Settings GUI SHA256 `3642a51afb6a3719debc361fd6d717dee6601b652e9e52e066789919c825e7d4`; console self-test not shipped `bb3d0c5600ee09d3cc098f3f9293eb0f882426c60773882decfd475de45dc5e1`. E46 normal proxy `f3d767892460e7d9e58cd58f28c812a89efcf99d23c67fa6aa78f71efb9af662`, pinned SDL3 runtime, licenses and INI byte-identical to E46 archive. Eight ZIP members, CRC, exact package Settings identity and one proxy/INI verified. Next functional priority: gated native-rate research and safe experimental integration; no claim native 120Hz is ready.

@@ -1,0 +1,6 @@
+feature,va,length,original_hex,replacement_kind,hook
+input_lifecycle,0x773279,5,E872490000,call,hook_input_pad_init
+input_lifecycle,0x7733b9,5,E8F2480000,call,hook_input_pad_update
+input_lifecycle,0x77330c,5,E86F490000,call,hook_input_pad_shutdown
+input_lifecycle,0x7735c2,5,E899530000,call,hook_input_pad_rumble_start
+input_lifecycle,0x7735eb,5,E8A0540000,call,hook_input_pad_rumble_stop

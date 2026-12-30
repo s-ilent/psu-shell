@@ -1,0 +1,17 @@
+capture	frame	camera_prediction	event	group	native_mode	original	replay
+005	3728	True	model_gate	12	12	1	0
+007	6635	True	model_gate	12	12	1	0
+007	6659	True	model_gate	12	12	0	1
+007	6667	True	npc_draw	12	12	0	1
+007	6667	True	model_gate	12	12	0	1
+007	6667	True	model_submit	12	12	0	1
+010	1226	True	model_gate	12	12	1	0
+010	1226	True	model_submit	21	21	1	0
+010	1274	True	model_submit	5	5	2	0
+010	1290	True	model_gate	12	12	0	1
+010	1290	True	model_submit	21	21	0	1
+010	1394	True	model_gate	12	12	1	0
+010	1394	True	model_gate	12	12	0	1
+010	1394	True	model_submit	21	21	1	0
+010	1426	True	model_gate	12	12	0	1
+010	1426	True	model_submit	21	21	0	1

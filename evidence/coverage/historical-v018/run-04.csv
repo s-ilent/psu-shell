@@ -1,0 +1,41 @@
+kind,site,update,flags,origin,outer,primitive,format,samples,scaled,unscaled,small_visible_unscaled,transformed_offscreen,native_same_extent_candidates,native_scaled_extent_candidates,first_line,example_line,example_bounds,status
+CSD vertices,0x0056C5E4,0x0056C464,0x00100004,,,,2,4,0,4,4,0,4,0,382,382,"(3473.0, 1932.0, 3524.0, 1958.0)",review: small unscaled geometry
+CSD vertices,0x005727F2,0x005727A7,0x00000000,,,,2,4,0,4,4,0,4,0,366,366,"(1681.0, 1067.0, 1691.0, 1074.0)",review: small unscaled geometry
+CSD vertices,0x00590AF5,0x0059083B,0x80000004,,,,2,4,0,4,4,0,4,0,425,425,"(288.0, 162.0, 318.0, 192.0)",review: small unscaled geometry
+CSD vertices,0x00574F79,0x00574F13,0x00000000,,,,2,4,0,4,4,0,3,0,376,376,"(1218.0, 1369.0, 1234.0, 1387.0)",review: small unscaled geometry
+CSD vertices,0x005737B0,0x005736B6,0x00000000,,,,2,3,0,3,3,0,3,0,232,232,"(1785.5, 1065.0, 1801.5, 1095.0)",review: small unscaled geometry
+CSD vertices,0x005737B0,0x00573705,0x00000000,,,,2,3,0,3,3,0,3,0,361,361,"(1226.0, 1020.0, 1242.0, 1068.0)",review: small unscaled geometry
+CSD vertices,0x005737B0,0x00573736,0x00000000,,,,2,3,0,3,3,0,3,0,389,389,"(1221.33, 1363.0, 1237.33, 1411.0)",review: small unscaled geometry
+CSD vertices,0x0056F186,0x0056EFDE,0x00100005,,,,2,4,0,4,2,0,2,0,385,387,"(3467.0, 1935.0, 3471.0, 1955.0)",review: small unscaled geometry
+CSD vertices,0x005737B0,0x005736B6,0x00000000,,,,1,1,0,1,1,0,1,0,231,231,"(1785.5, 1065.0, 2034.5, 1095.0)",review: small unscaled geometry
+CSD vertices,0x005737B0,0x00573705,0x00000000,,,,1,1,0,1,1,0,0,0,360,360,"(1226.0, 1020.0, 1694.0, 1068.0)",review: small unscaled geometry
+CSD vertices,0x005737B0,0x00573736,0x00000000,,,,1,1,0,1,1,0,0,0,388,388,"(1221.33, 1363.0, 1264.33, 1411.0)",review: small unscaled geometry
+raw vertices,0x004B60EA,,,,,1,1,3,0,0,0,0,0,0,315,315,"(280.0, 380.0, 282.0, 398.0)",transformed samples only
+raw vertices,0x0058403F,,,,,1,2,3,0,0,0,0,0,0,399,399,"(1984.33, 974.58, 1984.33, 974.58)",transformed samples only
+raw vertices,0x00584057,,,,,1,2,3,0,0,0,0,0,0,400,400,"(1984.33, 974.58, 1984.33, 974.58)",transformed samples only
+raw vertices,0x0058406C,,,,,1,2,3,0,0,0,0,0,0,401,401,"(1984.33, 974.58, 1984.33, 974.58)",transformed samples only
+raw vertices,0x005840DF,,,,,1,2,3,0,0,0,0,0,0,402,402,"(1984.33, 974.58, 1984.33, 974.58)",transformed samples only
+raw vertices,0x00584100,,,,,1,2,3,0,0,0,0,0,0,403,403,"(1981.33, 972.58, 1987.33, 974.58)",transformed samples only
+raw vertices,0x00584120,,,,,1,2,3,0,0,0,0,0,0,404,404,"(1981.33, 974.58, 1987.33, 974.58)",transformed samples only
+raw vertices,0x00584140,,,,,1,2,3,0,0,0,0,0,0,405,405,"(1981.33, 974.58, 1987.33, 976.58)",transformed samples only
+raw vertices,0x005841B2,,,,,1,2,3,0,0,0,0,0,0,406,406,"(1984.33, 974.58, 1984.33, 974.58)",transformed samples only
+raw vertices,0x0059400E,,,,,1,2,3,0,0,0,0,0,0,342,342,"(50.0, 1951.0, 181.0, 1998.0)",transformed samples only
+raw vertices,0x0059407F,,,,,1,1,3,0,0,0,0,0,0,345,345,"(72.0, 1983.0, 165.0, 1985.0)",transformed samples only
+CSD vertices,0x005A8A36,0x005A89D5,0x00000018,,,,2,4,0,4,0,0,0,4,294,294,"(0.0, 0.0, 1996.8, 1228.8)",unscaled / may be intentional
+CSD vertices,0x005ACADA,0x005ACAB4,0x00000018,,,,2,4,0,4,0,0,0,4,299,299,"(-3840.0, 1704.0, -2004.0, 1906.5)",unscaled / may be intentional
+raw vertices,0x005C19C5,,,,,1,2,3,0,0,0,0,0,0,349,349,"(427.0, 1968.0, 460.0, 1997.0)",transformed samples only
+CSD vertices,0x005D1738,0x005D1719,0x00000018,,,,1,1,0,1,0,0,0,1,321,321,"(0.0, 0.0, 3838.5, 2160.0)",unscaled / may be intentional
+CSD vertices,0x005D1738,0x005D1719,0x00000018,,,,2,3,0,3,0,0,0,3,322,322,"(1971.0, 1818.0, 2250.0, 2394.0)",unscaled / may be intentional
+raw vertices,0x005D209C,,,,,1,1,3,0,0,0,0,0,0,348,348,"(0.0, 0.0, 3840.0, 2160.0)",transformed samples only
+CSD vertices,0x00649781,0x00649701,0x00000018,,,,2,4,0,4,0,0,0,4,251,251,"(0.0, 0.0, 1920.0, 1536.0)",unscaled / may be intentional
+CSD vertices,0x006497B0,0x00649714,0x00000018,,,,2,4,0,4,0,0,0,4,256,256,"(1152.0, 1593.0, 2688.0, 1737.0)",unscaled / may be intentional
+CSD vertices,0x0064A65A,0x0064A62A,0x00000018,,,,2,4,0,4,0,0,0,4,244,244,"(0.0, 0.0, 3840.0, 2160.0)",unscaled / may be intentional
+CSD vertices,0x0064DA4E,0x0064D187,0x00000018,,,,2,4,0,4,0,0,0,4,265,265,"(0.0, 0.0, 1920.0, 1536.0)",unscaled / may be intentional
+CSD vertices,0x0064DA4E,0x0064D1DA,0x00000018,,,,2,4,0,4,0,0,0,4,281,281,"(0.0, 0.0, 1920.0, 1536.0)",unscaled / may be intentional
+CSD vertices,0x0064DD20,0x0064DCF4,0x00000018,,,,2,4,0,4,0,0,0,4,270,270,"(984.0, 712.5, 2136.0, 793.5)",unscaled / may be intentional
+CSD vertices,0x0064DD20,0x0064DCB4,0x00000018,,,,1,3,0,3,0,0,0,3,275,275,"(1245.0, 847.5, 2595.0, 928.5)",unscaled / may be intentional
+CSD vertices,0x0064DD20,0x0064DCB4,0x00000018,,,,2,1,0,1,0,0,0,1,278,278,"(1344.0, 712.5, 2496.0, 793.5)",unscaled / may be intentional
+CSD vertices,0x0064DD20,0x00493BFA,0x80000014,,,,2,3,0,3,0,0,0,0,303,303,"(36.5, 84.0, 315.5, 84.0)",unscaled / may be intentional
+CSD vertices,0x0064DD20,0x00493BFA,0x80000014,,,,1,1,0,1,0,0,0,0,304,304,"(190.5, 84.0, 290.5, 84.0)",unscaled / may be intentional
+CSD vertices,0x0064DD20,0x005A93B8,0x80000014,,,,2,3,0,3,0,0,0,0,308,308,"(219.0, 378.0, 498.0, 378.0)",unscaled / may be intentional
+CSD vertices,0x0064DD20,0x005A93B8,0x80000014,,,,1,1,0,1,0,0,0,0,309,309,"(373.0, 378.0, 473.0, 378.0)",unscaled / may be intentional

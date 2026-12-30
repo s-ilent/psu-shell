@@ -1,0 +1,20 @@
+{
+  "blur_cases": 10000,
+  "alpha_cases": 20002,
+  "profiles": [
+    {
+      "threshold": 0.9929999709129333,
+      "scale": 142.85655212402344,
+      "cap_before_cube": 1,
+      "maximum_safe_alpha": 1,
+      "half_of_maximum_depth": 0.9985558975693113
+    },
+    {
+      "threshold": 0.9900000095367432,
+      "scale": 100.0000991821289,
+      "cap_before_cube": 0.8500000238418579,
+      "maximum_safe_alpha": 0.6141250516772284,
+      "half_of_maximum_depth": 0.9967464575055702
+    }
+  ]
+}

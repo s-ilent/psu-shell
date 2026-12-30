@@ -1,0 +1,21 @@
+{
+  "disk1": {
+    "sum": 1.0,
+    "disk_rmse": 0.0009243588239854004,
+    "negative_mass": 0.021235203370451927,
+    "max_float32_error": 2.384185791015625e-07,
+    "max_fp16_intermediate_error": 0.0006787776947021484,
+    "random_images": 24,
+    "hdr_constant_and_foreground_tests": "pass"
+  },
+  "disk2": {
+    "sum": 1.0,
+    "disk_rmse": 0.0003421959035635711,
+    "negative_mass": 0.00909196212887764,
+    "max_float32_error": 2.384185791015625e-07,
+    "max_fp16_intermediate_error": 0.000682830810546875,
+    "random_images": 24,
+    "hdr_constant_and_foreground_tests": "pass"
+  },
+  "depth_cases": 20002
+}

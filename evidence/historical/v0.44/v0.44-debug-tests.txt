@@ -1,0 +1,7 @@
+1000 debug lifecycle/telemetry cycles, focus/edge gating, 256 configuration dependency checks PASS
+20 unique diagnostics, repeated events suppressed PASS
+8 startup status/address cases and duplicate suppression PASS
+126 bounded logger capacity cases PASS
+8 startup status/address cases and duplicate suppression PASS
+126 bounded logger capacity cases PASS
+dinput8.dll 21 imports normalized

@@ -1,0 +1,20 @@
+{
+  "version": "1.93.2 WIP",
+  "version_num": 19312,
+  "archive_sha256": "c855db6182630d376ff94663f47f95b3e313a3e253ababde7f7f017eee0b4bbd",
+  "files": {
+    "LICENSE.txt": "173506a2d6f7fb67990d257fb2507f188690eca39060c39469ae7bef43aae2a3",
+    "backends/imgui_impl_dx9.cpp": "d00244aa5bfb69ac5ccdc6e6d7172e7394dba5b4955351ce6cdf0843fec16b71",
+    "backends/imgui_impl_dx9.h": "9845afe9608e9a88abf9a5fe6de39f9c1ab1512a31b28e165c5a7e780c8b1f4a",
+    "imconfig.h": "74634a2b2ac59b84436b1817c9846ba05541c97f4432ab2d0026f903ef078e47",
+    "imgui.cpp": "409c50e55db2477e0a72589a5e0c58521eaeedae9c34af61c6fe8cbd29e2f660",
+    "imgui.h": "9bcf42f243bb022662863a551b3c81c508ac0b86dd44163028bfb9f165226d72",
+    "imgui_draw.cpp": "975cd8c825486b3aef5f9f8b3149220c2d0e1a183e9c1738b150c0e82812d696",
+    "imgui_internal.h": "2e19c9b1cfe8a4d02be2c94e5eec39d7c3c90f024bbce8977802794c39d609e9",
+    "imgui_tables.cpp": "bfc43a8c17dfd8a3a6fcce9488fac623dcd50ce491882d05ef3a0bdc8c528b9b",
+    "imgui_widgets.cpp": "0d17320e1e7fe15c8cb17c4a665cea9bdcdade449772e8ef0774d58dc09113f2",
+    "imstb_rectpack.h": "c2fd035bb5579aaaaf8481501ade939020234426474717c02841729b43fa88ff",
+    "imstb_textedit.h": "1596ceb3f28e83dbfe690e4bf525e2a77abde8002fae2eb15508c37a8583fca7",
+    "imstb_truetype.h": "e5d9abe6e4b99ac827d4830330014d766d0cdd85c5b206284a9920ebe7132f8f"
+  }
+}

@@ -1,0 +1,18 @@
+owner	offset	type	meaning	evidence
+SNDF state	0x580	128 x 8 bytes	input command ring	0x7CD960
+SNDF state	0x980	128 x 8 bytes	stage command ring	0x7CE510
+SNDF state	0xD80	byte	stage count	0x7CE515;0x7CEBD9
+SNDF state	0xD81	byte	input count	0x7CD97A
+SNDF state	0xD82	byte	stage read index	0x7CEB39
+SNDF state	0xD83	byte	input write index	0x7CD98D
+SNDF state	0xD95	byte	stage write index	0x7CE528
+SNDF state	0xD96	byte	input read index	0x7CE816
+SNDF state	0xD99	byte	timer processing gate	0x7CE606;0x7CEBF6
+SNDF state	0xD9A	byte	input count budget	0x7CE7F0
+ADX game owner	0x8	pointer	primary music stream	0x76DF5C;0x76E9B0
+ADX game owner	0xC	pointer	secondary stream, content unresolved	0x76E069;0x76EA90;0x76EB00
+ADX stream	0x80	40 bytes	copied creation configuration	0x801560
+ADX stream	0xA8	DWORD	output record count	0x801D5D
+ADX stream	0xAC	byte	envelope processing gate	0x801D4F
+ADX stream	0xD0	DWORD	gain dispatch gate	0x801D70
+ADX PCM output	0x58+4*i	float	channel gain consumed by mixer	0x74B6CB;0x74B96C;0x74BBCF

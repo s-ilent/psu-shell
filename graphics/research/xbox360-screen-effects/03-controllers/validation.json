@@ -1,0 +1,78 @@
+{
+  "source_sha256": "7734e7b159e4771e827fd6571aafa6c5096ff2ea2841937df53127f256482eb4",
+  "disassembly_byte_checks": 5073,
+  "code_words_scanned": 1556621,
+  "direct_mode_store_candidates": [
+    "0x8216b888",
+    "0x8216bd4c",
+    "0x823541dc",
+    "0x82354274",
+    "0x823604e4",
+    "0x823609b4",
+    "0x82394480",
+    "0x82394560"
+  ],
+  "direct_calls": {
+    "0x8219b830": [
+      "0x8219c9d4"
+    ],
+    "0x8219b9f0": [
+      "0x8219ca94"
+    ],
+    "0x8219bee8": [
+      "0x8219c9e8"
+    ],
+    "0x8219bf88": [
+      "0x8219caa8"
+    ],
+    "0x8219c488": [
+      "0x8219c9fc"
+    ],
+    "0x8219c520": [
+      "0x8219cabc"
+    ],
+    "0x8219b258": [
+      "0x821a76f8"
+    ],
+    "0x8219d3b0": [
+      "0x821a90c0"
+    ]
+  },
+  "rtti": {
+    "TEndingCtrl": {
+      "vtable": "0x8200d974",
+      "locator": "0x820d27f4",
+      "type_descriptor": "0x82714148",
+      "name": ".?AVTEndingCtrl@@"
+    },
+    "TDressShop": {
+      "vtable": "0x82037590",
+      "locator": "0x820e0cc8",
+      "type_descriptor": "0x8273f97c",
+      "name": ".?AVTDressShop@@"
+    },
+    "TEndRollCtrl": {
+      "vtable": "0x820380c4",
+      "locator": "0x820e1188",
+      "type_descriptor": "0x8273feb8",
+      "name": ".?AVTEndRollCtrl@@"
+    },
+    "TLobbyCounterManager": {
+      "vtable": "0x8203a5e8",
+      "locator": "0x820e30b8",
+      "type_descriptor": "0x8274118c",
+      "name": ".?AVTLobbyCounterManager@@"
+    }
+  },
+  "dispatcher_comparisons": 4096,
+  "dispatch_counts": {
+    "pre:None": 1952,
+    "pre:alpha": 64,
+    "pre:stencil": 32,
+    "post:None": 1824,
+    "post:temporal": 128,
+    "post:alpha": 64,
+    "post:stencil": 32
+  },
+  "controller_reference_smoke_checks": 3
+}

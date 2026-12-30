@@ -1,0 +1,132 @@
+{
+  "profile": "AOTI offline",
+  "sha256": "97241f5e8a61e1a07da4d9269f393b98b06c22ffc5ca44297a3e34949e016f32",
+  "sites": [
+    {
+      "name": "format_call",
+      "va": "0x778270",
+      "length": 17,
+      "original_hex": "683cc586008b4df48b118b45f450ff522c",
+      "patch": false
+    },
+    {
+      "name": "coop_call",
+      "va": "0x778281",
+      "length": 21,
+      "original_hex": "6a058b0d6cc7a600518b55f48b028b4df451ff5034",
+      "patch": false
+    },
+    {
+      "name": "caps_call",
+      "va": "0x778296",
+      "length": 16,
+      "original_hex": "8b55f8528b45f48b088b55f452ff510c",
+      "patch": false
+    },
+    {
+      "name": "range_enum_call",
+      "va": "0x7782a6",
+      "length": 23,
+      "original_hex": "6a038b45f45068608477008b4df48b118b45f450ff5210",
+      "patch": false
+    },
+    {
+      "name": "autocenter_call",
+      "va": "0x7782e0",
+      "length": 18,
+      "original_hex": "8d4de0516a098b55f48b028b4df451ff5018",
+      "patch": false
+    },
+    {
+      "name": "actuator_enum_call",
+      "va": "0x77831f",
+      "length": 21,
+      "original_hex": "6a036a0068308477008b55f48b028b4df451ff5010",
+      "patch": false
+    },
+    {
+      "name": "effect_call_args",
+      "va": "0x7783e9",
+      "length": 21,
+      "original_hex": "6a008b4df883c130518b55f883c23452688cc78600",
+      "patch": false
+    },
+    {
+      "name": "effect_call_dispatch",
+      "va": "0x7783fe",
+      "length": 12,
+      "original_hex": "8b45f48b088b55f452ff5148",
+      "patch": false
+    },
+    {
+      "name": "range_query_args",
+      "va": "0x778481",
+      "length": 29,
+      "original_hex": "8b4d088b51188955ecc745f418fcffffc745f8e80300008d45e4506a04",
+      "patch": false
+    },
+    {
+      "name": "range_query_dispatch",
+      "va": "0x77849e",
+      "length": 12,
+      "original_hex": "8b4dfc8b118b45fc50ff5214",
+      "patch": false
+    },
+    {
+      "name": "poll_call",
+      "va": "0x777d19",
+      "length": 12,
+      "original_hex": "8b55f08b028b4df051ff5064",
+      "patch": false
+    },
+    {
+      "name": "acquire_call",
+      "va": "0x777d75",
+      "length": 21,
+      "original_hex": "8b45f08b088b55f052ff511c3d1e0007807402eb02",
+      "patch": false
+    },
+    {
+      "name": "format_descriptor",
+      "va": "0x86c53c",
+      "length": 24,
+      "original_hex": "18000000100000000100000010010000a400000070e27f00",
+      "patch": false
+    },
+    {
+      "name": "axis_guid_rz_ry",
+      "va": "0x86c7ec",
+      "length": 32,
+      "original_hex": "e3026da3f3c9cf11bfc7444553540000f5026da3f3c9cf11bfc7444553540000",
+      "patch": false
+    },
+    {
+      "name": "axis_guid_rx_z",
+      "va": "0x86c80c",
+      "length": 32,
+      "original_hex": "f4026da3f3c9cf11bfc7444553540000e2026da3f3c9cf11bfc7444553540000",
+      "patch": false
+    },
+    {
+      "name": "axis_guid_y_x",
+      "va": "0x86c82c",
+      "length": 32,
+      "original_hex": "e1026da3f3c9cf11bfc7444553540000e0026da3f3c9cf11bfc7444553540000",
+      "patch": false
+    },
+    {
+      "name": "max_pads",
+      "va": "0x7781b3",
+      "length": 7,
+      "original_hex": "833df012a70002",
+      "patch": false
+    },
+    {
+      "name": "slider_guid",
+      "va": "0x86c7dc",
+      "length": 16,
+      "original_hex": "e4026da3f3c9cf11bfc7444553540000",
+      "patch": false
+    }
+  ]
+}

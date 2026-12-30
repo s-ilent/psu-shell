@@ -1,0 +1,75 @@
+site	return	target	classification	evidence
+0x00557140	0x00557145	0x00785690	direct-text	557159 width, 557204 glyph wrapper
+0x00569D9E	0x00569DA3	0x00785690	unclassified	Decoded direct call only
+0x0056C712	0x0056C717	0x00785690	unclassified	Decoded direct call only
+0x0056F09A	0x0056F09F	0x00785690	unclassified	Decoded direct call only
+0x0057085E	0x00570863	0x00785690	unclassified	Decoded direct call only
+0x00578D9A	0x00578D9F	0x00785690	unclassified	Decoded direct call only
+0x0057BC9D	0x0057BCA2	0x00785690	unclassified	Decoded direct call only
+0x0057DD8F	0x0057DD94	0x00785690	unclassified	Decoded direct call only
+0x0057DF99	0x0057DF9E	0x00785690	unclassified	Decoded direct call only
+0x0057EE1F	0x0057EE24	0x00785690	unclassified	Decoded direct call only
+0x0057EFFC	0x0057F001	0x00785690	unclassified	Decoded direct call only
+0x0057F829	0x0057F82E	0x00785690	unclassified	Decoded direct call only
+0x0057FD47	0x0057FD4C	0x00785690	unclassified	Decoded direct call only
+0x005809D4	0x005809D9	0x00785690	unclassified	Decoded direct call only
+0x00580E72	0x00580E77	0x00785690	unclassified	Decoded direct call only
+0x00581FE0	0x00581FE5	0x00785690	unclassified	Decoded direct call only
+0x00582127	0x0058212C	0x00785690	unclassified	Decoded direct call only
+0x005826DA	0x005826DF	0x00785690	unclassified	Decoded direct call only
+0x0058A314	0x0058A319	0x00785690	mixed	58A3D0 icon enqueue; remaining consumers unverified
+0x0058A526	0x0058A52B	0x00785690	unclassified	Decoded direct call only
+0x0058B160	0x0058B165	0x00785690	unclassified	Decoded direct call only
+0x00590E00	0x00590E05	0x00785690	unclassified	Decoded direct call only
+0x005968EE	0x005968F3	0x00785690	cached	+C8/+CC at 596907
+0x0059C0FF	0x0059C104	0x00785690	unclassified	Decoded direct call only
+0x0059CBB2	0x0059CBB7	0x00785690	icon	59CC34/43 XY, 59CC64 icon enqueue
+0x0059E23A	0x0059E23F	0x00785690	unclassified	Decoded direct call only
+0x0059EC8F	0x0059EC94	0x00785690	unclassified	Decoded direct call only
+0x0059EF2C	0x0059EF31	0x00785690	unclassified	Decoded direct call only
+0x0059F3E6	0x0059F3EB	0x00785690	unclassified	Decoded direct call only
+0x005A1B13	0x005A1B18	0x00785690	unclassified	Decoded direct call only
+0x005A1F2D	0x005A1F32	0x00785690	unclassified	Decoded direct call only
+0x005A7AEC	0x005A7AF1	0x00785690	unclassified	Decoded direct call only
+0x005A7CA4	0x005A7CA9	0x00785690	unclassified	Decoded direct call only
+0x005A9538	0x005A953D	0x00785690	unclassified	Decoded direct call only
+0x005A96A6	0x005A96AB	0x00785690	unclassified	Decoded direct call only
+0x005AA65D	0x005AA662	0x00785690	unclassified	Decoded direct call only
+0x005AB315	0x005AB31A	0x00785690	unclassified	Decoded direct call only
+0x005AB46D	0x005AB472	0x00785690	unclassified	Decoded direct call only
+0x005AB718	0x005AB71D	0x00785690	unclassified	Decoded direct call only
+0x005ABB3D	0x005ABB42	0x00785690	unclassified	Decoded direct call only
+0x005AE7EE	0x005AE7F3	0x00785690	cached	+BC/+C0 at 5AE807
+0x005AEB1D	0x005AEB22	0x00785690	cached	+CC/+D0 at 5AEB36
+0x005B3DBB	0x005B3DC0	0x00785690	cached	+CC/+D0 at 5B3DD4
+0x005B61D9	0x005B61DE	0x00785690	unclassified	Decoded direct call only
+0x005B6B5E	0x005B6B63	0x00785690	cached	+CC/+D0 at 5B6B77
+0x005B6E11	0x005B6E16	0x00785690	unclassified	Decoded direct call only
+0x005B7203	0x005B7208	0x00785690	unclassified	Decoded direct call only
+0x005B78EF	0x005B78F4	0x00785690	unclassified	Decoded direct call only
+0x005B7CF8	0x005B7CFD	0x00785690	unclassified	Decoded direct call only
+0x005BB1BE	0x005BB1C3	0x00785690	cached	+CC/+D0 at 5BB1D7
+0x005BB412	0x005BB417	0x00785690	unclassified	Decoded direct call only
+0x005BBCC8	0x005BBCCD	0x00785690	cached	+CC/+D0 at 5BBCE1
+0x005BE06E	0x005BE073	0x00785690	cached	+CC/+D0 at 5BE087
+0x005BE561	0x005BE566	0x00785690	unclassified	Decoded direct call only
+0x005BEA60	0x005BEA65	0x00785690	unclassified	Decoded direct call only
+0x005BEC54	0x005BEC59	0x00785690	mixed	5BED8F icon enqueue; remaining consumers unverified
+0x005BEDCF	0x005BEDD4	0x00785690	unclassified	Decoded direct call only
+0x005BF221	0x005BF226	0x00785690	unclassified	Decoded direct call only
+0x005BF9D2	0x005BF9D7	0x00785690	unclassified	Decoded direct call only
+0x005C01B1	0x005C01B6	0x00785690	unclassified	Decoded direct call only
+0x005C0542	0x005C0547	0x00785690	unclassified	Decoded direct call only
+0x005C065C	0x005C0661	0x00785690	unclassified	Decoded direct call only
+0x005C0899	0x005C089E	0x00785690	unclassified	Decoded direct call only
+0x005C72CC	0x005C72D1	0x00785690	cached	+16E8/+16EC at 5C72E5
+0x005C8E62	0x005C8E67	0x00785690	unclassified	Decoded direct call only
+0x00647E9E	0x00647EA3	0x00785690	unclassified	Decoded direct call only
+0x0066942E	0x00669433	0x00785690	unclassified	Decoded direct call only
+0x0069C776	0x0069C77B	0x00785690	cached	+CC/+D0 at 69C78F
+0x0069C928	0x0069C92D	0x00785690	unclassified	Decoded direct call only
+0x006B6202	0x006B6207	0x00785690	unclassified	Decoded direct call only
+0x006B64EE	0x006B64F3	0x00785690	unclassified	Decoded direct call only
+0x006B768D	0x006B7692	0x00785690	unclassified	Decoded direct call only
+0x006B7AE4	0x006B7AE9	0x00785690	unclassified	Decoded direct call only
+0x006BFB18	0x006BFB1D	0x00785690	unclassified	Decoded direct call only

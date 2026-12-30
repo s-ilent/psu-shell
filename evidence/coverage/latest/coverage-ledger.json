@@ -1,0 +1,67 @@
+{
+  "current": "PSU UI trace v0.34: hooks installed; profile=unified; build=aoti-offline-reference",
+  "source": "Pasted text.txt",
+  "resolution": [
+    3840,
+    2160
+  ],
+  "historical_runs": 34,
+  "static_rows": 815,
+  "counts": {
+    "csd_update": {
+      "native rendering observed; not visually certified": 11,
+      "not observed": 44,
+      "review candidate": 10,
+      "transformation observed; not visually certified": 13,
+      "historical only": 6
+    },
+    "glyph": {
+      "not measured by geometry ledger": 3
+    },
+    "icon_enqueue": {
+      "not measured by geometry ledger": 81
+    },
+    "layout": {
+      "not observed": 29,
+      "review candidate": 2,
+      "transformation observed; not visually certified": 6,
+      "historical only": 14
+    },
+    "layout_alt": {
+      "not observed": 1
+    },
+    "layout_byte": {
+      "not observed": 5
+    },
+    "offset": {
+      "not measured by geometry ledger": 42
+    },
+    "raw": {
+      "not observed": 55,
+      "native rendering observed; not visually certified": 15,
+      "review candidate": 9,
+      "historical only": 2,
+      "transformation observed; not visually certified": 20
+    },
+    "root": {
+      "review candidate": 5,
+      "not observed": 18,
+      "native rendering observed; not visually certified": 8,
+      "transformation observed; not visually certified": 8,
+      "historical only": 4
+    },
+    "screen": {
+      "not measured by geometry ledger": 18
+    },
+    "secondary": {
+      "not measured by geometry ledger": 110
+    },
+    "wrapper": {
+      "review candidate": 17,
+      "historical only": 31,
+      "transformation observed; not visually certified": 24,
+      "not observed": 204
+    }
+  },
+  "warning": "Static direct calls only. Runtime samples are sparse, not independent UI screens. Historical coverage is not current coverage. Review candidates are not confirmed defects. Unobserved calls are not presumed faulty."
+}

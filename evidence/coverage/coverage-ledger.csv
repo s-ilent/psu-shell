@@ -1,0 +1,816 @@
+family,call,candidate_classes,ownership,historical_runs,current_groups,current_samples,current_scaled,current_review_groups,status
+screen,0x00477738,,unresolved,0,0,0,0,0,not measured by geometry ledger
+screen,0x004B7995,,unresolved,0,0,0,0,0,not measured by geometry ledger
+screen,0x004B9A74,,unresolved,0,0,0,0,0,not measured by geometry ledger
+screen,0x004B9C87,TTransWindow; TWindowResultCommon,candidate: 2 caller edges,0,0,0,0,0,not measured by geometry ledger
+screen,0x004BEDFB,,unresolved,0,0,0,0,0,not measured by geometry ledger
+screen,0x004C1240,,unresolved,0,0,0,0,0,not measured by geometry ledger
+screen,0x004C272B,TWindowTextInput,candidate: 2 caller edges,0,0,0,0,0,not measured by geometry ledger
+screen,0x004F52D7,,unresolved,0,0,0,0,0,not measured by geometry ledger
+screen,0x005E4350,,unresolved,0,0,0,0,0,not measured by geometry ledger
+screen,0x005FB255,,unresolved,0,0,0,0,0,not measured by geometry ledger
+screen,0x006A115A,TMapAreaInvation,candidate: 0 caller edges,0,0,0,0,0,not measured by geometry ledger
+screen,0x006A12AB,TMapAreaInvation,candidate: 0 caller edges,0,0,0,0,0,not measured by geometry ledger
+screen,0x006A1820,TMapIconPoint,candidate: 0 caller edges,0,0,0,0,0,not measured by geometry ledger
+screen,0x006A18B2,TMapIconPoint,candidate: 0 caller edges,0,0,0,0,0,not measured by geometry ledger
+screen,0x006A845A,TWindowDataCallback,candidate: 2 caller edges,0,0,0,0,0,not measured by geometry ledger
+screen,0x006A86EA,TWindowDataCallback,candidate: 2 caller edges,0,0,0,0,0,not measured by geometry ledger
+screen,0x006AA232,TMapDisplayer,candidate: 0 caller edges,0,0,0,0,0,not measured by geometry ledger
+screen,0x00753BEC,TAssertWindow; TFukidasiBase; TFukidasiNormal; TFukidasiObject; TFukidasiQuestion; TFukidasiSurprise; TItemExchangeWindowMessage; TOnlineLoadWindow; TQuestUnitTelop; TWindowDialog; TWindowFortuneSlip; TWindowMessage; TWindowMessage2; TWindowMessageNI; TWindowYesNo,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+secondary,0x004015A5,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x00464E85,TOnlineLoadWindow,candidate: 0 caller edges,0,0,0,0,0,not measured by geometry ledger
+secondary,0x0046843C,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x0046A598,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x004728CC,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x0047312A,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x0048936D,TWindowNumber,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+secondary,0x0048941D,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x004899A9,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x00489BAC,TRadarMapManager,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+secondary,0x00489C69,TRadarMapManager,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+secondary,0x00493699,TAssertWindow; TFukidasiWindow; TGuildCardWindow; TItemExchangeWindowMessage; TLogWindow; TMapAnimeMonitor; TMapAreaInvation; TMapIcon; TMapIconPoint; TMapIconSelect; TMessageDisp; TNextPage; TRadarMapCompass; TRadarMapCompassLarge; TRadarMapFrame; TRateDispWindow; TSaveWindow; TSaveWindowCtrl; TWindowAP; TWindowAPHelp; TWindowAPSmallHelp; TWindowActionPalette; TWindowCP; TWindowCharaMakeBack; TWindowCharaMakeEdit; TWindowCharaMakeRace; TWindowCommon; TWindowCommonActive; TWindowCompareItem; TWindowDialog; TWindowFPS; TWindowFortuneSlip; TWindowKey; TWindowLevelUp; TWindowList; TWindowLockOnInfo; TWindowMessage; TWindowMessage2; TWindowMessageNI; TWindowOneShotCSD; TWindowPage; TWindowPossessionParam; TWindowResultCommon; TWindowResultRanking; TWindowResultSection; TWindowResultTotal; TWindowSelect; TWindowSelectClock; TWindowSelectNumber; TWindowSelectNumberCoin; TWindowSelectSirent; TWindowSelectStar; TWindowServerName; TWindowShopName; TWindowSort; TWindowStatusBase; TWindowStatusItem; TWindowStatusPlayer; TWindowStatusProduct; TWindowTextInput; TWindowTitle; TWindowYesNo,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+secondary,0x00493D2D,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x004964B5,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x0049B81D,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x0049F712,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x004B37A7,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x004B3905,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x004B39C0,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x004B7196,TFontDispManager,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+secondary,0x004B7C53,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x004C85BA,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x004F387B,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x0050BC2F,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x0051709A,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x00550AE0,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x0056448D,TFukidasiBase; TFukidasiNormal; TFukidasiObject; TFukidasiQuestion; TFukidasiSurprise,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+secondary,0x00564522,TAssertWindow; TCasinoLineWindow; TFukidasi; TFukidasiBase; TFukidasiNormal; TFukidasiObject; TFukidasiQuestion; TFukidasiSurprise; TFukidasiWindow; TGuildCardWindow; TItemExchangeWindowMessage; TLineWindow; TLineWindowCore; TLogWindow; TLogWindowSelect; TMessageDisp; TNextPage; TRadarMap; TRadarMapCompass; TRadarMapCompassLarge; TRadarMapFrame; TRateDispWindow; TSaveWindow; TSaveWindowCtrl; TServerLineWindow; TWindowAP; TWindowAPHelp; TWindowAPSmallHelp; TWindowActionPalette; TWindowCP; TWindowCasinoCoin; TWindowCasinoMeseta; TWindowCommon; TWindowCommonActive; TWindowCompareItem; TWindowCore; TWindowCursor; TWindowDialog; TWindowFPS; TWindowFortuneSlip; TWindowKey; TWindowKeyCtrl; TWindowLevelUp; TWindowList; TWindowLockOnInfo; TWindowMailMessage; TWindowMessage; TWindowMessage2; TWindowMessageNI; TWindowNumber; TWindowOneShotCSD; TWindowPage; TWindowPossessionParam; TWindowResultCommon; TWindowResultRanking; TWindowResultSection; TWindowResultTotal; TWindowSelect; TWindowSelectClock; TWindowSelectNumber; TWindowSelectNumberCoin; TWindowSelectSirent; TWindowSelectStar; TWindowServerName; TWindowShopName; TWindowSort; TWindowStatusBase; TWindowStatusItem; TWindowStatusPlayer; TWindowStatusProduct; TWindowTextInput; TWindowTitle; TWindowYesNo,candidate: 2 caller edges,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005687DD,TFukidasiBase; TFukidasiNormal; TFukidasiObject; TFukidasiQuestion; TFukidasiSurprise,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+secondary,0x00568BEC,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x0056AD57,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x0056F6B2,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x00571ADA,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x00571B67,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005734A4,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x0057477B,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x00575F3B,TWindowDataCallback; TWindowList; TWindowSelect; TWindowSelectSirent; TWindowSort; TWindowYesNo,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+secondary,0x0057BE5C,TAssertWindow; TItemExchangeWindowMessage; TWindowDialog; TWindowMessage; TWindowMessage2; TWindowMessageNI; TWindowYesNo,candidate: 0 caller edges,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005812ED,TWindowStopWatch,candidate: 2 caller edges,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005823EB,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005824A8,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005828C3,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x00583892,TFukidasiBase; TFukidasiNormal; TFukidasiObject; TFukidasiQuestion; TFukidasiSurprise,candidate: 0 caller edges,0,0,0,0,0,not measured by geometry ledger
+secondary,0x00586086,TFukidasiBase; TFukidasiNormal; TFukidasiObject; TFukidasiQuestion; TFukidasiSurprise,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+secondary,0x0058621D,TFukidasiBase; TFukidasiNormal; TFukidasiObject; TFukidasiQuestion; TFukidasiSurprise,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+secondary,0x0058A04B,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x0058C2A5,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x0058EB98,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x00593280,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x00594A8C,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005963A8,TWindowNumber,candidate: 2 caller edges,0,0,0,0,0,not measured by geometry ledger
+secondary,0x0059AD39,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005A0959,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005A177B,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005A72D2,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005A77A5,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005AA641,TWindowCharaMakeEdit,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005AD036,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005B015D,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005B0441,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005B8281,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005B8EC6,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005BA2D6,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005C1749,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005C4AB0,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005C4D11,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005D0F76,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005D1A67,TSuccessionWindowCtrl,candidate: 2 caller edges,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005D1F66,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005D240B,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005D5362,TRadarMapManager,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005D6144,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005E3B9F,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005E3C4F,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005E3D1F,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005E3DD7,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005E3E97,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005E3F77,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005E4069,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005E474A,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005E4933,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005E4AA3,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005E4BFA,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005E4DE7,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005E4F9F,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005E5143,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005E52B3,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005E540A,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005E55D7,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005E58FD,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005F9C99,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005FA5C5,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005FAACE,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x005FEDFE,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x00648476,TQuestUnitTelop,candidate: 0 caller edges,0,0,0,0,0,not measured by geometry ledger
+secondary,0x0064AD6C,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x0064B19E,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x0064BFAE,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x0064C7FF,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x0064D42C,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x006A610F,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x006A6D2D,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x006B3198,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x006B67B8,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x006B6A58,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x006B7060,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x006BFD08,TWindowFortuneSlip,candidate: 0 caller edges,0,0,0,0,0,not measured by geometry ledger
+secondary,0x00761B0E,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x007621B4,,unresolved,0,0,0,0,0,not measured by geometry ledger
+secondary,0x00762273,,unresolved,0,0,0,0,0,not measured by geometry ledger
+offset,0x00493C3B,TAssertWindow; TFukidasiWindow; TGuildCardWindow; TItemExchangeWindowMessage; TLogWindow; TMapAnimeMonitor; TMessageDisp; TRadarMapCompass; TRadarMapCompassLarge; TRadarMapFrame; TRateDispWindow; TSaveWindow; TSaveWindowCtrl; TWindowAPHelp; TWindowAPSmallHelp; TWindowCP; TWindowCasinoCoin; TWindowCasinoMeseta; TWindowCharaMakeBack; TWindowCharaMakeEdit; TWindowCharaMakeRace; TWindowCommon; TWindowCommonActive; TWindowCompareItem; TWindowCursor; TWindowDialog; TWindowFPS; TWindowFortuneSlip; TWindowKey; TWindowList; TWindowLockOnInfo; TWindowMessage; TWindowMessage2; TWindowMessageNI; TWindowPage; TWindowPossessionParam; TWindowResultCommon; TWindowResultRanking; TWindowResultSection; TWindowResultTotal; TWindowSelect; TWindowSelectClock; TWindowSelectNumber; TWindowSelectNumberCoin; TWindowSelectSirent; TWindowSelectStar; TWindowServerName; TWindowShopName; TWindowSort; TWindowStatusBase; TWindowStatusItem; TWindowStatusPlayer; TWindowStatusProduct; TWindowTextInput; TWindowTitle; TWindowYesNo,candidate: 2 caller edges,0,0,0,0,0,not measured by geometry ledger
+offset,0x004BEE07,,unresolved,0,0,0,0,0,not measured by geometry ledger
+offset,0x00563B37,TAssertWindow; TCasinoLineWindow; TFukidasi; TFukidasiBase; TFukidasiNormal; TFukidasiObject; TFukidasiQuestion; TFukidasiSurprise; TFukidasiWindow; TGuildCardWindow; TItemExchangeWindowMessage; TLineWindow; TLineWindowCore; TLogWindow; TLogWindowSelect; TMessageDisp; TNextPage; TRadarMap; TRadarMapCompass; TRadarMapCompassLarge; TRadarMapFrame; TRateDispWindow; TSaveWindow; TSaveWindowCtrl; TServerLineWindow; TWindowAP; TWindowAPHelp; TWindowAPSmallHelp; TWindowActionPalette; TWindowCP; TWindowCasinoCoin; TWindowCasinoMeseta; TWindowCommon; TWindowCommonActive; TWindowCompareItem; TWindowCore; TWindowCursor; TWindowDialog; TWindowFPS; TWindowFortuneSlip; TWindowKey; TWindowKeyCtrl; TWindowLevelUp; TWindowLockOnInfo; TWindowMessage; TWindowMessage2; TWindowMessageNI; TWindowNumber; TWindowOneShotCSD; TWindowPage; TWindowPossessionParam; TWindowResultCommon; TWindowResultRanking; TWindowResultSection; TWindowResultTotal; TWindowSelectClock; TWindowSelectNumber; TWindowSelectNumberCoin; TWindowSelectStar; TWindowServerName; TWindowShopName; TWindowStatusBase; TWindowStatusItem; TWindowStatusPlayer; TWindowStatusProduct; TWindowTextInput; TWindowTitle; TWindowYesNo,candidate: 0 caller edges,0,0,0,0,0,not measured by geometry ledger
+offset,0x00563B85,TAssertWindow; TCasinoLineWindow; TFukidasi; TFukidasiBase; TFukidasiNormal; TFukidasiObject; TFukidasiQuestion; TFukidasiSurprise; TFukidasiWindow; TGuildCardWindow; TItemExchangeWindowMessage; TLineWindow; TLineWindowCore; TLogWindow; TLogWindowSelect; TMessageDisp; TNextPage; TRadarMap; TRadarMapCompass; TRadarMapCompassLarge; TRadarMapFrame; TRateDispWindow; TSaveWindow; TSaveWindowCtrl; TServerLineWindow; TWindowAP; TWindowAPHelp; TWindowAPSmallHelp; TWindowActionPalette; TWindowCP; TWindowCasinoCoin; TWindowCasinoMeseta; TWindowCommon; TWindowCommonActive; TWindowCompareItem; TWindowCore; TWindowCursor; TWindowDialog; TWindowFPS; TWindowFortuneSlip; TWindowKey; TWindowKeyCtrl; TWindowLevelUp; TWindowList; TWindowLockOnInfo; TWindowMessage; TWindowMessage2; TWindowMessageNI; TWindowNumber; TWindowOneShotCSD; TWindowPage; TWindowPossessionParam; TWindowResultCommon; TWindowResultRanking; TWindowResultSection; TWindowResultTotal; TWindowSelect; TWindowSelectClock; TWindowSelectNumber; TWindowSelectNumberCoin; TWindowSelectSirent; TWindowSelectStar; TWindowServerName; TWindowShopName; TWindowSort; TWindowStatusBase; TWindowStatusItem; TWindowStatusPlayer; TWindowStatusProduct; TWindowTextInput; TWindowTitle; TWindowYesNo,candidate: 0 caller edges,0,0,0,0,0,not measured by geometry ledger
+offset,0x00568C27,,unresolved,0,0,0,0,0,not measured by geometry ledger
+offset,0x0056F6ED,,unresolved,0,0,0,0,0,not measured by geometry ledger
+offset,0x00572B5F,TAssertWindow; TFukidasiWindow; TItemExchangeWindowMessage; TLogWindow; TMessageDisp; TSaveWindow; TWindowCommon; TWindowCommonActive; TWindowCompareItem; TWindowFortuneSlip; TWindowLockOnInfo; TWindowMessage; TWindowMessage2; TWindowMessageNI; TWindowResultCommon; TWindowResultRanking; TWindowResultSection; TWindowResultTotal; TWindowSelectClock; TWindowSelectNumber; TWindowSelectNumberCoin; TWindowSelectStar,candidate: 0 caller edges,0,0,0,0,0,not measured by geometry ledger
+offset,0x0057516B,TWindowDialog; TWindowYesNo,candidate: 0 caller edges,0,0,0,0,0,not measured by geometry ledger
+offset,0x005754C1,TWindowDialog; TWindowYesNo,candidate: 0 caller edges,0,0,0,0,0,not measured by geometry ledger
+offset,0x00578884,TWindowList,candidate: 0 caller edges,0,0,0,0,0,not measured by geometry ledger
+offset,0x0057D818,TWindowSelect; TWindowSelectSirent; TWindowSort,candidate: 0 caller edges,0,0,0,0,0,not measured by geometry ledger
+offset,0x00581347,TWindowStopWatch,candidate: 2 caller edges,0,0,0,0,0,not measured by geometry ledger
+offset,0x0058243F,,unresolved,0,0,0,0,0,not measured by geometry ledger
+offset,0x005824FC,,unresolved,0,0,0,0,0,not measured by geometry ledger
+offset,0x00582917,,unresolved,0,0,0,0,0,not measured by geometry ledger
+offset,0x0058B020,TWindowKey,candidate: 0 caller edges,0,0,0,0,0,not measured by geometry ledger
+offset,0x0058C2F9,,unresolved,0,0,0,0,0,not measured by geometry ledger
+offset,0x00593298,,unresolved,0,0,0,0,0,not measured by geometry ledger
+offset,0x00594EE0,,unresolved,0,0,0,0,0,not measured by geometry ledger
+offset,0x00594FC0,,unresolved,0,0,0,0,0,not measured by geometry ledger
+offset,0x0059DBDF,,unresolved,0,0,0,0,0,not measured by geometry ledger
+offset,0x0059E306,TRadarMapFrame,candidate: 0 caller edges,0,0,0,0,0,not measured by geometry ledger
+offset,0x0059FDBA,TWindowPlayerCtrl,candidate: 2 caller edges,0,0,0,0,0,not measured by geometry ledger
+offset,0x005A09AD,,unresolved,0,0,0,0,0,not measured by geometry ledger
+offset,0x005A17B7,,unresolved,0,0,0,0,0,not measured by geometry ledger
+offset,0x005A26C8,,unresolved,0,0,0,0,0,not measured by geometry ledger
+offset,0x005A26F3,,unresolved,0,0,0,0,0,not measured by geometry ledger
+offset,0x005D395E,,unresolved,0,0,0,0,0,not measured by geometry ledger
+offset,0x0061BFD1,,unresolved,0,0,0,0,0,not measured by geometry ledger
+offset,0x0061C217,,unresolved,0,0,0,0,0,not measured by geometry ledger
+offset,0x0061D4FA,TWindowMailMessage,candidate: 0 caller edges,0,0,0,0,0,not measured by geometry ledger
+offset,0x00648EA5,,unresolved,0,0,0,0,0,not measured by geometry ledger
+offset,0x0064C2CC,,unresolved,0,0,0,0,0,not measured by geometry ledger
+offset,0x00678390,,unresolved,0,0,0,0,0,not measured by geometry ledger
+offset,0x006885D8,,unresolved,0,0,0,0,0,not measured by geometry ledger
+offset,0x0068979D,,unresolved,0,0,0,0,0,not measured by geometry ledger
+offset,0x00695613,,unresolved,0,0,0,0,0,not measured by geometry ledger
+offset,0x00695943,,unresolved,0,0,0,0,0,not measured by geometry ledger
+offset,0x006A84AE,TWindowDataCallback,candidate: 2 caller edges,0,0,0,0,0,not measured by geometry ledger
+offset,0x006A8500,TWindowDataCallback,candidate: 2 caller edges,0,0,0,0,0,not measured by geometry ledger
+offset,0x006A873E,TWindowDataCallback,candidate: 2 caller edges,0,0,0,0,0,not measured by geometry ledger
+offset,0x006A8790,TWindowDataCallback,candidate: 2 caller edges,0,0,0,0,0,not measured by geometry ledger
+root,0x00493707,TRadarMapCompass; TRadarMapCompassLarge; TRadarMapFrame; TWindowActionPalette; TWindowCP,candidate: 1 caller edges,1,5,32,8,3,review candidate
+root,0x00495659,,unresolved,0,0,0,0,0,not observed
+root,0x00557298,,unresolved,1,2,4,0,0,native rendering observed; not visually certified
+root,0x0056775A,TWindowOneShotCSD,candidate: 0 caller edges,0,0,0,0,0,not observed
+root,0x00569266,,unresolved,0,0,0,0,0,not observed
+root,0x0056A2A5,,unresolved,0,0,0,0,0,not observed
+root,0x0056C5E4,TWindowAP,candidate: 0 caller edges,4,2,24,24,0,transformation observed; not visually certified
+root,0x0056F186,TWindowAPHelp,candidate: 0 caller edges,4,1,43,43,0,transformation observed; not visually certified
+root,0x0056F4A6,TWindowAPSmallHelp,candidate: 0 caller edges,0,0,0,0,0,not observed
+root,0x00570261,TWindowCP,candidate: 0 caller edges,0,0,0,0,0,not observed
+root,0x005727F2,TNextPage,candidate: 0 caller edges,5,1,76,60,1,review candidate
+root,0x005737B0,TAssertWindow; TItemExchangeWindowMessage; TSaveWindow; TWindowCommon; TWindowCommonActive; TWindowCompareItem; TWindowDialog; TWindowFortuneSlip; TWindowMessage; TWindowMessage2; TWindowMessageNI; TWindowPage; TWindowYesNo,candidate: 0 caller edges,5,8,328,328,0,transformation observed; not visually certified
+root,0x00574F79,TWindowCursor,candidate: 0 caller edges,5,1,32,32,0,transformation observed; not visually certified
+root,0x00581F65,TWindowCasinoCoin; TWindowCasinoMeseta; TWindowServerName; TWindowTitle,candidate: 0 caller edges,2,1,12,12,0,transformation observed; not visually certified
+root,0x0058B2E2,TWindowKey,candidate: 0 caller edges,0,0,0,0,0,not observed
+root,0x0058D51B,,unresolved,0,0,0,0,0,not observed
+root,0x00590AF5,,unresolved,2,0,0,0,0,historical only
+root,0x005959BE,TWindowLevelUp,candidate: 0 caller edges,0,0,0,0,0,not observed
+root,0x005969A5,TWindowStatusBase; TWindowStatusItem; TWindowStatusPlayer; TWindowStatusProduct,candidate: 0 caller edges,0,0,0,0,0,not observed
+root,0x0059B4F6,TWindowFPS,candidate: 0 caller edges,0,0,0,0,0,not observed
+root,0x0059EC2E,TWindowPossessionParam,candidate: 0 caller edges,2,1,4,0,1,review candidate
+root,0x0059F380,TWindowShopName,candidate: 0 caller edges,2,1,4,0,1,review candidate
+root,0x005A8A36,TWindowCharaMakeBack,candidate: 0 caller edges,4,2,16,0,0,native rendering observed; not visually certified
+root,0x005ACADA,TWindowCharaMakeRace,candidate: 0 caller edges,4,1,4,0,0,native rendering observed; not visually certified
+root,0x005AD416,,unresolved,0,0,0,0,0,not observed
+root,0x005AE35A,,unresolved,0,0,0,0,0,not observed
+root,0x005AE875,TMessageDisp,candidate: 0 caller edges,1,2,12,12,0,transformation observed; not visually certified
+root,0x005AEBA5,TRateDispWindow,candidate: 0 caller edges,1,2,4,4,0,transformation observed; not visually certified
+root,0x005C206A,,unresolved,1,2,4,0,0,native rendering observed; not visually certified
+root,0x005C7345,TWindowResultRanking,candidate: 0 caller edges,0,0,0,0,0,not observed
+root,0x005CA4E5,TSaveWindowCtrl,candidate: 0 caller edges,0,0,0,0,0,not observed
+root,0x005CA518,TSaveWindowCtrl,candidate: 0 caller edges,0,0,0,0,0,not observed
+root,0x005D1738,,unresolved,5,2,4,0,0,native rendering observed; not visually certified
+root,0x0061AEE0,TGuildCardWindow,candidate: 0 caller edges,0,0,0,0,0,not observed
+root,0x00649781,,unresolved,5,2,24,0,0,native rendering observed; not visually certified
+root,0x006497B0,,unresolved,5,1,4,0,0,native rendering observed; not visually certified
+root,0x006497F3,,unresolved,0,0,0,0,0,not observed
+root,0x0064981F,,unresolved,0,0,0,0,0,not observed
+root,0x0064A458,,unresolved,0,0,0,0,0,not observed
+root,0x0064A65A,,unresolved,5,1,4,0,0,native rendering observed; not visually certified
+root,0x0064DA4E,,unresolved,5,4,36,0,0,native rendering observed; not visually certified
+root,0x0064DD20,TWindowCharaMakeEdit,candidate: 0 caller edges,5,7,24,0,0,native rendering observed; not visually certified
+root,0x006A1B2A,TMapAnimeMonitor; TMapIcon; TMapIconSelect,candidate: 0 caller edges,0,0,0,0,0,not observed
+raw,0x00472C1C,,unresolved,0,0,0,0,0,not observed
+raw,0x00495FAE,,unresolved,0,0,0,0,0,not observed
+raw,0x004960C2,,unresolved,0,0,0,0,0,not observed
+raw,0x004960E6,,unresolved,0,0,0,0,0,not observed
+raw,0x00496137,,unresolved,0,0,0,0,0,not observed
+raw,0x0049F57A,,unresolved,0,0,0,0,0,not observed
+raw,0x0049F5A3,,unresolved,0,0,0,0,0,not observed
+raw,0x004A0ED2,,unresolved,0,0,0,0,0,not observed
+raw,0x004A3552,,unresolved,0,0,0,0,0,not observed
+raw,0x004A3762,,unresolved,1,1,3,0,0,native rendering observed; not visually certified
+raw,0x004B384A,,unresolved,0,0,0,0,0,not observed
+raw,0x004B38B2,,unresolved,2,1,3,0,0,native rendering observed; not visually certified
+raw,0x004B60EA,,unresolved,3,0,0,0,0,historical only
+raw,0x004B73DA,TFontDispManager,candidate: 1 caller edges,0,0,0,0,0,not observed
+raw,0x004B75E5,TFontDispManager,candidate: 1 caller edges,0,0,0,0,0,not observed
+raw,0x004B767B,TQuestUnitTelop,candidate: 1 caller edges,2,1,3,0,0,native rendering observed; not visually certified
+raw,0x004F3790,,unresolved,0,0,0,0,0,not observed
+raw,0x0050BCAD,,unresolved,2,1,3,3,0,transformation observed; not visually certified
+raw,0x0050BCC3,,unresolved,2,1,3,3,0,transformation observed; not visually certified
+raw,0x0050BCD9,,unresolved,2,1,3,3,0,transformation observed; not visually certified
+raw,0x0050BCEF,,unresolved,2,1,3,3,0,transformation observed; not visually certified
+raw,0x00550C6C,,unresolved,0,0,0,0,0,not observed
+raw,0x0056C8DE,TWindowAP,candidate: 1 caller edges,0,0,0,0,0,not observed
+raw,0x005738E8,TWindowResultSection; TWindowResultTotal,candidate: 1 caller edges,1,1,3,3,0,transformation observed; not visually certified
+raw,0x005759E3,,unresolved,0,0,0,0,0,not observed
+raw,0x00575A86,,unresolved,0,0,0,0,0,not observed
+raw,0x00575B26,,unresolved,0,0,0,0,0,not observed
+raw,0x00576FF3,TWindowList; TWindowSelect; TWindowSelectSirent; TWindowSort,candidate: 1 caller edges,0,0,0,0,0,not observed
+raw,0x00577170,TWindowList; TWindowSelect; TWindowSelectSirent; TWindowSort,candidate: 1 caller edges,0,0,0,0,0,not observed
+raw,0x00577249,TWindowList; TWindowSelect; TWindowSelectSirent; TWindowSort,candidate: 1 caller edges,0,0,0,0,0,not observed
+raw,0x0057F0C8,TWindowSelectClock; TWindowSelectNumber; TWindowSelectNumberCoin,candidate: 0 caller edges,0,0,0,0,0,not observed
+raw,0x00580B66,TWindowTextInput,candidate: 0 caller edges,0,0,0,0,0,not observed
+raw,0x0058403F,TFukidasiBase; TFukidasiNormal; TFukidasiObject,candidate: 0 caller edges,5,1,3,3,0,transformation observed; not visually certified
+raw,0x00584057,TFukidasiBase; TFukidasiNormal; TFukidasiObject,candidate: 0 caller edges,5,1,3,3,0,transformation observed; not visually certified
+raw,0x0058406C,TFukidasiBase; TFukidasiNormal; TFukidasiObject,candidate: 0 caller edges,5,1,3,3,0,transformation observed; not visually certified
+raw,0x00584098,TFukidasiBase; TFukidasiNormal; TFukidasiObject,candidate: 0 caller edges,1,1,3,3,0,transformation observed; not visually certified
+raw,0x005840B8,TFukidasiBase; TFukidasiNormal; TFukidasiObject,candidate: 0 caller edges,1,1,3,3,0,transformation observed; not visually certified
+raw,0x005840DF,TFukidasiBase; TFukidasiNormal; TFukidasiObject,candidate: 0 caller edges,5,1,3,3,0,transformation observed; not visually certified
+raw,0x00584100,TFukidasiBase; TFukidasiNormal; TFukidasiObject,candidate: 0 caller edges,5,1,3,3,0,transformation observed; not visually certified
+raw,0x00584120,TFukidasiBase; TFukidasiNormal; TFukidasiObject,candidate: 0 caller edges,5,1,3,3,0,transformation observed; not visually certified
+raw,0x00584140,TFukidasiBase; TFukidasiNormal; TFukidasiObject,candidate: 0 caller edges,5,1,3,3,0,transformation observed; not visually certified
+raw,0x0058416B,TFukidasiBase; TFukidasiNormal; TFukidasiObject,candidate: 0 caller edges,1,1,3,3,0,transformation observed; not visually certified
+raw,0x0058418B,TFukidasiBase; TFukidasiNormal; TFukidasiObject,candidate: 0 caller edges,1,1,3,3,0,transformation observed; not visually certified
+raw,0x005841B2,TFukidasiBase; TFukidasiNormal; TFukidasiObject,candidate: 0 caller edges,5,1,3,3,0,transformation observed; not visually certified
+raw,0x005841D3,TFukidasiBase; TFukidasiNormal; TFukidasiObject,candidate: 0 caller edges,1,1,3,3,0,transformation observed; not visually certified
+raw,0x00586ACD,TFukidasiCtrl,candidate: 0 caller edges,0,0,0,0,0,not observed
+raw,0x00588B89,TFukidasiQuestion,candidate: 0 caller edges,0,0,0,0,0,not observed
+raw,0x00588BB4,TFukidasiQuestion,candidate: 0 caller edges,0,0,0,0,0,not observed
+raw,0x00588BD4,TFukidasiQuestion,candidate: 0 caller edges,0,0,0,0,0,not observed
+raw,0x00588C10,TFukidasiQuestion,candidate: 0 caller edges,0,0,0,0,0,not observed
+raw,0x00588C49,TFukidasiQuestion,candidate: 0 caller edges,0,0,0,0,0,not observed
+raw,0x00588C71,TFukidasiQuestion,candidate: 0 caller edges,0,0,0,0,0,not observed
+raw,0x00588C91,TFukidasiQuestion,candidate: 0 caller edges,0,0,0,0,0,not observed
+raw,0x00588CC2,TFukidasiQuestion,candidate: 0 caller edges,0,0,0,0,0,not observed
+raw,0x00588CEE,TFukidasiQuestion,candidate: 0 caller edges,0,0,0,0,0,not observed
+raw,0x00588D03,TFukidasiQuestion,candidate: 0 caller edges,0,0,0,0,0,not observed
+raw,0x00589855,TFukidasiSurprise,candidate: 0 caller edges,0,0,0,0,0,not observed
+raw,0x00589881,TFukidasiSurprise,candidate: 0 caller edges,0,0,0,0,0,not observed
+raw,0x005898A1,TFukidasiSurprise,candidate: 0 caller edges,0,0,0,0,0,not observed
+raw,0x005898C8,TFukidasiSurprise,candidate: 0 caller edges,0,0,0,0,0,not observed
+raw,0x005898F1,TFukidasiSurprise,candidate: 0 caller edges,0,0,0,0,0,not observed
+raw,0x0058991C,TFukidasiSurprise,candidate: 0 caller edges,0,0,0,0,0,not observed
+raw,0x0058993C,TFukidasiSurprise,candidate: 0 caller edges,0,0,0,0,0,not observed
+raw,0x00589963,TFukidasiSurprise,candidate: 0 caller edges,0,0,0,0,0,not observed
+raw,0x00589983,TFukidasiSurprise,candidate: 0 caller edges,0,0,0,0,0,not observed
+raw,0x00589997,TFukidasiSurprise,candidate: 0 caller edges,0,0,0,0,0,not observed
+raw,0x0058A5D1,TFukidasiWindow,candidate: 0 caller edges,0,0,0,0,0,not observed
+raw,0x0058EF2D,,unresolved,0,0,0,0,0,not observed
+raw,0x0058F04F,,unresolved,0,0,0,0,0,not observed
+raw,0x0058F171,,unresolved,0,0,0,0,0,not observed
+raw,0x0059400E,,unresolved,5,1,3,3,1,review candidate
+raw,0x0059407F,,unresolved,5,1,3,3,1,review candidate
+raw,0x00596538,TWindowNumber,candidate: 2 caller edges,0,0,0,0,0,not observed
+raw,0x00597F45,TWindowStatusItem,candidate: 1 caller edges,0,0,0,0,0,not observed
+raw,0x00597F57,TWindowStatusItem,candidate: 1 caller edges,0,0,0,0,0,not observed
+raw,0x00597F66,TWindowStatusItem,candidate: 1 caller edges,0,0,0,0,0,not observed
+raw,0x0059AF06,,unresolved,3,1,3,0,1,review candidate
+raw,0x005A2121,TLogWindow,candidate: 0 caller edges,0,0,0,0,0,not observed
+raw,0x005A47B1,,unresolved,0,0,0,0,0,not observed
+raw,0x005A6147,,unresolved,0,0,0,0,0,not observed
+raw,0x005A6307,,unresolved,0,0,0,0,0,not observed
+raw,0x005A6464,,unresolved,0,0,0,0,0,not observed
+raw,0x005A65DA,,unresolved,0,0,0,0,0,not observed
+raw,0x005A65ED,,unresolved,0,0,0,0,0,not observed
+raw,0x005A6A2A,,unresolved,0,0,0,0,0,not observed
+raw,0x005C1855,,unresolved,0,0,0,0,0,not observed
+raw,0x005C190B,,unresolved,0,0,0,0,0,not observed
+raw,0x005C19C5,,unresolved,5,1,3,3,0,transformation observed; not visually certified
+raw,0x005C4C1F,,unresolved,0,0,0,0,0,not observed
+raw,0x005D1CBD,,unresolved,0,0,0,0,0,not observed
+raw,0x005D209C,,unresolved,5,1,3,0,0,native rendering observed; not visually certified
+raw,0x005D24CA,,unresolved,0,0,0,0,0,not observed
+raw,0x005D3D51,TRadarMapMainMenu,candidate: 0 caller edges,0,0,0,0,0,not observed
+raw,0x005D59C7,TRadarMapObject,candidate: 1 caller edges,1,1,3,0,1,review candidate
+raw,0x005D62CA,,unresolved,1,1,3,0,0,native rendering observed; not visually certified
+raw,0x005D62E0,,unresolved,1,1,3,0,0,native rendering observed; not visually certified
+raw,0x005D62F6,,unresolved,1,1,3,0,1,review candidate
+raw,0x005D630F,,unresolved,1,1,3,0,0,native rendering observed; not visually certified
+raw,0x0064866E,TQuestUnitTelop,candidate: 0 caller edges,2,1,3,3,0,transformation observed; not visually certified
+raw,0x006AA497,TMapDisplayer,candidate: 0 caller edges,0,0,0,0,0,not observed
+raw,0x00785662,,unresolved,0,0,0,0,0,not observed
+glyph,0x004B874E,TTransWindow; TWindowResultCommon,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+glyph,0x004B8B78,,unresolved,0,0,0,0,0,not measured by geometry ledger
+glyph,0x004B8D82,TWindowMailMessage,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+wrapper,0x00557204,,unresolved,1,2,12,0,2,review candidate
+wrapper,0x0056732E,TSaveWindow; TWindowCasinoMeseta; TWindowServerName; TWindowTitle,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x00567386,TCasinoLineWindow; TLineWindow; TLineWindowCore; TSaveWindow; TServerLineWindow; TWindowCasinoMeseta; TWindowServerName; TWindowTitle,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x005673E3,TRateDispWindow,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x00569E8A,,unresolved,0,0,0,0,0,not observed
+wrapper,0x00569F39,,unresolved,0,0,0,0,0,not observed
+wrapper,0x00569FC2,,unresolved,0,0,0,0,0,not observed
+wrapper,0x0056F0DD,TWindowAPHelp,candidate: 0 caller edges,2,2,12,12,0,transformation observed; not visually certified
+wrapper,0x0057093C,,unresolved,0,0,0,0,0,not observed
+wrapper,0x00570A0C,,unresolved,0,0,0,0,0,not observed
+wrapper,0x00570A90,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005764F7,TWindowSelect; TWindowSelectSirent; TWindowSort,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x0057668A,TWindowSelect; TWindowSelectSirent; TWindowSort,candidate: 1 caller edges,2,2,24,24,0,transformation observed; not visually certified
+wrapper,0x00576994,TWindowSelect; TWindowSelectSirent; TWindowSort,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x00576A7E,TWindowSelect; TWindowSelectSirent; TWindowSort,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x00576C03,TWindowSelect; TWindowSelectSirent; TWindowSort,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x00578E65,TWindowList,candidate: 0 caller edges,0,0,0,0,0,not observed
+wrapper,0x0057BDA0,TAssertWindow; TItemExchangeWindowMessage; TWindowDialog; TWindowMessage; TWindowMessage2; TWindowMessageNI; TWindowYesNo,candidate: 0 caller edges,2,2,48,48,0,transformation observed; not visually certified
+wrapper,0x0057EECF,TWindowSelectNumber,candidate: 0 caller edges,0,0,0,0,0,not observed
+wrapper,0x00580990,TWindowTextInput,candidate: 0 caller edges,0,0,0,0,0,not observed
+wrapper,0x00582099,TWindowCasinoMeseta; TWindowServerName; TWindowTitle,candidate: 0 caller edges,1,2,24,24,0,transformation observed; not visually certified
+wrapper,0x00584E30,TFukidasiBase; TFukidasiNormal; TFukidasiObject; TFukidasiQuestion; TFukidasiSurprise,candidate: 0 caller edges,2,2,30,30,0,transformation observed; not visually certified
+wrapper,0x00584F57,TFukidasiBase; TFukidasiQuestion; TFukidasiSurprise,candidate: 0 caller edges,0,0,0,0,0,not observed
+wrapper,0x00587B43,TFukidasiNormal; TFukidasiObject,candidate: 0 caller edges,1,2,48,48,0,transformation observed; not visually certified
+wrapper,0x0058A473,TFukidasiWindow,candidate: 0 caller edges,0,0,0,0,0,not observed
+wrapper,0x0058A4AA,TFukidasiWindow,candidate: 0 caller edges,0,0,0,0,0,not observed
+wrapper,0x0058B282,TWindowKey,candidate: 0 caller edges,0,0,0,0,0,not observed
+wrapper,0x0058CACB,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005910DA,,unresolved,0,0,0,0,0,not observed
+wrapper,0x00593784,,unresolved,2,2,12,12,2,review candidate
+wrapper,0x00596E58,TWindowStatusItem,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x00596F16,TWindowStatusItem,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x00596FC9,TWindowStatusItem,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x00597009,TWindowStatusItem,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x005970BB,TWindowStatusItem,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x00597229,TWindowStatusItem,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x005972E6,TWindowStatusItem,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x0059739B,TWindowStatusItem,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x0059744F,TWindowStatusItem,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x0059751D,TWindowStatusItem,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x005975CC,TWindowStatusItem,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x0059768B,TWindowStatusItem,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x00597782,TWindowStatusItem,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x00597874,TWindowStatusItem,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x0059798F,TWindowStatusItem,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x00597A9E,TWindowStatusItem,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x00597ADE,TWindowStatusItem,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x00597B21,TWindowStatusItem,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x00598350,TWindowStatusPlayer,candidate: 0 caller edges,0,0,0,0,0,not observed
+wrapper,0x005983EE,TWindowStatusPlayer,candidate: 0 caller edges,0,0,0,0,0,not observed
+wrapper,0x0059843C,TWindowStatusPlayer,candidate: 0 caller edges,0,0,0,0,0,not observed
+wrapper,0x005984DD,TWindowStatusPlayer,candidate: 0 caller edges,0,0,0,0,0,not observed
+wrapper,0x00598585,TWindowStatusPlayer,candidate: 0 caller edges,0,0,0,0,0,not observed
+wrapper,0x00598626,TWindowStatusPlayer,candidate: 0 caller edges,0,0,0,0,0,not observed
+wrapper,0x0059869F,TWindowStatusPlayer,candidate: 0 caller edges,0,0,0,0,0,not observed
+wrapper,0x00598737,TWindowStatusPlayer,candidate: 0 caller edges,0,0,0,0,0,not observed
+wrapper,0x005987CD,TWindowStatusPlayer,candidate: 0 caller edges,0,0,0,0,0,not observed
+wrapper,0x00598864,TWindowStatusPlayer,candidate: 0 caller edges,0,0,0,0,0,not observed
+wrapper,0x005988C2,TWindowStatusPlayer,candidate: 0 caller edges,0,0,0,0,0,not observed
+wrapper,0x005995C0,TWindowStatusProduct,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x00599FAB,TWindowStatusProduct,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x00599FE7,TWindowStatusProduct,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x0059A0F4,TWindowStatusProduct,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x0059A130,TWindowStatusProduct,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x0059C198,TWindowLockOnInfo,candidate: 0 caller edges,1,0,0,0,0,historical only
+wrapper,0x0059ED45,TWindowPossessionParam,candidate: 1 caller edges,2,2,12,0,2,review candidate
+wrapper,0x0059EFE7,TWindowPossessionParam,candidate: 1 caller edges,2,2,12,0,2,review candidate
+wrapper,0x0059F484,,unresolved,2,2,12,0,2,review candidate
+wrapper,0x005A0022,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005A1D86,TLogWindow,candidate: 0 caller edges,0,0,0,0,0,not observed
+wrapper,0x005A1E2A,TLogWindow,candidate: 0 caller edges,0,0,0,0,0,not observed
+wrapper,0x005A299F,TLogWindowSelect,candidate: 0 caller edges,0,0,0,0,0,not observed
+wrapper,0x005A2A08,TLogWindowSelect,candidate: 0 caller edges,0,0,0,0,0,not observed
+wrapper,0x005A2A41,TLogWindowSelect,candidate: 0 caller edges,0,0,0,0,0,not observed
+wrapper,0x005A3FB8,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005A7C38,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005AFCCA,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005AFD01,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005AFD32,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005AFD5F,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005AFDE9,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005AFE1A,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005AFE64,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005AFE8D,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B0310,,unresolved,1,2,12,12,0,transformation observed; not visually certified
+wrapper,0x005B0339,,unresolved,1,2,12,12,0,transformation observed; not visually certified
+wrapper,0x005B1824,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B1895,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B18FF,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B19CB,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B1A34,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B201B,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B215A,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B420C,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B4244,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B4271,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B429D,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B42F7,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B4343,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B4816,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B484E,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B489B,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B498D,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B4E5D,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B4E91,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B4EBF,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B4EF1,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B4F51,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B5081,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B511E,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B5134,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B55CB,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B5689,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B56AE,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B5942,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B59D6,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B5A21,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B5AC8,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B5B55,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B5BD2,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B5C38,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B62C4,TWindowCompareItem,candidate: 0 caller edges,0,0,0,0,0,not observed
+wrapper,0x005B6FBF,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B7060,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B70A2,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B7142,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B73FC,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B7501,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B868D,,unresolved,1,2,12,12,0,transformation observed; not visually certified
+wrapper,0x005B86B6,,unresolved,1,2,12,12,0,transformation observed; not visually certified
+wrapper,0x005B86DF,,unresolved,1,2,12,12,0,transformation observed; not visually certified
+wrapper,0x005B878E,,unresolved,1,2,12,12,0,transformation observed; not visually certified
+wrapper,0x005B87C3,,unresolved,1,2,12,12,0,transformation observed; not visually certified
+wrapper,0x005B87EC,,unresolved,1,2,12,12,0,transformation observed; not visually certified
+wrapper,0x005B8A1A,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B8B75,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B90A9,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B92D3,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B9376,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B959F,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B98CC,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005B9ABF,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BA17E,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BA1A7,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BA1D0,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BA646,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BA679,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BA71D,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BA750,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BA7A3,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BB4BF,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BB578,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BB619,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BB6C1,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BB77D,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BB7A6,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BB7CF,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BC1CC,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BC21E,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BC2CA,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BC3A6,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BC452,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BC4E9,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BC590,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BC633,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BC6D6,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BC779,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BC81C,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BC8BF,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BC962,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BCA05,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BCAA5,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BCB48,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BCBEB,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BE6BC,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BE6DE,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BE6E7,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BE71B,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BE762,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BE796,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BE7E7,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BE816,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BE867,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BE896,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BE8E7,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BE916,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BE967,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BE9EB,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BEA0D,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BEB67,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BEB95,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BEBE6,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BF342,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BF367,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BF3C9,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BF40F,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BF474,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BF4BA,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BF51F,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BF584,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BF5E9,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BF7AF,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BF815,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005BF98E,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005C0260,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005C030C,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005C03BD,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005C03EC,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005C046A,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005C04AF,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005C05EF,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005C0618,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005C0760,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005C07B3,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005C07DC,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005C0949,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005C0991,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005C09B9,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005C09E9,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005C6FAA,TWindowResultRanking,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x005C6FCB,TWindowResultRanking,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x005C7018,TWindowResultRanking,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x005C709C,TWindowResultRanking,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x005C70E9,TWindowResultRanking,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x005C710A,TWindowResultRanking,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x005C7143,TWindowResultRanking,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x005C7164,TWindowResultRanking,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x005C786C,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005C78B9,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005C7996,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005C79E3,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005C7AC0,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005C7B0D,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005C7BEA,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005C7C23,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005C7E6C,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005C7EB9,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005C7F96,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005C7FCF,,unresolved,0,0,0,0,0,not observed
+wrapper,0x005C8635,TWindowResultTotal,candidate: 0 caller edges,0,0,0,0,0,not observed
+wrapper,0x005C8682,TWindowResultTotal,candidate: 0 caller edges,0,0,0,0,0,not observed
+wrapper,0x005C875F,TWindowResultTotal,candidate: 0 caller edges,0,0,0,0,0,not observed
+wrapper,0x005C8786,TWindowResultTotal,candidate: 0 caller edges,0,0,0,0,0,not observed
+wrapper,0x005C88A8,TWindowResultTotal,candidate: 0 caller edges,0,0,0,0,0,not observed
+wrapper,0x005C8FDD,TSaveWindow,candidate: 0 caller edges,2,2,12,12,0,transformation observed; not visually certified
+wrapper,0x005C9046,TSaveWindow,candidate: 0 caller edges,0,0,0,0,0,not observed
+wrapper,0x005D36A3,TRadarMapMainMenu,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x005D3744,TRadarMapMainMenu,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x005D37E6,TRadarMapMainMenu,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x0061AFC9,TGuildCardWindow,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x0061B0AF,TGuildCardWindow,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x0061B191,TGuildCardWindow,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x0061B246,TGuildCardWindow,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x0061B32E,TGuildCardWindow,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x0061B40E,TGuildCardWindow,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x0061B4F8,TGuildCardWindow,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x0061B5FA,TGuildCardWindow,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x0061B75F,TGuildCardWindow,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x00647F9F,,unresolved,0,0,0,0,0,not observed
+wrapper,0x00649937,,unresolved,0,0,0,0,0,not observed
+wrapper,0x006694F7,TWindowSelectClock,candidate: 0 caller edges,0,0,0,0,0,not observed
+wrapper,0x0069CBBA,,unresolved,0,0,0,0,0,not observed
+wrapper,0x0069CC56,,unresolved,0,0,0,0,0,not observed
+wrapper,0x0069CC8B,,unresolved,0,0,0,0,0,not observed
+wrapper,0x0069CD40,,unresolved,0,0,0,0,0,not observed
+wrapper,0x0069CDCA,,unresolved,0,0,0,0,0,not observed
+wrapper,0x006B3421,TRateDispWindow,candidate: 0 caller edges,0,0,0,0,0,not observed
+wrapper,0x006B34BB,TRateDispWindow,candidate: 0 caller edges,0,0,0,0,0,not observed
+wrapper,0x006B35B6,TRateDispWindow,candidate: 0 caller edges,0,0,0,0,0,not observed
+wrapper,0x006B3646,TRateDispWindow,candidate: 0 caller edges,0,0,0,0,0,not observed
+wrapper,0x006B63B7,,unresolved,0,0,0,0,0,not observed
+wrapper,0x006B7D09,,unresolved,0,0,0,0,0,not observed
+wrapper,0x006B7DF8,,unresolved,0,0,0,0,0,not observed
+wrapper,0x006B7EE3,,unresolved,0,0,0,0,0,not observed
+wrapper,0x006BFC0B,TWindowFortuneSlip,candidate: 1 caller edges,0,0,0,0,0,not observed
+wrapper,0x006BFC3A,TWindowFortuneSlip,candidate: 1 caller edges,0,0,0,0,0,not observed
+layout,0x004B7A49,,unresolved,0,0,0,0,0,not observed
+layout,0x004B7A8F,TWindowCharaMakeEdit,candidate: 1 caller edges,2,3,54,48,1,review candidate
+layout,0x004B7ADC,TQuestUnitTelop,candidate: 1 caller edges,2,2,12,12,0,transformation observed; not visually certified
+layout,0x004B8463,TTransWindow; TWindowResultCommon,candidate: 1 caller edges,1,1,6,6,0,transformation observed; not visually certified
+layout,0x005672EA,TAssertWindow; TFukidasiBase; TFukidasiNormal; TFukidasiObject; TFukidasiQuestion; TFukidasiSurprise; TFukidasiWindow; TItemExchangeWindowMessage; TLogWindow; TLogWindowSelect; TRateDispWindow; TSaveWindow; TWindowAPHelp; TWindowCasinoMeseta; TWindowCompareItem; TWindowDialog; TWindowKey; TWindowList; TWindowLockOnInfo; TWindowMessage; TWindowMessage2; TWindowMessageNI; TWindowResultTotal; TWindowSelectClock; TWindowSelectNumber; TWindowServerName; TWindowStatusPlayer; TWindowTextInput; TWindowTitle; TWindowYesNo,candidate: 1 caller edges,2,45,384,336,10,review candidate
+layout,0x005996F0,TWindowStatusProduct,candidate: 1 caller edges,0,0,0,0,0,not observed
+layout,0x0059979D,TWindowStatusProduct,candidate: 1 caller edges,0,0,0,0,0,not observed
+layout,0x0059989B,TWindowStatusProduct,candidate: 1 caller edges,0,0,0,0,0,not observed
+layout,0x0059990D,TWindowStatusProduct,candidate: 1 caller edges,0,0,0,0,0,not observed
+layout,0x005999F0,TWindowStatusProduct,candidate: 1 caller edges,0,0,0,0,0,not observed
+layout,0x00599AC0,TWindowStatusProduct,candidate: 1 caller edges,0,0,0,0,0,not observed
+layout,0x00599CC7,TWindowStatusProduct,candidate: 1 caller edges,0,0,0,0,0,not observed
+layout,0x00599D86,TWindowStatusProduct,candidate: 1 caller edges,0,0,0,0,0,not observed
+layout,0x00599EA1,TWindowStatusProduct,candidate: 1 caller edges,0,0,0,0,0,not observed
+layout,0x005AF1E4,,unresolved,0,0,0,0,0,not observed
+layout,0x005AF2B1,,unresolved,0,0,0,0,0,not observed
+layout,0x005AF403,,unresolved,0,0,0,0,0,not observed
+layout,0x005B51BF,,unresolved,0,0,0,0,0,not observed
+layout,0x005B7640,,unresolved,0,0,0,0,0,not observed
+layout,0x005B77CD,,unresolved,0,0,0,0,0,not observed
+layout,0x005BCCF9,,unresolved,0,0,0,0,0,not observed
+layout,0x005BCE31,,unresolved,0,0,0,0,0,not observed
+layout,0x005BCF09,,unresolved,0,0,0,0,0,not observed
+layout,0x005BCFA8,,unresolved,0,0,0,0,0,not observed
+layout,0x005BD083,,unresolved,0,0,0,0,0,not observed
+layout,0x005BD14A,,unresolved,0,0,0,0,0,not observed
+layout,0x005BD211,,unresolved,0,0,0,0,0,not observed
+layout,0x005BD2D8,,unresolved,0,0,0,0,0,not observed
+layout,0x005BD39F,,unresolved,0,0,0,0,0,not observed
+layout,0x005BD466,,unresolved,0,0,0,0,0,not observed
+layout,0x005BD52D,,unresolved,0,0,0,0,0,not observed
+layout,0x005BD603,,unresolved,0,0,0,0,0,not observed
+layout,0x005BD707,,unresolved,0,0,0,0,0,not observed
+layout,0x005BD7D0,,unresolved,0,0,0,0,0,not observed
+layout,0x005C1404,TWindowCasinoCoin; TWindowSelectNumberCoin,candidate: 1 caller edges,0,0,0,0,0,not observed
+layout,0x005C1491,TWindowCasinoCoin; TWindowSelectNumberCoin,candidate: 1 caller edges,0,0,0,0,0,not observed
+layout,0x005C151A,TWindowCasinoCoin; TWindowSelectNumberCoin,candidate: 1 caller edges,0,0,0,0,0,not observed
+layout,0x005C502A,TWindowResultCommon,candidate: 0 caller edges,0,0,0,0,0,not observed
+layout,0x005C50F3,TWindowResultCommon,candidate: 0 caller edges,0,0,0,0,0,not observed
+layout,0x005C51E6,TWindowResultCommon,candidate: 0 caller edges,0,0,0,0,0,not observed
+layout,0x005C6A52,TWindowResultRanking,candidate: 1 caller edges,0,0,0,0,0,not observed
+layout,0x005C6AC1,TWindowResultRanking,candidate: 1 caller edges,0,0,0,0,0,not observed
+layout,0x005C6B30,TWindowResultRanking,candidate: 1 caller edges,0,0,0,0,0,not observed
+layout,0x005C6BC8,TWindowResultRanking,candidate: 1 caller edges,0,0,0,0,0,not observed
+layout,0x005C6CA0,TWindowResultRanking,candidate: 1 caller edges,0,0,0,0,0,not observed
+layout,0x005C6D3B,TWindowResultRanking,candidate: 1 caller edges,0,0,0,0,0,not observed
+layout,0x005C6DAF,TWindowResultRanking,candidate: 1 caller edges,0,0,0,0,0,not observed
+layout,0x005C6E39,TWindowResultRanking,candidate: 1 caller edges,0,0,0,0,0,not observed
+layout,0x005C6EAE,TWindowResultRanking,candidate: 1 caller edges,0,0,0,0,0,not observed
+layout,0x005FC141,TTransWindow,candidate: 0 caller edges,1,2,12,0,2,review candidate
+layout,0x006B77EB,,unresolved,0,0,0,0,0,not observed
+layout_alt,0x004B797F,,unresolved,0,0,0,0,0,not observed
+layout_byte,0x004715A5,,unresolved,0,0,0,0,0,not observed
+layout_byte,0x004715F6,,unresolved,0,0,0,0,0,not observed
+layout_byte,0x00471656,,unresolved,0,0,0,0,0,not observed
+layout_byte,0x004719B3,,unresolved,0,0,0,0,0,not observed
+layout_byte,0x0061D546,TWindowMailMessage,candidate: 0 caller edges,0,0,0,0,0,not observed
+csd_update,0x00493BF5,TAssertWindow; TFukidasiWindow; TGuildCardWindow; TItemExchangeWindowMessage; TLogWindow; TMapAnimeMonitor; TMessageDisp; TRadarMapCompass; TRadarMapCompassLarge; TRadarMapFrame; TRateDispWindow; TSaveWindow; TSaveWindowCtrl; TWindowAPHelp; TWindowAPSmallHelp; TWindowCP; TWindowCasinoCoin; TWindowCasinoMeseta; TWindowCharaMakeBack; TWindowCharaMakeEdit; TWindowCharaMakeRace; TWindowCommon; TWindowCommonActive; TWindowCompareItem; TWindowCursor; TWindowDialog; TWindowFPS; TWindowFortuneSlip; TWindowKey; TWindowList; TWindowLockOnInfo; TWindowMessage; TWindowMessage2; TWindowMessageNI; TWindowPage; TWindowPossessionParam; TWindowResultCommon; TWindowResultRanking; TWindowResultSection; TWindowResultTotal; TWindowSelect; TWindowSelectClock; TWindowSelectNumber; TWindowSelectNumberCoin; TWindowSelectSirent; TWindowSelectStar; TWindowServerName; TWindowShopName; TWindowSort; TWindowStatusBase; TWindowStatusItem; TWindowStatusPlayer; TWindowStatusProduct; TWindowTextInput; TWindowTitle; TWindowYesNo,candidate: 2 caller edges,4,2,4,0,0,native rendering observed; not visually certified
+csd_update,0x00495C5D,,unresolved,0,0,0,0,0,not observed
+csd_update,0x0055703A,,unresolved,1,2,4,0,0,native rendering observed; not visually certified
+csd_update,0x00567715,TWindowOneShotCSD,candidate: 0 caller edges,0,0,0,0,0,not observed
+csd_update,0x005691D2,,unresolved,0,0,0,0,0,not observed
+csd_update,0x0056A26B,,unresolved,0,0,0,0,0,not observed
+csd_update,0x0056BC39,TWindowActionPalette,candidate: 0 caller edges,0,0,0,0,0,not observed
+csd_update,0x0056C45F,TWindowAP,candidate: 0 caller edges,4,2,24,24,0,transformation observed; not visually certified
+csd_update,0x0056EFD9,TWindowAPHelp,candidate: 0 caller edges,4,1,43,43,0,transformation observed; not visually certified
+csd_update,0x0056F458,TWindowAPSmallHelp,candidate: 0 caller edges,0,0,0,0,0,not observed
+csd_update,0x00570197,TWindowCP,candidate: 0 caller edges,0,0,0,0,0,not observed
+csd_update,0x005701AB,TWindowCP,candidate: 0 caller edges,0,0,0,0,0,not observed
+csd_update,0x0057184A,TAssertWindow,candidate: 1 caller edges,0,0,0,0,0,not observed
+csd_update,0x005727A2,TNextPage,candidate: 0 caller edges,5,1,76,60,1,review candidate
+csd_update,0x005734CB,,unresolved,0,0,0,0,0,not observed
+csd_update,0x005736B1,TAssertWindow; TFukidasiWindow; TItemExchangeWindowMessage; TLogWindow; TMessageDisp; TRateDispWindow; TSaveWindow; TWindowCommon; TWindowCommonActive; TWindowCompareItem; TWindowDialog; TWindowFortuneSlip; TWindowList; TWindowLockOnInfo; TWindowMessage; TWindowMessage2; TWindowMessageNI; TWindowPage; TWindowResultCommon; TWindowResultRanking; TWindowResultSection; TWindowResultTotal; TWindowSelect; TWindowSelectClock; TWindowSelectNumber; TWindowSelectNumberCoin; TWindowSelectSirent; TWindowSelectStar; TWindowSort; TWindowStatusBase; TWindowStatusItem; TWindowStatusPlayer; TWindowStatusProduct; TWindowTextInput; TWindowYesNo,candidate: 0 caller edges,5,2,128,128,0,transformation observed; not visually certified
+csd_update,0x00573700,TAssertWindow; TFukidasiWindow; TItemExchangeWindowMessage; TLogWindow; TMessageDisp; TRateDispWindow; TSaveWindow; TWindowCommon; TWindowCommonActive; TWindowCompareItem; TWindowDialog; TWindowFortuneSlip; TWindowList; TWindowLockOnInfo; TWindowMessage; TWindowMessage2; TWindowMessageNI; TWindowPage; TWindowResultCommon; TWindowResultRanking; TWindowResultSection; TWindowResultTotal; TWindowSelect; TWindowSelectClock; TWindowSelectNumber; TWindowSelectNumberCoin; TWindowSelectSirent; TWindowSelectStar; TWindowSort; TWindowStatusBase; TWindowStatusItem; TWindowStatusPlayer; TWindowStatusProduct; TWindowTextInput; TWindowYesNo,candidate: 0 caller edges,5,2,120,120,0,transformation observed; not visually certified
+csd_update,0x00573731,TAssertWindow; TFukidasiWindow; TItemExchangeWindowMessage; TMessageDisp; TRateDispWindow; TSaveWindow; TWindowCommon; TWindowCommonActive; TWindowCompareItem; TWindowDialog; TWindowFortuneSlip; TWindowList; TWindowLockOnInfo; TWindowMessage; TWindowMessage2; TWindowMessageNI; TWindowPage; TWindowResultCommon; TWindowResultRanking; TWindowResultSection; TWindowResultTotal; TWindowSelect; TWindowSelectClock; TWindowSelectNumber; TWindowSelectNumberCoin; TWindowSelectSirent; TWindowSelectStar; TWindowSort; TWindowStatusBase; TWindowStatusItem; TWindowStatusPlayer; TWindowStatusProduct; TWindowTextInput; TWindowYesNo,candidate: 0 caller edges,5,2,72,72,0,transformation observed; not visually certified
+csd_update,0x00573D16,TAssertWindow; TItemExchangeWindowMessage; TWindowCommonActive; TWindowDialog; TWindowFortuneSlip; TWindowList; TWindowMessage; TWindowMessage2; TWindowMessageNI; TWindowResultRanking; TWindowSelect; TWindowSelectClock; TWindowSelectNumber; TWindowSelectNumberCoin; TWindowSelectSirent; TWindowSelectStar; TWindowSort; TWindowTextInput; TWindowYesNo,candidate: 0 caller edges,2,2,8,8,0,transformation observed; not visually certified
+csd_update,0x00574784,,unresolved,0,0,0,0,0,not observed
+csd_update,0x00574F0E,TWindowSelect; TWindowSelectSirent; TWindowSort,candidate: 1 caller edges,5,1,32,32,0,transformation observed; not visually certified
+csd_update,0x0057D521,TWindowPage,candidate: 0 caller edges,0,0,0,0,0,not observed
+csd_update,0x0057D54F,TWindowPage,candidate: 0 caller edges,0,0,0,0,0,not observed
+csd_update,0x00581F04,TWindowServerName; TWindowTitle,candidate: 0 caller edges,2,1,12,12,0,transformation observed; not visually certified
+csd_update,0x0058A23D,TFukidasiWindow,candidate: 0 caller edges,0,0,0,0,0,not observed
+csd_update,0x0058B0D0,TWindowKey,candidate: 0 caller edges,0,0,0,0,0,not observed
+csd_update,0x0058D3CA,,unresolved,0,0,0,0,0,not observed
+csd_update,0x0058E6CD,,unresolved,0,0,0,0,0,not observed
+csd_update,0x0058E6F2,,unresolved,0,0,0,0,0,not observed
+csd_update,0x00590836,TWindowPlayerCtrl,candidate: 2 caller edges,2,0,0,0,0,historical only
+csd_update,0x00595942,TWindowLevelUp,candidate: 0 caller edges,0,0,0,0,0,not observed
+csd_update,0x00596870,TWindowStatusBase; TWindowStatusPlayer,candidate: 0 caller edges,0,0,0,0,0,not observed
+csd_update,0x0059B45F,TWindowFPS,candidate: 0 caller edges,0,0,0,0,0,not observed
+csd_update,0x0059B497,TWindowFPS,candidate: 0 caller edges,0,0,0,0,0,not observed
+csd_update,0x0059BEEB,TWindowLockOnInfo,candidate: 0 caller edges,0,0,0,0,0,not observed
+csd_update,0x0059BFA6,TWindowLockOnInfo,candidate: 0 caller edges,1,0,0,0,0,historical only
+csd_update,0x0059C078,TWindowLockOnInfo,candidate: 0 caller edges,1,0,0,0,0,historical only
+csd_update,0x0059DA53,TRadarMapCompass,candidate: 0 caller edges,1,2,12,0,2,review candidate
+csd_update,0x0059DDD5,TRadarMapCompassLarge,candidate: 0 caller edges,0,0,0,0,0,not observed
+csd_update,0x0059E1F9,TRadarMapFrame,candidate: 0 caller edges,1,1,12,0,1,review candidate
+csd_update,0x0059EB9F,TWindowPossessionParam; TWindowShopName,candidate: 0 caller edges,2,2,8,0,2,review candidate
+csd_update,0x005A2C67,TLogWindow,candidate: 0 caller edges,0,0,0,0,0,not observed
+csd_update,0x005A5A9A,,unresolved,0,0,0,0,0,not observed
+csd_update,0x005A7AA0,,unresolved,0,0,0,0,0,not observed
+csd_update,0x005A89D0,TWindowCharaMakeBack,candidate: 0 caller edges,4,2,16,0,0,native rendering observed; not visually certified
+csd_update,0x005A93B3,TWindowCharaMakeEdit,candidate: 0 caller edges,4,2,4,0,0,native rendering observed; not visually certified
+csd_update,0x005ACAAF,TWindowCharaMakeRace,candidate: 0 caller edges,4,1,4,0,0,native rendering observed; not visually certified
+csd_update,0x005AD332,,unresolved,0,0,0,0,0,not observed
+csd_update,0x005AE31C,,unresolved,0,0,0,0,0,not observed
+csd_update,0x005AE770,TMessageDisp; TWindowResultCommon; TWindowResultSection; TWindowResultTotal,candidate: 0 caller edges,1,2,12,12,0,transformation observed; not visually certified
+csd_update,0x005AEA85,TRateDispWindow,candidate: 0 caller edges,1,2,4,4,0,transformation observed; not visually certified
+csd_update,0x005B3D77,,unresolved,0,0,0,0,0,not observed
+csd_update,0x005B5F4E,TWindowCompareItem,candidate: 0 caller edges,0,0,0,0,0,not observed
+csd_update,0x005B6B1A,,unresolved,0,0,0,0,0,not observed
+csd_update,0x005BB17A,,unresolved,0,0,0,0,0,not observed
+csd_update,0x005BBC4A,,unresolved,0,0,0,0,0,not observed
+csd_update,0x005BE02A,,unresolved,0,0,0,0,0,not observed
+csd_update,0x005C724E,TWindowResultRanking,candidate: 0 caller edges,0,0,0,0,0,not observed
+csd_update,0x005CA2F4,TSaveWindowCtrl,candidate: 0 caller edges,0,0,0,0,0,not observed
+csd_update,0x005CA46C,TSaveWindowCtrl,candidate: 0 caller edges,0,0,0,0,0,not observed
+csd_update,0x005D1714,,unresolved,5,2,4,0,0,native rendering observed; not visually certified
+csd_update,0x0061AC20,TGuildCardWindow,candidate: 0 caller edges,0,0,0,0,0,not observed
+csd_update,0x00647DA3,,unresolved,0,0,0,0,0,not observed
+csd_update,0x00647DC8,,unresolved,0,0,0,0,0,not observed
+csd_update,0x00647DDD,,unresolved,0,0,0,0,0,not observed
+csd_update,0x00647E05,,unresolved,0,0,0,0,0,not observed
+csd_update,0x006496FC,,unresolved,5,2,24,0,0,native rendering observed; not visually certified
+csd_update,0x0064970F,,unresolved,5,1,4,0,0,native rendering observed; not visually certified
+csd_update,0x00649735,,unresolved,0,0,0,0,0,not observed
+csd_update,0x00649742,,unresolved,0,0,0,0,0,not observed
+csd_update,0x0064A427,,unresolved,0,0,0,0,0,not observed
+csd_update,0x0064A625,,unresolved,5,1,4,0,0,native rendering observed; not visually certified
+csd_update,0x0064D182,,unresolved,5,2,24,0,0,native rendering observed; not visually certified
+csd_update,0x0064D1D5,,unresolved,4,2,12,0,0,native rendering observed; not visually certified
+csd_update,0x0064DC9A,,unresolved,0,0,0,0,0,not observed
+csd_update,0x0064DCAF,,unresolved,5,2,8,0,0,native rendering observed; not visually certified
+csd_update,0x0064DCEF,,unresolved,5,1,8,0,0,native rendering observed; not visually certified
+csd_update,0x0069C732,,unresolved,0,0,0,0,0,not observed
+csd_update,0x006A0EE2,TMapAnimeMonitor,candidate: 0 caller edges,0,0,0,0,0,not observed
+csd_update,0x006A1274,TMapAreaInvation,candidate: 0 caller edges,0,0,0,0,0,not observed
+csd_update,0x006A188D,TMapIconPoint,candidate: 0 caller edges,0,0,0,0,0,not observed
+csd_update,0x006A1B09,TMapIcon; TMapIconSelect,candidate: 0 caller edges,1,2,4,0,0,native rendering observed; not visually certified
+csd_update,0x006A967D,,unresolved,1,2,8,8,0,transformation observed; not visually certified
+csd_update,0x006B6131,,unresolved,0,0,0,0,0,not observed
+icon_enqueue,0x00576D88,TWindowList; TWindowSelect; TWindowSelectSirent; TWindowSort,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x0058A3D0,TFukidasiWindow,candidate: 0 caller edges,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x0058E50D,,unresolved,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x0058F730,,unresolved,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x0058F76D,,unresolved,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x00594F3F,,unresolved,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x0059503D,,unresolved,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x0059A428,TWindowStatusProduct,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x0059A457,TWindowStatusProduct,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x0059A492,TWindowStatusProduct,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x0059A4B5,TWindowStatusProduct,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x0059A4E4,TWindowStatusProduct,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x0059A51E,TWindowStatusProduct,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x0059A53F,TWindowStatusProduct,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x0059A560,TWindowStatusProduct,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x0059A59B,TWindowStatusProduct,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x0059A5BF,TWindowStatusProduct,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x0059A5DE,TWindowStatusProduct,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x0059A648,TWindowStatusProduct,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x0059A674,TWindowStatusProduct,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x0059A696,TWindowStatusProduct,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x0059A6ED,TWindowStatusProduct,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x0059A718,TWindowStatusProduct,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x0059A73E,TWindowStatusProduct,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x0059A77E,TWindowStatusProduct,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x0059A7A1,TWindowStatusProduct,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x0059A7C4,TWindowStatusProduct,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x0059A7F3,TWindowStatusProduct,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x0059CC64,TWindowLockOnInfo,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x0059CCE6,TWindowLockOnInfo,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x0059CD1D,TWindowLockOnInfo,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x0059CD5F,TWindowLockOnInfo,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x0059CE15,TWindowLockOnInfo,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x0059CE97,TWindowLockOnInfo,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x0059CF3B,TWindowLockOnInfo,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x0059CFDC,TWindowLockOnInfo,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x0059D084,TWindowLockOnInfo,candidate: 1 caller edges,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005A01F5,,unresolved,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005A021C,,unresolved,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005A0266,,unresolved,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005A02A2,,unresolved,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005A02CD,,unresolved,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005A02F5,,unresolved,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005A031C,,unresolved,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005A033F,,unresolved,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005A0372,,unresolved,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005A03B4,,unresolved,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005A03E7,,unresolved,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005A0413,,unresolved,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005A0448,,unresolved,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005A1D03,TLogWindow,candidate: 0 caller edges,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005A2B4D,TLogWindowSelect,candidate: 0 caller edges,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005A2BA4,TLogWindowSelect,candidate: 0 caller edges,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005A2BF5,TLogWindowSelect,candidate: 0 caller edges,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005A2C31,TLogWindowSelect,candidate: 0 caller edges,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005A3D2A,,unresolved,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005A3E15,,unresolved,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005A3E83,,unresolved,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005A3EB7,,unresolved,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005AFFED,,unresolved,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005B0047,,unresolved,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005B1B4B,,unresolved,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005B1BAA,,unresolved,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005B1BE6,,unresolved,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005B1BFF,,unresolved,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005B1C4C,,unresolved,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005B1C84,,unresolved,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005B1DA9,,unresolved,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005B1DBB,,unresolved,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005B2358,,unresolved,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005B4489,,unresolved,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005B458B,,unresolved,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005B459D,,unresolved,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005B4ACE,,unresolved,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005B52D1,,unresolved,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005B8C42,,unresolved,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005B8C6B,,unresolved,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005BA873,,unresolved,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005BA929,,unresolved,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005BA98B,,unresolved,0,0,0,0,0,not measured by geometry ledger
+icon_enqueue,0x005BED8F,,unresolved,0,0,0,0,0,not measured by geometry ledger

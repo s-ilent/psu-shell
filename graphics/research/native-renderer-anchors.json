@@ -1,0 +1,138 @@
+{
+  "rtti": {
+    "TGlare": [
+      {
+        "vtable": "0x8ad798",
+        "complete_object_locator": "0x912f60",
+        "first_method": "0x49e100",
+        "subobject_offset": 0
+      }
+    ],
+    "TShaderManager": [
+      {
+        "vtable": "0x8ee698",
+        "complete_object_locator": "0x9237c0",
+        "first_method": "0x6cbd30",
+        "subobject_offset": 0
+      }
+    ],
+    "TObjModelShader": [
+      {
+        "vtable": "0x8b35c0",
+        "complete_object_locator": "0x916c94",
+        "first_method": "0x518e50",
+        "subobject_offset": 32
+      },
+      {
+        "vtable": "0x8b35d4",
+        "complete_object_locator": "0x916ca8",
+        "first_method": "0x518560",
+        "subobject_offset": 0
+      }
+    ],
+    "TPlayerLODModelShader": [
+      {
+        "vtable": "0x8b4770",
+        "complete_object_locator": "0x91748c",
+        "first_method": "0x544d30",
+        "subobject_offset": 0
+      }
+    ],
+    "TShadowMap": [
+      {
+        "vtable": "0x8c2aec",
+        "complete_object_locator": "0x91c2c0",
+        "first_method": "0x5d0530",
+        "subobject_offset": 0
+      }
+    ],
+    "TFontManager": [
+      {
+        "vtable": "0x8aefc0",
+        "complete_object_locator": "0x913ff8",
+        "first_method": "0x4b7e60",
+        "subobject_offset": 316
+      },
+      {
+        "vtable": "0x8aeff0",
+        "complete_object_locator": "0x91400c",
+        "first_method": "0x4b7800",
+        "subobject_offset": 0
+      }
+    ],
+    "TDepthOfField": [
+      {
+        "vtable": "0x8ad758",
+        "complete_object_locator": "0x912f18",
+        "first_method": "0x49d8d0",
+        "subobject_offset": 0
+      }
+    ],
+    "TBlur": [
+      {
+        "vtable": "0x8ad720",
+        "complete_object_locator": "0x912ed0",
+        "first_method": "0x49bbe0",
+        "subobject_offset": 0
+      }
+    ]
+  },
+  "strings": {
+    "GlareFirstStage": [
+      {
+        "address": "0x8ee6c8",
+        "code_reference_candidates": [
+          "0x895e40"
+        ]
+      }
+    ],
+    "GlareSecondStage": [
+      {
+        "address": "0x8ee6b4",
+        "code_reference_candidates": [
+          "0x895e50"
+        ]
+      }
+    ],
+    "SceneN": [
+      {
+        "address": "0x8ee748",
+        "code_reference_candidates": [
+          "0x895dc0"
+        ]
+      }
+    ],
+    "SceneT1N": [
+      {
+        "address": "0x8ee73c",
+        "code_reference_candidates": [
+          "0x895dd0"
+        ]
+      }
+    ],
+    "VelocityMap": [
+      {
+        "address": "0x8ee6d8",
+        "code_reference_candidates": [
+          "0x895e30"
+        ]
+      }
+    ],
+    "ga_Glare.nbl": [
+      {
+        "address": "0x8a37b0",
+        "code_reference_candidates": [
+          "0x968384"
+        ]
+      }
+    ],
+    "ga_shader.nbl": [
+      {
+        "address": "0x8ae408",
+        "code_reference_candidates": [
+          "0x96ab8c"
+        ]
+      }
+    ]
+  }
+}

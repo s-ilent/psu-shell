@@ -1,0 +1,13 @@
+owner	base_or_constructor	offset	type	meaning	evidence
+SE owner	[0xA6AA7C]	0x14	32 x 0x2C	game-side voice request array	0x76ED5B;0x76EDA9;0x770C52
+SE owner	[0xA6AA7C]	0x594	float3	listener origin	0x76EFBA;0x770B02
+SE owner	[0xA6AA7C]	0x5A0	float3	listener look point	0x76EFD2;0x770B56
+SE owner	[0xA6AA7C]	0x5AC	float	native SE gain multiplier	0x76F3A3;0x770DFD
+SE owner	[0xA6AA7C]	0x5CC	DWORD	game-side record count	0x76F71B;0x770E36
+SE owner	[0xA6AA7C]	0x5D8	DWORD	focus-ready flag	0x76F01F;0x76F065
+SE owner	[0xA6AA7C]	0x5DC	DWORD	focus recovery count	0x76F05A;0x76F072
+SE owner	[0xA6AA7C]	0x5E0	DWORD	focus recovery threshold 60/INT	0x76EE81;0x76F043
+game voice record	SE owner+0x14+index*0x2C	0x10	DWORD	update-count timeout	0x76F6F6;0x76F1F3
+game voice record	SE owner+0x14+index*0x2C	0x18	float3	source vector	0x76F707
+polar request	local WORD pair	0x0	WORD	planar angle	0x770C04;0x776549
+polar request	local WORD pair	0x2	WORD	quantized radial distance	0x770C0E;0x7765A8

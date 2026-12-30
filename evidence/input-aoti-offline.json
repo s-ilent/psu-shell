@@ -1,0 +1,165 @@
+{
+  "sites": [
+    {
+      "name": "factory",
+      "va": "0x75f6fb",
+      "length": 5,
+      "original_hex": "e8baea0900",
+      "patch": true
+    },
+    {
+      "name": "factory_release",
+      "va": "0x75f71c",
+      "length": 17,
+      "original_hex": "a170c7a6008b088b1570c7a60052ff5108",
+      "patch": true
+    },
+    {
+      "name": "mouse_create",
+      "va": "0x7751fb",
+      "length": 18,
+      "original_hex": "8b1570c7a6008b028b0d70c7a60051ff500c",
+      "patch": true
+    },
+    {
+      "name": "keyboard_create",
+      "va": "0x778b20",
+      "length": 17,
+      "original_hex": "a170c7a6008b088b1570c7a60052ff510c",
+      "patch": true
+    },
+    {
+      "name": "joystick_create",
+      "va": "0x77824d",
+      "length": 18,
+      "original_hex": "8b1570c7a6008b028b0d70c7a60051ff500c",
+      "patch": true
+    },
+    {
+      "name": "enum",
+      "va": "0x777c61",
+      "length": 17,
+      "original_hex": "a170c7a6008b088b1570c7a60052ff5110",
+      "patch": true
+    },
+    {
+      "name": "mouse_state",
+      "va": "0x7752d6",
+      "length": 16,
+      "original_hex": "8b4df88b118b45f88b088b1251ff5224",
+      "patch": true
+    },
+    {
+      "name": "joystick_state",
+      "va": "0x777dab",
+      "length": 12,
+      "original_hex": "8b55f08b028b4df051ff5024",
+      "patch": true
+    },
+    {
+      "name": "mouse_release",
+      "va": "0x77526f",
+      "length": 16,
+      "original_hex": "8b45fc8b088b55fc8b028b0950ff5108",
+      "patch": true
+    },
+    {
+      "name": "keyboard_release",
+      "va": "0x778bcf",
+      "length": 17,
+      "original_hex": "a12815a7008b088b152815a70052ff5108",
+      "patch": true
+    },
+    {
+      "name": "joystick_release",
+      "va": "0x77811b",
+      "length": 18,
+      "original_hex": "8b4dfc8b512c8b45fc8b482c8b1251ff5208",
+      "patch": true
+    },
+    {
+      "name": "factory_args",
+      "va": "0x75f6e4",
+      "length": 23,
+      "original_hex": "6a006870c7a600684cc886006800080000a168c7a60050",
+      "patch": false
+    },
+    {
+      "name": "factory_thunk",
+      "va": "0x7fe1ba",
+      "length": 6,
+      "original_hex": "ff255c308500",
+      "patch": false
+    },
+    {
+      "name": "factory_release_guard",
+      "va": "0x75f713",
+      "length": 9,
+      "original_hex": "833d70c7a60000741b",
+      "patch": false
+    },
+    {
+      "name": "mouse_create_args",
+      "va": "0x7751f0",
+      "length": 11,
+      "original_hex": "6a008b4dfc5168acc78600",
+      "patch": false
+    },
+    {
+      "name": "keyboard_create_args",
+      "va": "0x778b14",
+      "length": 12,
+      "original_hex": "6a00682815a700689cc78600",
+      "patch": false
+    },
+    {
+      "name": "joystick_create_args",
+      "va": "0x778243",
+      "length": 10,
+      "original_hex": "6a008d45f4508d4d0c51",
+      "patch": false
+    },
+    {
+      "name": "enum_args",
+      "va": "0x777c56",
+      "length": 11,
+      "original_hex": "6a016a0068b08177006a04",
+      "patch": false
+    },
+    {
+      "name": "mouse_state_args",
+      "va": "0x7752d0",
+      "length": 6,
+      "original_hex": "8b4508506a14",
+      "patch": false
+    },
+    {
+      "name": "joystick_state_args",
+      "va": "0x777d9f",
+      "length": 12,
+      "original_hex": "8d8dd8feffff516810010000",
+      "patch": false
+    },
+    {
+      "name": "mouse_guid",
+      "va": "0x86c7ac",
+      "length": 16,
+      "original_hex": "602b1d6fa0d5cf11bfc7444553540000",
+      "patch": false
+    },
+    {
+      "name": "keyboard_guid",
+      "va": "0x86c79c",
+      "length": 16,
+      "original_hex": "612b1d6fa0d5cf11bfc7444553540000",
+      "patch": false
+    },
+    {
+      "name": "factory_iid",
+      "va": "0x86c84c",
+      "length": 16,
+      "original_hex": "308079bf3a48a24daa995d64ed369700",
+      "patch": false
+    }
+  ]
+}

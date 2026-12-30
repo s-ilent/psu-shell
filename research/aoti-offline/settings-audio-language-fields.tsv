@@ -1,0 +1,11 @@
+owner	base_or_constructor	offset	type	meaning	evidence
+audio constructor	0x776310	0x5E4	pointer	DirectSound root; initialization block starts here	0x776364
+audio constructor	0x776310	0x5F8	DWORD	BUFFER_TYPE parsed mode	0x7763B1
+audio constructor	0x776310	0x5FC	DWORD	STICKY_FOCUS boolean	0x77639B
+audio middleware state	[0xE94E18]	0x9214	pointer	DirectSound root	0x7CD1F4
+audio middleware state	[0xE94E18]	0xDAC	DWORD	buffer allocation mode	0x7CD249; 0x7CF175; 0x7D4AF5
+audio middleware state	[0xE94E18]	0xDB0	DWORD	global-focus gate	0x7CD258; 0x7CF1A8; 0x7D4B24
+audio middleware state	[0xE94E18]	0xDA2	byte	secondary descriptor control-mode gate	0x7CF1BA; 0x7CF248
+graphics runtime config	0x9A3AEC	0x30	DWORD	language index	0x5CB790; 0x5CB7B9; 0x5CB81D
+graphics runtime config	0x9A3AEC	0x8	byte	MIPMAP	0x5CB76E; 0x54CF84; 0x54CFDD
+graphics runtime config	0x9A3AEC	0x9	byte	ANISOTROPIC_FILTER	0x5CB77F; 0x54CFA5

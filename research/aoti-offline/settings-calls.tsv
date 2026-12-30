@@ -1,0 +1,29 @@
+site	target	kind	context
+0x476E11	0x5CB560	call	startup copies configuration into runtime graphics record
+0x5CB616	0x758530	call	INT getter
+0x5CB62B	0x758530	call	RATE getter
+0x5CB64D	0x758530	call	LOW_TEX getter
+0x5CB66F	0x758530	call	CLIPPING_SCENE getter
+0x5CB691	0x758530	call	CLIPPING_OBJECT getter
+0x5CB6B3	0x758530	call	CLIPPING_ENEMY getter
+0x5CB6D5	0x758530	call	CLIPPING_PLAYER getter
+0x5CB6F7	0x758530	call	CALC_MOTION getter
+0x5CB711	0x758530	call	ANTIALIASING getter
+0x5CB733	0x758530	call	POSTEFFECT getter
+0x5CB760	0x758530	call	MIPMAP getter
+0x5CB771	0x758530	call	ANISOTROPIC_FILTER getter
+0x4770A2	0x758530	call	LOD0 getter
+0x4770AD	0x758530	call	LOD1 getter
+0x4770B8	0x758530	call	LODBUF getter
+0x4770C7	0x542500	call	combined model reserve threshold
+0x4770CE	0x5424D0	call	combined model allocation limit
+0x4770D7	0x4F32C0	call	high/low model list limits
+0x54288C	0x7537B0	call	allocation of 12-byte records
+0x46C180	0x5421A0	call	consumer of allocation limit minus reserve threshold
+0x76EE6B	0x758530	call	frame rate divisor
+0x49B30E	0x49AF50	call	effect quality multiplier
+0x4A5FFB	0x75CEF0	call	texture mode forwarded
+0x75CF12	0x773F10	call	texture list load
+0x77416B	0x71EF20	call	texture load flags forwarded
+0x5D0201	0x758530	call	shadow setup gate
+0x5D04E0	0x758530	call	shadow configuration copy

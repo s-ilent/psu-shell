@@ -1,0 +1,32 @@
+owner	base_or_vtable	offset	type	meaning	evidence
+Mouse wrapper	0x859E9C	0x04	u8	cursor inside client flag	0x762500; 0x5484DD
+Mouse wrapper	0x859E9C	0x08	pointer	DirectInput mouse holder	0x761DD5; 0x76201E
+Mouse wrapper	0x859E9C	0x0C	i32	client origin X	0x761FBA
+Mouse wrapper	0x859E9C	0x10	i32	client origin Y	0x761FBA
+Mouse wrapper	0x859E9C	0x14	i32	client width	0x761FEF; 0x7621E1
+Mouse wrapper	0x859E9C	0x18	i32	client height	0x761FEF; 0x7621F2
+Mouse sample	0xA6C874	0x00	u32	held button mask	0x762059-0x762073
+Mouse sample	0xA6C874	0x04	i32	relative X	0x762089
+Mouse sample	0xA6C874	0x08	i32	relative Y	0x762092
+Mouse sample	0xA6C874	0x0C	i32	wheel delta	0x76209B
+Mouse sample	0xA6C874	0x10	i32	absolute client X	0x762500
+Mouse sample	0xA6C874	0x14	i32	absolute client Y	0x762500
+TPointingDeviceEx	0x8B4A64	0x04	float[3]	world vector A	0x5485B0
+TPointingDeviceEx	0x8B4A64	0x10	float[3]	world vector B	0x5485F0
+TPointingDeviceEx	0x8B4A64	0x1C	pointer	event list head	0x5486AB
+TPointingDeviceEx	0x8B4A64	0x20	pointer	continuous list head	0x5486F6
+Pointing rectangle node	list element	0x00	u32	flags: bit 0 removed; bit 1 callback active	0x548AC2; 0x548B56; 0x548BB0
+Pointing rectangle node	list element	0x04	pointer	callback	0x548B47; 0x548B8E
+Pointing rectangle node	list element	0x08	i32	left inclusive	0x548AD4
+Pointing rectangle node	list element	0x0C	i32	top inclusive	0x548AEF
+Pointing rectangle node	list element	0x10	i32	right exclusive	0x548AE2
+Pointing rectangle node	list element	0x14	i32	bottom exclusive	0x548AF8
+Pointing rectangle node	list element	0x18	pointer	next	0x548BBB
+Pointing callback record	temporary stack record	0x00	u32	event code	0x548B2F; 0x548B7A
+Pointing callback record	temporary stack record	0x04	u32	event mask	0x548B37; 0x548B7E
+Pointing callback record	temporary stack record	0x08	pointer	pointing device	0x548B3B; 0x548B82
+Pointing callback record	temporary stack record	0x0C	pointer	temporary rectangle copy	0x548B3F; 0x548B86
+Pointing callback record	temporary stack record	0x10	pointer	list node	0x548B43; 0x548B8A
+TSubTitle	0x8B536C	0x88	subobject	CSD interface with vtable 0x8B5360	RTTI; 0x556D6E
+TSubTitle	0x8B536C	0xA0	pointer	text string	0x557075; 0x557145
+TSubTitle	0x8B536C	0xA8	pointer	project handle wrapper	0x556DDD; 0x557085

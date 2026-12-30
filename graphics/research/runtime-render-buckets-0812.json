@@ -1,0 +1,117 @@
+{
+  "groups": [
+    {
+      "bucket": "2",
+      "vtable": "0x008B3BDC",
+      "method": "0x0051B3B0",
+      "draws": 112
+    },
+    {
+      "bucket": "5",
+      "vtable": "0x008B4DD0",
+      "method": "0x0054E7E0",
+      "draws": 1045
+    },
+    {
+      "bucket": "12",
+      "vtable": "0x0089CFB4",
+      "method": "0x0041A4D0",
+      "draws": 284
+    },
+    {
+      "bucket": "13",
+      "vtable": "0x008B3BDC",
+      "method": "0x0051B3B0",
+      "draws": 308
+    },
+    {
+      "bucket": "14",
+      "vtable": "0x008B4DD0",
+      "method": "0x0054E940",
+      "draws": 136
+    },
+    {
+      "bucket": "21",
+      "vtable": "0x0089AB24",
+      "method": "0x00417A20",
+      "draws": 12
+    },
+    {
+      "bucket": "21",
+      "vtable": "0x0089CFB4",
+      "method": "0x0041A510",
+      "draws": 8
+    },
+    {
+      "bucket": "39",
+      "vtable": "0x008AD758",
+      "method": "0x0049D980",
+      "draws": 12
+    },
+    {
+      "bucket": "40",
+      "vtable": "0x008AD844",
+      "method": "0x004A13C0",
+      "draws": 4
+    },
+    {
+      "bucket": "58",
+      "vtable": "0x008BF3CC",
+      "method": "0x005C1730",
+      "draws": 8
+    },
+    {
+      "bucket": "58",
+      "vtable": "0x008BA4B8",
+      "method": "0x005937B0",
+      "draws": 56
+    },
+    {
+      "bucket": "59",
+      "vtable": "0x008AEFC0",
+      "method": "0x004B7D50",
+      "draws": 40
+    },
+    {
+      "bucket": "57",
+      "vtable": "0x008B6374",
+      "method": "0x0056C5B0",
+      "draws": 2
+    },
+    {
+      "bucket": "57",
+      "vtable": "0x008B667C",
+      "method": "0x0056F120",
+      "draws": 3
+    }
+  ],
+  "late": [
+    {
+      "bucket": "57",
+      "fvf": "0x00000144",
+      "draws": 5
+    },
+    {
+      "bucket": "58",
+      "fvf": "0x00000144",
+      "draws": 14
+    },
+    {
+      "bucket": "58",
+      "fvf": "0x00000044",
+      "draws": 2
+    },
+    {
+      "bucket": "59",
+      "fvf": "0x00000144",
+      "draws": 10
+    }
+  ],
+  "gtao_comparison": {
+    "mae_codes": 9.659229278564453,
+    "p99_codes": 98,
+    "max_codes": 119,
+    "within_one_code": 0.6018007330246914,
+    "bilateral_mae_codes": 0.020575327798724174
+  }
+}

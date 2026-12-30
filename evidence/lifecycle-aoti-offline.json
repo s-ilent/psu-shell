@@ -1,0 +1,121 @@
+{
+  "status": "static evidence only; not patch claims",
+  "builds": [
+    "97241f5e8a61e1a07da4d9269f393b98b06c22ffc5ca44297a3e34949e016f32",
+    "5d75f808f56ca6a50ed9cea3cc537a35cd9def0e08f5f1e79e8c50b3a439250b"
+  ],
+  "sites": [
+    {
+      "name": "d3d_factory_call",
+      "va": "0x0075F153",
+      "original_hex": "E85CF00900",
+      "length": 5,
+      "note": "Direct3DCreate9(SDK 32)"
+    },
+    {
+      "name": "d3d_factory_thunk",
+      "va": "0x007FE1B4",
+      "original_hex": "FF2544348500",
+      "length": 6,
+      "note": "IAT indirect jump"
+    },
+    {
+      "name": "d3d_factory_store",
+      "va": "0x0075F158",
+      "original_hex": "A3F0BEA600",
+      "length": 5,
+      "note": "store IDirect3D9 pointer"
+    },
+    {
+      "name": "dinput_factory_call",
+      "va": "0x0075F6FB",
+      "original_hex": "E8BAEA0900",
+      "length": 5,
+      "note": "DirectInput8Create"
+    },
+    {
+      "name": "dinput_factory_thunk",
+      "va": "0x007FE1BA",
+      "original_hex": "FF255C308500",
+      "length": 6,
+      "note": "IAT indirect jump"
+    },
+    {
+      "name": "dinput_release",
+      "va": "0x0075F72A",
+      "original_hex": "FF51",
+      "length": 2,
+      "note": "IDirectInput8::Release"
+    },
+    {
+      "name": "device_create_probe",
+      "va": "0x0075FD07",
+      "original_hex": "FF5040",
+      "length": 3,
+      "note": "IDirect3D9::CreateDevice"
+    },
+    {
+      "name": "device_probe_release",
+      "va": "0x0075FD45",
+      "original_hex": "FF5108",
+      "length": 3,
+      "note": "IDirect3DDevice9::Release"
+    },
+    {
+      "name": "device_create_final",
+      "va": "0x0075FDAB",
+      "original_hex": "FF5140",
+      "length": 3,
+      "note": "IDirect3D9::CreateDevice"
+    },
+    {
+      "name": "device_clear",
+      "va": "0x0075FE44",
+      "original_hex": "FF92AC000000",
+      "length": 6,
+      "note": "IDirect3DDevice9::Clear"
+    },
+    {
+      "name": "device_begin_scene",
+      "va": "0x00775AB1",
+      "original_hex": "FF91A4000000",
+      "length": 6,
+      "note": "IDirect3DDevice9::BeginScene"
+    },
+    {
+      "name": "device_end_scene",
+      "va": "0x00775AD2",
+      "original_hex": "FF91A8000000",
+      "length": 6,
+      "note": "IDirect3DDevice9::EndScene"
+    },
+    {
+      "name": "device_present",
+      "va": "0x00775AEE",
+      "original_hex": "FF5144",
+      "length": 3,
+      "note": "IDirect3DDevice9::Present"
+    },
+    {
+      "name": "device_reset",
+      "va": "0x00775B2B",
+      "original_hex": "FF5140",
+      "length": 3,
+      "note": "IDirect3DDevice9::Reset after failed Present, conditional"
+    },
+    {
+      "name": "pacer_dispatch",
+      "va": "0x00769D77",
+      "original_hex": "E8C4BD0000",
+      "length": 5,
+      "note": "native frame-pacer wrapper"
+    },
+    {
+      "name": "pacer_hook",
+      "va": "0x00775B43",
+      "original_hex": "E8688EFEFF",
+      "length": 5,
+      "note": "current turbo claim"
+    }
+  ]
+}

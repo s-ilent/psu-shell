@@ -1,0 +1,29 @@
+site	target	kind	context
+0x476F73	0x4B6220	call	startup font initialization
+0x4B6234	0x4B76B0	call	allocate font manager
+0x4B6271	0x500BD0	call	open resource index 0x23
+0x4B62E9	0x4B9130	call	bind bitmap and metric member data
+0x4B62FE	0x755F60	call	resolve input mapping member
+0x4B6315	0x4BA4A0	call	bind layout metric member data
+0x4B9145	0x755F60	call	resolve segafon.bin
+0x4B915E	0x755F60	call	resolve sega.bin
+0x4BA4B5	0x755F60	call	resolve layout bitmap member
+0x4BA4CE	0x755F60	call	resolve layout metric member
+0x4B76F3	0x4B7720	call	construct font manager
+0x4B7743	0x4B7E90	call	construct seek manager
+0x4B7EB2	0x4B6600	call	construct board manager
+0x4B6618	0x4B6990	call	initialize four 256x256 pages
+0x4B661F	0x4B6B40	call	allocate board textures
+0x4B86B6	0x4B8E50	call	layout glyph cache lookup A
+0x4B8956	0x4B8E50	call	layout glyph cache lookup B
+0x4B8CBD	0x4B8E50	call	layout glyph cache lookup C
+0x4B8F9F	0x4B8FD0	call	populate selected cache slot A
+0x4B8FB4	0x4B8FD0	call	populate selected cache slot B
+0x4B9011	0x4B8DC0	call	lookup metric row
+0x4B903C	0x4B8DC0	call	fallback metric lookup
+0x4B90D6	0x4B68B0	call	lock target atlas page
+0x4B90F8	0x4B66B0	call	expand packed source bitmap into atlas
+0x4B7148	0x4B7180	call	draw deferred font list
+0x4B73DA	0x71D160	call	font draw boundary A
+0x4B75E5	0x71D160	call	font draw boundary B
+0x4B7D2A	0x4B7CB0	call	unlock dirty atlas pages

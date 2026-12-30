@@ -1,0 +1,277 @@
+owner	base_or_vtable	offset	type	meaning	evidence
+TWindowCommon family	complete object	0x38	float	position X	native 0x572B42-0x572B51
+TWindowCommon family	complete object	0x3C	float	position Y	native 0x572B42-0x572B51
+TWindowCommon family	complete object	0x40	float	width	native 0x572C99; modules/owner_scope.inc
+TWindowCommon family	complete object	0x44	float	height	native 0x572CA1; modules/owner_scope.inc
+TWindowCommon family	complete object	0x88	subobject	CSD wrapper (TWindowCSD)	RTTI; modules/projects.inc
+TWindowCommon family	complete object	0x8C	u32	project flags used by scope guards	modules/owner_scope.inc
+TWindowCommon family	complete object	0x90	pointer	CSD project identity	modules/projects.inc
+TWindowCommon family	complete object	0xA4	u32	attributes; bit 0x20 bypasses anchor adjustment	native 0x572B4A
+TWindowCommon family	complete object	0xAC	u32	anchor enum; 0=zero offset, 1=+x/+y, 2=-x/+y, 3=+x/-y, 4=-x/-y	native jump table 0x572C5C; 0x572B77-0x572BD5
+TWindowSelectSirent	0x008B85F4	0xF0	pointer	TWindowCursor child	evidence/tutorial-cursor-lifetime.md
+TWindowSelectSirent	0x008B85F4	0xFC	u32	selected row index	native 0x57D853
+TWindowCursor	0x008B733C	0xAD	u8	visibility guard	evidence/tutorial-cursor-lifetime.md
+TWindowCursor	0x008B733C	0xB8	float	cursor local X offset (set zero on row selection)	native 0x57D895
+TWindowCursor	0x008B733C	0xBC	float	cursor row-local Y offset	native 0x57D8A5
+TDialogSolo	base subobject; 0x008C5ECC	0x08	u32[2]	selector handle pair	native 0x5FA71C-0x5FA726
+TDialogSolo	base subobject; 0x008C5ECC	0x14	u8	option count capped at 10	native 0x5FA504-0x5FA509
+TDialogSolo	base subobject; 0x008C5ECC	0x18	pointer[10]	option text storage	native 0x5FA50F-0x5FA5A7
+TDialogSolo	base subobject; 0x008C5ECC	0x40	pointer	context argument; self fallback	native 0x5FA5AD-0x5FA5B8
+TDialogSolo	base subobject; 0x008C5ECC	0x44	u32[2]	position argument bit pair, passed to window +0x54	native 0x5FA5CA-0x5FA5F5; 0x5FA7C5
+TDialogSolo	base subobject; 0x008C5ECC	0x4C	u32	argument forwarded to selector creation; meaning pending	native 0x5FA5E9; 0x5FA6F8
+TDialogSolo	base subobject; 0x008C5ECC	0x50	u32	initial row; capped at count-1	native 0x5FA5FC-0x5FA602; 0x5FA7F6
+TStatusDispItemBase	complete object	0xCC	float	cached cast origin X	evidence/item-status-text.md
+TStatusDispItemBase	complete object	0xD0	float	cached cast origin Y	evidence/item-status-text.md
+TRadarMapMainMenu	0x008C2CB8	0x48	record[7], 48 bytes each	4 edge arrows plus 3 control prompts	evidence/large-map-icons.md
+IconQueue	object via 0x00D5E8B8	0x24	u32	count (max 255)	modules/icon_queue.inc; evidence/large-map-icons.md
+IconQueue	object via 0x00D5E8B8	0x28	pointer	48-byte record buffer	modules/icon_queue.inc
+RadarManager	object via 0x00D5E848	0x94	u32	flags: &5 == 1 small, == 5 large	modules/radar.inc
+RadarState	argument to 0x5D4B80	0x40	u8	0 small, 1 large	evidence/large-map-projection-sync.md; evidence/small-map-scale.md
+TRadarMapFrame	0x008BB904	0xAC	float[4]	mask opening x,y,w,h	evidence/coverage/radar-notes.md
+TRadarMapFrame	0x008BB904	0x38	float[4]	duplicate opening rectangle	evidence/coverage/radar-notes.md
+RadarCamera	camera pointer via [*state+4]	0x120	float[2]	normalized translation (Y down-positive)	evidence/large-map-projection.md
+RadarCamera	camera pointer via [*state+4]	0x128	float[2]	normalized scale	evidence/large-map-projection.md
+RadarCamera	camera pointer via [*state+4]	0x130	u32	bit 1 marks projection dirty	evidence/large-map-projection-sync.md
+TWindowSelectSirent	0x008B85F4	0xC4	pointer	row event callback object	native 0x57E6C4-0x57E6DD; 0x580117-0x58012C
+TWindowSelectSirent	0x008B85F4	0xD8	float	row scroll/layout offset	native 0x57E38C; 0x57E539
+TWindowSelectSirent	0x008B85F4	0xDC	float	scroll delta	native 0x57E5AC-0x57E5B8
+TWindowSelectSirent	0x008B85F4	0xE4	float	maximum measured row width	native 0x57E1B9-0x57E20F
+TWindowSelectSirent	0x008B85F4	0xE8	float	summed row height	native 0x57E1C9-0x57E21C
+TWindowSelectSirent	0x008B85F4	0xF4	pointer	row array, stride 0xB8	native 0x57E100-0x57E13F
+TWindowSelectSirent	0x008B85F4	0xF8	u8	layout dirty request	native 0x57DC13-0x57DC2B
+TWindowSelectSirent	0x008B85F4	0x100	u32	row array count	native 0x57E101-0x57E12E
+TWindowSelectSirent	0x008B85F4	0x108	float	row pitch, initialized 18.0	native 0x57D998; 0x57E533
+TWindowSelectSirent	0x008B85F4	0x10C	u8	cursor enabled	native 0x57E830; 0x57E8B0
+TWindowSelectRow	row array element	0x84	pointer	next row link	native 0x57E0E6
+TWindowSelectRow	row array element	0x88	u8	active entry guard	native 0x57E120
+TWindowSelectRow	row array element	0x8C	float	measured width	native 0x57E1B9
+TWindowSelectRow	row array element	0x90	float	measured height	native 0x57E1BF
+Joystick device slot	static record, stride 0x84	0x00	DIDEVCAPS[44]	caps size 44; GetCapabilities output	native 0x778172; 0x778296
+Joystick device slot	static record, stride 0x84	0x2C	IDirectInputDevice8A*	owned device reference	native 0x77826D; 0x77811B
+Joystick device slot	static record, stride 0x84	0x30	IDirectInputEffect*	optional effect, released before device	native 0x7783EE; 0x7780F1
+Joystick device slot	static record, stride 0x84	0x6C	int32	X min	native 0x7784E5; 0x777F74
+Joystick device slot	static record, stride 0x84	0x70	int32	X max	native 0x7784F1; 0x777F6D
+Joystick device slot	static record, stride 0x84	0x74	int32	Y min	native 0x778514; 0x777F95
+Joystick device slot	static record, stride 0x84	0x78	int32	Y max	native 0x77851A; 0x777F90
+Joystick device slot	static record, stride 0x84	0x7C	DWORD	FF actuator count, capped at two	native 0x778334-0x77835C
+Joystick action state	static record, stride 0x24	0x00	DWORD	current action mask	native 0x777DC4-0x777DD2
+Joystick action state	static record, stride 0x24	0x04	DWORD	complement current mask	native 0x777F29-0x777F36
+Joystick action state	static record, stride 0x24	0x08	DWORD	newly pressed	native 0x777F36-0x777F49
+Joystick action state	static record, stride 0x24	0x0C	DWORD	newly released	native 0x777F4C-0x777F60
+Joystick action state	static record, stride 0x24	0x10	float	primary X	native 0x777F83
+Joystick action state	static record, stride 0x24	0x14	float	primary Y	native 0x777FA6
+Joystick action state	static record, stride 0x24	0x18	float	secondary X	native 0x777FCA
+Joystick action state	static record, stride 0x24	0x1C	float	secondary Y	native 0x777FEE
+Joystick action state	static record, stride 0x24	0x20	DWORD	enabled flag bit 0	native 0x77840D-0x778416; 0x7780BC
+Joystick axis range	static record, per-axis stride 8	0x00	int32	maximum	native 0x778637; 0x778918
+Joystick axis range	static record, per-axis stride 8	0x04	int32	minimum	native 0x77863F; 0x77890F
+NN material track	40-byte track	0x0	u32	channel flags	0x72C86D-0x72C93B
+NN material track	40-byte track	0x4	u32	time/interpolation flags; mask 0xE77 selects key format	0x72C4B4; 0x72C5A3
+NN material track	40-byte track	0x8	s32 or s16 pair	material index; UV uses material/stage signed halves	0x72C7E8-0x72C7F8
+NN material track	40-byte track	0x1C	u32	key count	0x72C3E8-0x72C3EB; 0x72C3E9
+NN material track	40-byte track	0x24	ptr	key array	0x72C3E5
+NN scalar Hermite key	16-byte key	0x0	float	key time	0x73EC1D-0x73EC25
+NN scalar Hermite key	16-byte key	0x4	float	key value	0x73EC4A; 0x73ECA0
+NN scalar Hermite key	16-byte key	0x8	float	incoming slope	0x73EC6B (right key +0x18)
+NN scalar Hermite key	16-byte key	0xC	float	outgoing slope	0x73EC6E; 0x73EC97
+NN stock texture stage	32-byte stage	0x8	float[2]	U/V coordinate offsets	0x72C488-0x72C4AE; 0x72C585-0x72C59D
+NN stock texture stage	32-byte stage	0x0	u32	flags; bit 30 cleared by UV track	0x72C496-0x72C4A1
+NN material record	32-byte record	0x8	ptr	color child	0x72BBEE; 0x72BC9C
+NN material record	32-byte record	0x10	ptr	texture stage child	0x72BC10; 0x72C48C
+CSD canvas record	0xA715FC / 0xA71618	0x00	float	width	CSD-CAST-COORDINATES.md
+CSD canvas record	0xA715FC / 0xA71618	0x04	float	height	CSD-CAST-COORDINATES.md
+CSD canvas record	0xA715FC / 0xA71618	0x08	float	inverse width	CSD-CAST-COORDINATES.md
+CSD canvas record	0xA715FC / 0xA71618	0x0C	float	inverse height	CSD-CAST-COORDINATES.md
+CSD canvas record	0xA715FC / 0xA71618	0x10	float	normalized origin X	CSD-CAST-COORDINATES.md
+CSD canvas record	0xA715FC / 0xA71618	0x14	float	normalized origin Y	CSD-CAST-COORDINATES.md
+CSD canvas record	0xA715FC / 0xA71618	0x18	float	width divided by height	CSD-CAST-COORDINATES.md
+CSD cast wrapper	subobject	0x2C	pointer	inner cast	CSD-CAST-COORDINATES.md
+CSD inner cast	inner object	0x08	pointer	2x3 affine matrix	CSD-CAST-COORDINATES.md
+CSD inner cast	inner object	0x14	float	Y scale numerator	CSD-CAST-COORDINATES.md
+NN scalar Bezier key	24-byte key	0x0	float[2]	time/value	0x73DD49-0x73DD75
+NN scalar Bezier key	24-byte key	0x8	float[2]	incoming time/value offsets	0x73DD65; 0x73DD84
+NN scalar Bezier key	24-byte key	0x10	float[2]	outgoing time/value offsets	0x73DD6C; 0x73DD7D
+Native light record	cursor 0xD6D198 stride 0xC8	-0x34	u32	enabled == 1	0x7304D0
+Native light record	cursor 0xD6D198 stride 0xC8	-0x30	u32	type flags	0x7304E0
+Native light record	cursor 0xD6D198 stride 0xC8	0x60	float[3]	derived view position	0x73061A
+Native light record	cursor 0xD6D198 stride 0xC8	0x6C	float[3]	derived view direction	0x73050F; 0x7305F3
+Renderer object	pointer at 0xD5D9E0	0x42	u8	camera/light state dirty	0x489B6D; 0x4F2379
+CSD key	stride 0x18	0x00	s32	integer time	7881A5/788270
+CSD key	stride 0x18	0x04	u32	value word	7874E4
+CSD key	stride 0x18	0x08	u32	scalar interpolation mode	788124
+CSD key	stride 0x18	0x0C	float	left key start tangent	787577
+CSD key	stride 0x18	0x10	float	left key end tangent	78757A
+CSD track	stride 0x0C	0x00	u32	boundary mode	7881C0
+CSD track	stride 0x0C	0x04	u32	key count	78819F
+CSD track	stride 0x0C	0x08	pointer	key records	788199
+CSD cast	stride 0x140	0x28..0x60	u32[15]	effective channel words	788482
+CSD cast	stride 0x140	0x70	u32	static override mask	788405
+CSD cast	stride 0x140	0x74	pointer	static override words	788415
+CSD cast	stride 0x140	0x78	u32	validity and dirty flags	788428
+CSD cast	stride 0x140	0x84	u32	geometry count	787331
+CSD cast	stride 0x140	0x88/0x8C	pointers	derived/base geometry storage	787AB4..787ACC
+CSD cast	stride 0x140	0x90	pointer or zero	selects geometry record stride	786FE4..787092
+CSD cast	stride 0x140	0x00..0x14	float[6]	derived row-major affine transform	78B440/78AB40
+CSD cast	stride 0x140	0x18/0x1C	pointers	additional inheritance matrices	7877AB/7877F5
+CSD cast	stride 0x140	0x24	u32	derived packed tint	787884/78793E
+CSD cast	stride 0x140	0x90	pointer	per-quad texture-index table when nonnull	78AD30/78AD4A
+CSD compact quad	stride 0x30	0x00,0x04,0x08	float,float,u32	first corner XY and colour; 0x0C corner stride	787461/787050
+CSD extended quad	stride 0x50	0x00,0x04,0x08	float,float,u32	first corner XY and colour; 0x14 corner stride	7873A0/787002
+CSD resource	resource header	0x40	float	resource aspect for version >=1	78775B/787308
+CSD scene	vtable 0x85A7D8	0x08	pointer	resource	781DFD; 78201B
+CSD scene	vtable 0x85A7D8	0x70	pointer	workspace owner; child+8 workspace	781E00; 782015
+CSD scene	vtable 0x85A7D8	0x74	float	previous evaluated clock	781EA0
+CSD scene	vtable 0x85A7D8	0x78	float	current clock	781DFA; 781EB3
+CSD scene	vtable 0x85A7D8	0x7C	float	playback speed	781E9A
+CSD scene	vtable 0x85A7D8	0x80/0x84	float[2]	lower and upper clock limits	781EAD; 781ECA
+CSD scene	vtable 0x85A7D8	0x90	u32	advance blocking condition	781E8D
+CSD resource	resource pointer	0x08	float	animation ticks per second	781EA3
+CSD resource cast	resource cast pointer	0x34	u32	inheritance flags (corrects earlier workspace attribution)	78863C -> 787703
+CSD live cast	stride 0x140	0x00..0x14	float[6]	derived affine matrix	78B440/78B5D0/78B710
+CSD live cast	stride 0x140	0x24	u32	derived packed tint	787884/78793E
+CSD motion descriptor	motion record	0x00	u32	motion channel mask	788433/78844D
+CSD resource	resource pointer	0x24/0x28	u32,pointer	group count and resource group table	78AF12/78AF2F
+CSD resource group	stride 0x10	0x00/0x04	u32,pointer	cast count and resource cast pointer table	78AEB0/78AECD
+CSD workspace group	stride 0x10	0x04	pointer	live cast array	78AEC9/78AECC
+CSD renderer	static A715F0	0x00	pointer	vtable 85A8DC	783C50
+CSD renderer vtable	0x85A8DC	0x14/0x20	function pointers	both 785650; borrowed vertex submission	78ACB5/78ACE9/78AD88/78AE35
+CSD renderer	global 0xA715B4	0x00	pointer	current renderer singleton	7829C4/7829D0
+UI vertex format	global 0x9AFFD0	0x00	u32	1 compact XYZ-free XY+colour, 2 extended XY+colour+UV	71D128/71D13F; 71D160
+CSD cast wrapper	wrapper	0x2C	pointer	inner origin object	785690
+CSD cast origin object	inner	0x08	pointer	live cast / affine matrix	78919A; 7895B1; 789661
+CSD cast origin object	inner	0x14	float	aspect numerator	7891BC
+CSD attachment owner	EDI at verified getter sites	0xC8/0xCC or 0xBC/0xC0 or 0xCC/0xD0 or 0x16E8/0x16EC	float[2]	cached native origin	csd-anchor-callers.tsv
+Font manager	queue subobject	0x48/0x54/0x58	pointer,pointer,u32	pool base, next record, count	4B6F10..4B6F38; 4B7172
+Font glyph	stride 0x3C	0x00/0x04	u32[2]	enqueue position words from original stack +0C/+10	4B6F51..4B6F5B
+Subtitle wrapper caller	557209 return slot	0x20/0x24	float[2]	exact original getter output address	557139; 5571C4; 557204
+Joystick device slot	0xA712F8 + slot*0x84	0x30	IDirectInputEffect*	created constant-force object	0x7783EE; 0x778A3C
+Joystick device slot	0xA712F8 + slot*0x84	0x3C	DWORD	DIEFFECT duration; infinite	0x778376
+Joystick device slot	0xA712F8 + slot*0x84	0x7C	DWORD	actuator-axis count	0x77835C; 0x778987
+Joystick device slot	0xA712F8 + slot*0x84	0x80	byte	force active latch	0x7789A1; 0x778A85; 0x778AD2
+TCamera	0x008ACB94	0x04	pointer	owned TCameraCore	0x488547
+TCamera	0x008ACB94	0x08	pointer	next camera in slot stack	0x488554; 0x48868C
+TCamera	0x008ACB94	0x0C	u32	slot index	0x48854A
+TCameraCore	0x008ACB9C	0x10	float[16]	cached view matrix	0x489AF0; 0x48905C
+TCameraCore	0x008ACB9C	0x50	float[16]	cached inverse view matrix	0x489AEB; 0x4896E3
+TCameraCore	0x008ACB9C	0x90	float[16]	cached projection matrix	0x489B24; 0x5D55DB
+TCameraCore	0x008ACB9C	0xE8	projection/view parameters	shared input parameter block	0x489AF2; 0x489B30
+TCameraCore	0x008ACB9C	0xF0	float	perspective aspect (radar overrides to near 4/3 or 1)	0x5D4A17; 0x489773
+TCameraCore	0x008ACB9C	0x130	u32	bit 0 view dirty, bit 1 projection dirty; cleared by rebuild	0x489AE0; 0x489B0D; 0x489B40
+RadarState	argument to 0x5D4B80	0x00	pointer	owned TCamera wrapper in slot 7	0x5D49E0; 0x5D4AB0
+Configuration object	return of 0x758530	0x644	u32	nonzero enables safe-area calculation	native 0x5645D2–0x5645DF; ASPECT.md
+TQuestUnitTelop	0x008E8388	0x24	float	animation progress	0x6484C6; 0x6484ED; 0x648515
+TQuestUnitTelop	0x008E8388	0x28	u16[65]	inline text buffer; 130 bytes zeroed by constructor	0x648374-0x648380; 0x64842A
+TQuestUnitTelop	0x008E8388	0xAC	u32	nonzero draw eligibility; full semantics pending	0x64841A-0x648424
+TQuestUnitTelop	0x008E8388	0xB0	u32	animation/draw phase; 1 and 3 have distinct branches	0x6484E4; 0x64867B
+TRadarMap	0x008BB5EC	0x88	TRadarMapFrame*	owned frame returned by constructor	RADAR-FRAME-OWNER.md
+TRadarMap	0x008BB5EC	0x94	u32	map state flags; mask 5 determines small/large	RADAR-FRAME-OWNER.md
+Radar camera state	complete object	0x38	u32	bounded direction record count; max 6	RADAR-FRAME-OWNER.md
+Radar camera state	complete object	0x3C	record[6], 24 bytes each	projected marker XY, color, direction and weight; exact last field meaning partial	RADAR-FRAME-OWNER.md
+Script conversation owner	complete object; exact class unresolved	0x3C	u32	active dialog state; 2 is solo selector task	DIALOGUE.md
+Script conversation owner	complete object; exact class unresolved	0x48	TDialogSoloTask*	state-2 task; cleared by close dispatcher	DIALOGUE.md
+Script conversation owner	complete object; exact class unresolved	0x4C	pointer	state-1 task	DIALOGUE.md
+Script conversation owner	complete object; exact class unresolved	0x44	pointer	state-3 task	DIALOGUE.md
+Script conversation owner	complete object; exact class unresolved	0x40	pointer	state-4 task	DIALOGUE.md
+CSD control wrapper	control object	0x08	pointer	CProject pointer published after construction; cleared after virtual deletion	49352E/49360D..49361A
+Chao::CSD::CProject	primary vtable 0x8AD2B8	0x00	pointer	CProject vtable during construction and destruction	493337/784D91
+Native ordered bucket table	[D5DF38]+bucket*8	0x00	pointer	linked list head	553CB5-553CBE; HIGHFPS-REPLAY-PASSES.md
+Native ordered bucket table	[D5DF38]+bucket*8	0x06	u8	callback gate when owner nonnull	553CCF-553CDB
+Native ordered bucket node	class unresolved	0x08	pointer	next node	553CF0
+Native ordered bucket node	class unresolved	0x0C	pointer	callback owner or null argument	553CC8-553CEA
+Native ordered bucket node	class unresolved	0x10	cdecl callback	one stack argument; caller pops 4	553CEA-553CED
+Shadow transaction owner	[D5E8EC]	0x34	u32	saved current camera index	5D0914-5D091E
+Shadow transaction owner	[D5E8EC]	0x80	IDirect3DSurface9*	retained render target for restoration	5D0934-5D0988; 5D0FB6-5D0FE4
+Shadow transaction owner	[D5E8EC]	0x84	IDirect3DSurface9*	retained depth surface for restoration	5D0943-5D0952; 5D0FE7-5D101A
+Native timing globals	absolute VA	0x9A382C	float	nominal update frequency	46E641; 5ED766; NATIVE-UPDATE-RATES.md
+Native timing globals	absolute VA	0x9A3830	int	nominal update frequency	46E638; 5ED761
+Native timing globals	absolute VA	0x9A3834	float	60 / nominal rate	46E65B; 5ED780
+Native timing globals	absolute VA	0x9A3838	float	30 / nominal rate	46E669; 5ED78E
+Native timing globals	absolute VA	0x9A383C	float	1 / nominal rate	46E66F; 5ED794
+Native timing globals	absolute VA	0x9A3824	u32	ordinary update serial; also deadline domain	477628-477634; 4F9496; 6CF6D3
+Native timing globals	absolute VA	0x9A3840	u32	ticks toward nominal second	477639-47764E
+Native timing globals	absolute VA	0x9A3844	u32	nominal elapsed seconds	477648
+Native platform rate object	[A6BD90]	0x04	int	rate for integer 60/rate getter	75767D; 75B4D0
+Native motion object	class unresolved	0x0C	float	advanced motion clock	4F8C34-4D; 4FEFF4-4FF00D
+Native motion object	class unresolved	0x1C	float	motion clock multiplier	4F8C38; 4FEFF8
+Native motion object	class unresolved	0x20	int	loop counter decremented at endpoint	4F8C57-62; 4FF017-22
+Native actor object	class unresolved	0x52E	u16	countdown subtracts floor(256/rate)	5278D3-52792F
+Native controller repeat	absolute VA	0xA6BD64	u32	first repeat threshold; default 15	75A700; 75AFCA; 75ADC4
+Native controller repeat	absolute VA	0xA6BD68	u32	repeat wrap end; default 21	75A700; 75ADE2
+Native keyboard repeat	absolute VA	0xA6BDAC	u32	first repeat threshold; default 15	75BB8E; 859BC4
+Native keyboard repeat	absolute VA	0xA6BDB0	u32	repeat wrap end; default 21	75BBAD; 859BC8
+Native keyboard key slot	A6BDD8+index*8	0x04	u32	held repeat counter; 14 slots	75BB7C; 75B730
+Native double-press history	absolute VA	0xA6C898	u32[64]	history words; qualified bits propagate across all samples	763390; 7633E0; 763450
+Native double-press history	absolute VA	0xA6C998	u32	inclusive minimum duration in nominal 60Hz units	763210; 762FF5
+Native double-press history	absolute VA	0xA6C99C	u32	inclusive maximum duration in nominal 60Hz units	763210; 763000
+Native movie handle	validated mwPly handle	0x60	u32	frame synchronization flag	809580; error string 86E600
+Native task	base table 8B521C	0x08	u16	lifecycle and traversal flags	553DF0; 553FB0; 554030
+Native task	base table 8B521C	0x10	pointer	next sibling	553E1D; 554018
+Native task	base table 8B521C	0x14	pointer	parent	553E0A
+Native task	base table 8B521C	0x18	pointer	first child	553E0D; 553FB4
+Native selected rate startup	absolute VA	0x968484	int	original selected startup rate	477C3B
+Native duration record	ESI at 6CF6B0	0x04	u32	absolute start deadline in update units	6CF6CC-6CF6D9
+Native duration record	ESI at 6CF6B0	0x08	u32	absolute end deadline in update units	6CF6DF-6CF6EC
+Native duration record	ESI at 6CF6B0	0x0C	int	duration multiplied by float rate and converted	6CF6B4-6CF6C2
+Actor-linked object	ESI at 4176D0	0x1F8	int	period derived from 360/truncated relative step	417727-41773F
+Timed sequence object	EBX at 5C3546/5C38F6	0x1084	int	counter used in periodic modulo test	5C3551-5C355E; 5C3901-5C390E
+Timed sequence object	EBX at 5C3546/5C38F6	0x1081	u8	sequence counter advanced on modulo match	5C3562; 5C3912
+Native QPC pacing	absolute VA	0xA6C610	u64	base interval; initialization argument times frequency / 60	75E960-75E99D; 75E9D4
+Native QPC pacing	absolute VA	0xA6C618	u64	QPC ticks per millisecond	75E93C-75E95A; 75E9ED
+Native platform startup	absolute VA	0xA6C7E0	u32	initial QPC base multiplier; initialized to one	75E096; 75E1E0; 75E960
+Native pacing branch	absolute VA	0x93FF44	u8	active wait path predicate	75FE90; 75E9B6
+Native message pump	absolute VA	0xA6C787	u8	latched quit message	75FF16; 75FF41
+Native pad previous record	A6B84C+i*84	0x00	u32	previous held bitmask	75A940; 75AE19
+Native pad previous record	A6B84C+i*84	0x04	u32[32]	button repeat counters	75AD59; 75ADFA
+Native pad output	A6BA60+i*C0	0x04	u32	held mask	75ADAE
+Native pad output	A6BA60+i*C0	0x08	u32	press mask	75AE29
+Native pad output	A6BA60+i*C0	0x0C	u32	release mask	75AE3C
+Native pad output	A6BA60+i*C0	0x10	u32	repeat mask	75ADD2
+Native combined input	absolute VA	0xA6C88C	u32	PR new press mask	762F88-93; 76313D; 859F18
+Native combined input	absolute VA	0xA6C890	u32	RL release mask	762F99-A4; 763155; 859F10
+Native combined input	absolute VA	0xA6C894	u32	DB double-press mask	762FC4; 763011; 76316D; 859F08
+Native keyboard	absolute VA	0xA6BE80	u64	per-poll inactivity-like counter; semantics unresolved	75B618-76
+Native combined input	absolute VA	0xA6C9A0	u64	per-poll inactivity-like counter; semantics unresolved	76304A-7630A4
+Native timed-state owner	ECX at 6DC400	0x264	pointer	child timed state; destroyed at 6DBA96 then freed	6DC415; 6DBA84
+Native timed-state child	ESI at 6DE470	0x04	int	state 1/2/3	6DE471; 6DE479; 6DE4E4
+Native timed-state child	ESI at 6DE470	0x0C	int	absolute state deadline	6DE49A; 6DE4F3; 6DE530; 6DE5B4
+Native timed-state child	EDI at 6DE5E0	0x38	int	periodic absolute deadline; initial writer unresolved	6DE5F7; 6DE612
+Native embedded duration record	EAX at 6CF630	0x0C	u32	period added to old deadline after strict expiry	6CF631; 6CF643
+Native elapsed owner	EDI at 6DA545	0x1C0	u32	start update serial; elapsed comparison against +1F0	6DA54B; 6DA641
+Native timed-state child	EDI at 6DE400	0x00	pointer	definition; published at 6DE7F9 after resource setup	6DE402; 6DE7F9
+Native timed-state child	ESI at 6DE470	0x3C	int	periodic enable/state flag	6DE4B2; 6DE53A; 6DE5AE
+Native timed-state definition	[child+0]	0x00	i16	state 1 to 2 duration	6DE480
+Native timed-state definition	[child+0]	0x02	i16	state 2 to 3 duration	6DE58E
+Native timed-state definition	[child+0]	0x04	i16	state 3 to 2/retry duration	6DE515; 6DE5BC
+Native timed-state definition	[child+0]	0x18	i32	periodic duration; bounds unresolved	6DE5FE; 6DE601
+Native periodic owner	owner+74 subobject	0x64	u32	absolute five-second deadline; strict expiry	6CF7BF; 6CF846; 6CF850
+Native periodic owner	owner+74 subobject	0x68	int	five-second period; constant at 88F954 is 5.0	6CF7C2-7D6; 6CF84B
+Native embedded expiry copy	EDI at 6D1750	0x2C	i32	first signed positive strict expiry deadline	6D176B-1778
+Native embedded expiry copy	EDI at 6D1750	0xD4	i32	first flag-gated expiry at equality; clear to zero	6D19CC-19E6
+Native cooldown task	vtable 8A3E0C; ESI at 47B4F0	0x1A8	u32[6]	per-index last event stamp, unsigned elapsed comparison; initialized zero	47B1BD-1DB; 47B1FE-21C; 47B5C7-D6
+Native cooldown task	vtable 8A3E0C; ESI at 47B4F0	0x160	i32	separate per-update decrement when +1C0 bit 0 set; not migrated	47B64B-651
+Native cooldown task	vtable 8A3E0C; ESI at 47B4F0	0x1C0	u8	bit 0 enables separate countdown	47B642
+Native interaction owner	vtable 8BBEC4; allocation 130h	0x12C	float	absolute interaction timestamp, three stores and half-second age check	5A0953; 5A1108; 5A1335; 5A1375
+Native interaction owner	vtable 8BBEC4	0x128	u8	input/action transition state	5A0929; 5A0F44; 5A10A7
+Native interaction owner	vtable 8BBEC4	0x129	u8	conditional interaction reset flag	5A0930; 5A1318; 5A134A
+Native indexed timed record	[owner+34]+index*30h	0x24	u32	scheduled deadline; ctor serial + index*interval, later increment owner+3C	435E45-63; 43622B; 4362CD-DA
+Native timeout task	vtable 8BF610; 10B8h allocation	0x10B0	i32	qualifying visit elapsed counter; strict >600; reset then relative step add	5C2478; 5C29ED; 5C2A19; 5C2A2E
+Native numeric ramp	vtable 8B8DC4	0x110	i32	remaining table sample countdown; 7/15/23 initial	582567; 5827EC; 582804-10
+Native numeric ramp	vtable 8B8DC4	0x118	i32[]	precomputed numeric ramp samples	5827C9-7E9; 582818
+Native second numeric ramp	vtable 8ED684	0xD0	i32	remaining sample countdown; 7/15/23 initial	6B78A3; 6B79FC; 6B7A14-20
+Native second numeric ramp	vtable 8ED684	0xD4	i32[]	precomputed numeric ramp samples	6B79D4-79F9; 6B7A28
+Actor state	ESI at 51AF8C; EDX at 525DF0	0x222	u16	saturating state age, reset by transitions; local parity not persistent	51AF8C-9A; 525E3B; 532AE9
+Actor state	EDX at 525DF0	0x22C	u32	low WORD heading; flags 400000h/800000h select displacement envelope	525DF0-3B
+Angular movement actor	ESI at 532AD0	0x6C0	u32	current wrapping angle; low WORD lookup	532AB9; 532B43; 532B6B
+Angular movement actor	ESI at 532AD0	0x6C4	u32	random target angle; refreshed on state age modulo rate	532ABF; 532B0B; 532B34
+Angular movement actor	ESI at 532AD0	0x6C8	i32	signed angular velocity; initial value not established	532B20; 532B74
+Effect scheduler state	EBP at 45FB60	0x43C	i32	remaining native visits; modulo-4 burst gate	45FE37; 45FE3D; 45FF75; 45FFFF
+Effect scheduler state	EBP at 45FB60	0x440	i32	duration; state 4 normalized progress denominator	45FE9F; 45FF53-71
+Native numeric ramp	vtable 8B8DC4; allocation 178h	0x114	i32	pending sound identifier; conditional dispatch and clear	582791; 58264F-677
+Native numeric ramp	vtable 8B8DC4; allocation 178h	0x10C	u8	immediate-set bypass when zero	582830-850
+Native second numeric ramp	vtable 8ED684; allocation 130h	0xCC	u8	ramp enabled only when 1; otherwise direct target store	6B7959-6A; 6B7A3E-44
+Native progress owner	vtable 8B1A84	0x1C8	float	preview and committed increment via table; distinct from 8B1AEC integer field	4E05AF; 4E0A6D; 4E0C50
+Script base task	vtable 8C60D4	0x50	i32	cached budget; nonpositive selects different interpreter loop	5FC208; 5FC388; 5FC3A7
+Multi-element angle task	vtable 89FC1C	0x68	i32	copied constructor signed angular numerator	4375B7-C3; 437D5B; 437EA0
+Multi-element angle record	owner+2C+index*20h	0xC	u32	wrapping angle; possible target snap	437751; 437D65-6C; 437EEC-F5
+Child angular controller	owner 8ED830 +38/+3C/+40; child 28h	0x14	i32	velocity; reset to zero; accelerates to FFFF	6B9C88; 6BA2B2; 6BB070-9A
+Child angular controller	owner 8ED830 +38/+3C/+40; child 28h	0x20	i32	state3 duration countdown	6BB0EC; 6BAFD1

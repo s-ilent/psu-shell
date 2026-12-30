@@ -1,0 +1,11 @@
+# Live native distance and graphics tuning (E21)
+
+Requires the existing LiveGraphicsTesting and DebugOverlay startup policy. The Graphics tuning page follows Live graphics (Ctrl+F10). It reuses the same single native frame-boundary command. No new patch writes, native INI changes or original function calls.
+
+Scene/object tiers map 0/1/2 to Near/Medium/Far. The native scene field at 9A3B04 and cached threshold at 96D018 are changed together only if the latter exactly equals the original tier's 1050/1275/1500 float. Original object distance at 9A3B08 is consumed at 514512 and scales the native virtual +158 distance. The scene tier is also read at 54D6F7, where native context and object-ID overrides remain. Native field state must be 5, transition zero and root non-null and unchanged between request and apply. All target spans must be writable; no protection changes. Unknown cached values and invalid tier values disable the control. Changes persist only in native runtime memory and may be superseded by native initialization; UI reads current values. Existing per-object cached results are not forcibly rewritten. See research/aoti-offline/SETTINGS.md and aoti_native_distance.inc for checked native instruction spans.
+
+Effect detail RATE also sets flags and a cached scalar in 49B30E..49B3A2. Native POSTEFFECT gates setup flags; enemy distance is copied into individual object fields; LOD0/1/BUF affect resource allocation. These are not treated as live simply by changing their INI or first consumer field. UI scaling needs a separate deferred queue and radar cache transition, and remains startup-only.
+
+New tuning: bloom knee, peak retention, spread, coarse weight, auto/1..7 levels; SDR gamma and saturation. Existing shaders consume these values. Changing the bloom level count uses the existing lazy scratch-target allocator, not native scene texture replacement. Grade requires the same precision and fault guards as its enable control. Capture pending now blocks replay until native Present starts the capture. All commands are session-only.
+
+Host/mapped tests validate the real command paths, native data mock, value ranges and guard mutations, not Windows visual results. Native engine coverage remains to be measured.

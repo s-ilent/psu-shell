@@ -1,0 +1,9 @@
+{
+  "unique_patched_runs": 15,
+  "latest_release": "0.34",
+  "observed_groups": 312,
+  "historically_flagged_groups": 157,
+  "still_flagged_at_last_observation": 90,
+  "flagged_needing_fresh_capture": 29,
+  "warning": "Sparse samples; latest observation is not the latest DLL. Size and offscreen heuristics do not establish bugs. Older versions may already have a correction in source. Candidate ownership is heuristic. Identical pasted runs deduplicated."
+}

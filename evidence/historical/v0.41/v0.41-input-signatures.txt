@@ -1,0 +1,2 @@
+1000 cycles, 13001 native forwards, 14001 ordered events per observer PASS
+23 native signature records; 2 executable comparisons PASS

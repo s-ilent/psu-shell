@@ -1,0 +1,283 @@
+va	kind	label	abi_or_type	evidence
+0x00493660	function	CSD_Update	unknown	profiles/aoti_offline.h; evidence/tutorial-cursor-lifetime.md
+0x00784170	function	CSD_DrawProject	ECX project; other args not fully mapped	profiles/aoti_offline.h; modules/projects.inc
+0x00782420	function	CSD_FindElement	ECX owner; exact full ABI pending	profiles/aoti_offline.h; native 0x572C09
+0x00785690	function	CSD_GetCastPosition	ECX cast; output vec2 pointer; RET 4; EAX output	CSD-CAST-COORDINATES.md
+0x00785A40	function	CSD_SetCastPosition	ECX cast; x,y stack arguments	native 0x572C25-0x572C33; profiles/aoti_offline.h
+0x00785580	function	CSD_SetCanvas	cdecl width,height	CSD-CAST-COORDINATES.md
+0x0071D160	function	Draw2DVertices	cdecl; primitive,vertices,count,depth	profiles/aoti_offline.h; modules/render_hooks.inc
+0x005645C0	function	GetSafeAreaOffset	EDI output pointer (observed at 0x572B5B)	native 0x572B5B-0x572B64; profiles/aoti_offline.h
+0x00753BD0	function	GetScreenSizeWrapper	caller cleanup; two output addresses observed	native 0x5FA5BB-0x5FA5CA; profiles/aoti_offline.h
+0x00761150	function	GetScreenSize	unknown	profiles/aoti_offline.h
+0x0075B330	function	SetResolutionMode	one stack argument; caller cleanup	profiles/aoti_offline.h
+0x00859D2C	data	ResolutionPairs	u32[6][2]	evidence/resolution-slot.md
+0x00A6C750	global	ScreenWidth	u32	evidence/resolution-slot.md
+0x00A6C754	global	ScreenHeight	u32	evidence/resolution-slot.md
+0x005672A0	function	TextLayoutWrapper	unknown	evidence/nested-map-prompts.md
+0x004B8090	function	TextLayout	64-byte layout block; full ABI pending	evidence/nested-map-prompts.md
+0x004B6F10	function	FontEnqueue	ECX object observed; full ABI pending	modules/font_queue.inc
+0x005563B0	function	LocalizedStringLookup	unknown	evidence/nested-map-prompts.md
+0x007154A0	function	FallbackStringLookup	EAX row and stack index observed; full ABI pending	evidence/nested-map-prompts.md
+0x005C0B60	function	IconEnqueue	unknown	profiles/aoti_offline.h
+0x005C1A00	function	LowAtlasIconGeometry	EAX atlas UVs; ECX vertices; EDX record; ESI extent; EBX queue; EDI offset; RET 4	modules/icon_queue.inc
+0x0071D9B0	function	IconFlushTarget	unknown	profiles/aoti_offline.h; modules/icon_queue.inc
+0x00D5E8B8	global	IconQueuePointer	pointer	modules/icon_queue.inc
+0x005AEB70	function	Status_TextDispatch	ECX this; tailcall +0x154	evidence/item-status-text.md
+0x005AEB80	function	Status_GraphicsDispatch	ECX this; tailcall +0x158	evidence/item-status-text.md
+0x005B3CC0	function	Status_Update	ECX this	evidence/item-status-text.md
+0x005B3020	function	StatusItem_Text	ECX this; RET	evidence/item-status-text.md
+0x005B0CC0	function	StatusEquip_Text	ECX this; RET	evidence/item-status-text.md
+0x005B3250	function	StatusItem_TypeHelper	unknown	evidence/item-status-text.md
+0x005B47E0	function	StatusDetail_TextHelperA	unknown	evidence/item-status-text.md
+0x005B55A0	function	StatusDetail_TextHelperB	unknown	evidence/item-status-text.md
+0x0057BC40	function	Message_Text	ECX this; no stack arguments	modules/owner_scope.inc
+0x00573780	function	Message_Graphics	ECX this; no stack arguments	modules/owner_scope.inc
+0x0057DD10	function	Select_Text	ECX this; no stack arguments	evidence/tutorial-cursor-lifetime.md
+0x0057DF30	function	Select_Graphics	ECX this; no stack arguments	evidence/tutorial-cursor-lifetime.md
+0x0057D900	function	Select_Construct	unknown	evidence/tutorial-cursor-lifetime.md
+0x005746E0	function	Cursor_Construct	unknown	evidence/tutorial-cursor-lifetime.md
+0x00574EB0	function	Cursor_UpdateProject	unknown	evidence/tutorial-cursor-lifetime.md
+0x00574F50	function	Cursor_Draw	ECX this; visibility byte +0xAD	evidence/tutorial-cursor-lifetime.md
+0x0057D790	function	Select_SetPosition	ECX this; stack vec2 pointer; RET 4	native 0x57D790-0x57D7B1
+0x00572B20	function	Window_SetPosition	ECX this; stack vec2 pointer; RET 4	native 0x572B20-0x572C5A
+0x0057D840	function	Select_SetRow	ECX this; stack row index; RET 4	native 0x57D840-0x57D8ED
+0x005FA4C0	function	DialogSolo_Construct	9 stack words; RET 0x24	native 0x5FA4C0-0x5FA624
+0x005FA6F0	function	DialogSolo_CreateSelector	ESI dialog subobject; RET	native 0x5FA6F0-0x5FA80A
+0x005FA2A0	function	CustomDialog_CreateSelector	ECX complete object; ESI=this+0x80 to helper	native 0x5FA2A0-0x5FA2AD
+0x005FA2C0	function	DialogSoloTask_Create	8 stack words; caller cleanup at 0x5EB90D	native 0x5FA2C0-0x5FA35B
+0x005FA360	function	DialogSoloTask_Construct	RET 0x24	native 0x5FA360-0x5FA3DB
+0x005EB880	function	ScriptDialog_CreateSolo	EAX owner; 6 stack words; RET 0x18	native 0x5EB880-0x5EB929
+0x005551A0	function	WindowHandle_Lookup	2 stack words; caller cleanup	native 0x5FA729/0x5FA7B2
+0x0057FFE0	function	Selector_Create	5 stack words; result EDX:EAX	native 0x5FA717-0x5FA72E
+0x00585680	function	BubbleTail_Generate	unknown	profiles/aoti_offline.h
+0x00585F80	function	Bubble_Project	unknown	profiles/aoti_offline.h
+0x005727B0	function	NextPage_Draw	unknown	profiles/aoti_offline.h
+0x005726E0	function	NextPage_Update	unknown	profiles/aoti_offline.h
+0x0059ACA0	function	ProjectedMarker_Quad	physical x/y then extents; final float offset	modules/world_marker.inc
+0x005D3120	function	MapMainMenu_Construct	unknown	evidence/large-map-icons.md
+0x005D3B30	function	MapMainMenu_AppendIcons	ECX this; RET	evidence/large-map-icons.md
+0x005D3510	function	MapMainMenu_Text	unknown	evidence/large-map-icons.md
+0x0059E190	function	RadarFrame_Update	ECX this; no stack arguments	evidence/coverage/radar-notes.md
+0x005D4B00	function	Radar_SetSmallCamera	EAX state; RET	evidence/small-map-scale.md
+0x005D4A80	function	Radar_SetLargeCamera	one stack argument; RET 4	evidence/large-map-projection.md
+0x005D4B80	function	Radar_UpdateCamera	one stack argument; RET 4	evidence/large-map-projection-sync.md
+0x005D52C0	function	Radar_ClearDepth	unknown	evidence/coverage/radar-notes.md
+0x005D2CB0	function	Radar_ClipMarkers	unknown	evidence/coverage/radar-notes.md
+0x005D5450	function	Radar_ProjectMarkers	unknown	evidence/coverage/radar-notes.md
+0x005D6100	function	Radar_DrawMask	unknown	evidence/coverage/radar-notes.md
+0x00489720	function	Camera_BuildProjection	ESI normalized transform, EDI parameters, three stack args; caller cleanup	evidence/large-map-projection.md
+0x00D5E848	global	RadarManagerPointer	pointer	profiles/aoti_offline.h
+0x00D5E850	global	RadarFramePointer	pointer	profiles/aoti_offline.h
+0x0093FE90	global	RadarModeIndex	u32	profiles/aoti_offline.h
+0x0088F8C4	data	SmallRadarMode28Translation	float[2]	evidence/small-map-scale.md
+0x0088F8F4	data	LargeRadarMode28Translation	float[2]	evidence/large-map-projection.md
+0x0088F924	data	RadarMode28Scale	float[2]	evidence/large-map-projection.md
+0x00595CB0	function	WindowNumber_Draw	unknown	evidence/combat-number-centring.md
+0x005960C0	function	Number_Render	final size argument includes intrinsic animation	evidence/combat-number-centring.md
+0x005965C0	function	Number_MeasureWidth	unknown	evidence/combat-number-centring.md
+0x00779E20	function	Vector_Scale	cdecl; dst,src,scalar; EAX=dst	evidence/combat-number-centring.md
+0x00779E40	function	Vector_Subtract	cdecl; dst,left,right	evidence/combat-number-centring.md; modules/dialogue_tail.inc
+0x0075E9B0	function	FramePacer	unknown	profiles/aoti_offline.h; core/timing.inc
+0x00775B43	site	FramePacer_Call	call site	profiles/aoti_offline.h; docs/WORKSTREAMS.md
+0x0075FD9D	site	FinalDeviceCreate_Site	COM call context	profiles/aoti_offline.h; features/render_install.inc
+0x00775AB1	site	BeginScene_Site	COM call site	profiles/aoti_offline.h
+0x00775AD2	site	EndScene_Site	COM call site	profiles/aoti_offline.h
+0x00775AE0	site	Present_Site	COM call context	profiles/aoti_offline.h
+0x00775B1D	site	Reset_Site	COM call site	profiles/aoti_offline.h
+0x0075F67F	site	FinalDeviceRelease_Site	COM call site	profiles/aoti_offline.h
+0x00A6C760	global	FinalDevicePointer	IDirect3DDevice9 pointer	profiles/aoti_offline.h
+0x00A6BEF0	global	D3D9FactoryPointer	IDirect3D9 pointer	profiles/aoti_offline.h
+0x007FE1BA	function	DirectInputFactoryThunk	import thunk	profiles/aoti_offline.h
+0x005E4A80	function	Script_SelectOptionsPositionA	script context; exact ABI pending	native 0x5E4A80-0x5E4BAD
+0x005E5290	function	Script_SelectOptionsPositionB	script context; exact ABI pending	native 0x5E5290-0x5E53BD
+0x007DBAA0	function	Script_ReadFloatOperand	x87 float result observed	native 0x5E4A87/0x5E4A90; exact script encoding pending
+0x0057DC10	function	Select_UpdateLayout	ECX this; tail jump 0x563DA0	native 0x57DC10-0x57DC33; DIALOGUE.md
+0x0057DC40	function	Select_UpdateCursorVisibility	ECX this; RET	native 0x57DC40-0x57DD03; DIALOGUE.md
+0x00560360	function	WindowActive_Query	EAX active registry; ECX active subobject; AL boolean	native 0x560360-0x5603C9; DIALOGUE.md
+0x0057E0D0	function	Select_GetRow	ECX this; stack row index; RET 4; EAX row pointer	native 0x57E0D0-0x57E0F8; DIALOGUE.md
+0x0057E180	function	Select_RecomputeLayout	ECX this; RET	native 0x57E180-0x57E30C; DIALOGUE.md
+0x0057E310	function	Select_PreviousRow	ECX this; one stack word; RET 4	native 0x57E310-0x57E4BF; DIALOGUE.md
+0x0057E4C0	function	Select_NextRow	ECX this; one stack word; RET 4	native 0x57E4C0-0x57E64F; DIALOGUE.md
+0x0057E650	function	Select_Confirm	ECX this; one stack word; RET 4	native 0x57E650-0x57E718; DIALOGUE.md
+0x005800F0	function	Sirent_Cancel	ECX this; one stack word; RET 4	native 0x5800F0-0x580161; DIALOGUE.md
+0x0057E100	function	Select_FirstActiveRow	ECX this; EAX row pointer; RET	native 0x57E100-0x57E13F; DIALOGUE.md
+0x0057E830	function	Select_DisableCursor	EAX owner; RET	native 0x57E830-0x57E845; DIALOGUE.md
+0x0057E8B0	function	Select_EnableCursor	EAX owner; RET	native 0x57E8B0-0x57E8C5; DIALOGUE.md
+0x00777C4C	site	Joystick_EnumerateAttached	inline factory EnumDevices class 4, flags 1	native 0x777C4C-0x777C72
+0x00777C80	function	Joystick_ReleaseAll	cdecl; no arguments observed	native 0x777C80-0x777CAD
+0x00777CB0	function	Joystick_UpdateAll	cdecl; no arguments observed; native COM dispatch	native 0x777CB0-0x778006
+0x00778050	function	Joystick_ResetState	cdecl; slot index, clear-enabled byte	native 0x778050-0x7780C6
+0x007780D0	function	Joystick_ReleaseSlot	cdecl; slot index	native 0x7780D0-0x778148
+0x00778150	function	Joystick_InitSlot	cdecl; slot index	native 0x778150-0x7781AD
+0x007781B0	function	Joystick_EnumCallback	stdcall; device instance, context; RET 8	native 0x7781B0-0x778208
+0x00778210	function	Joystick_CreateSlot	cdecl; slot index, GUID by value; AL success	native 0x778210-0x778422
+0x00778430	function	Joystick_CountActuators	stdcall; object instance, context; RET 8	native 0x778430-0x77845C
+0x00778460	function	Joystick_QueryAxisRange	stdcall; object instance, device; RET 8	native 0x778460-0x77866C
+0x007786B0	function	Joystick_NormalizeAxis	cdecl; minimum, maximum, value; x87 result	native 0x7786B0-0x77873E
+0x00778740	function	Joystick_BuildButtonLookup	cdecl; slot index; full body semantics pending	native 0x778740 onward
+0x007788C0	function	Joystick_NormalizeSecondaryAxis	cdecl; signed one-based index, state, slot; x87 result	native 0x7788C0-0x778951
+0x0086C53C	data	Joystick_DataFormat	DIDATAFORMAT header, 272-byte state, 164 objects	native 0x778270; 0x86C53C
+0x00A71260	global	Joystick_AxisRanges	two slots, 0x40 stride, maximum/minimum DWORD pairs	native 0x77861B-0x778660
+0x00A712F8	global	Joystick_DeviceSlots	two slots, 0x84 stride	native 0x778210; 0x778150
+0x00A71400	global	Joystick_ActionState	two slots, 0x24 stride	native 0x777D00-0x777D0C; 0x778050
+0x00A71448	global	Joystick_ButtonLookup	28 DWORD action masks per slot, 0x70 stride	native 0x777EB0-0x777F27; 0x778740
+0x0072C990	function	Material_Evaluate	cdecl; destination model, base model, clip, float time	native 0x4FF098; 0x72C990-0x72C9E1
+0x0072BB90	function	Material_RestoreBase	cdecl; destination model, base model, clip	native 0x72C9C7; 0x72BB90-0x72BC37
+0x0072C780	function	Material_ApplyTracks	cdecl; destination model, base model, clip, time, optional mask	native 0x72C9D6; 0x72C780-0x72C982
+0x0072C3E0	function	Material_ApplyUVTrack	cdecl; material pair, track, mapped float time	native 0x72C926; 0x72C3E0-0x72C614
+0x0072BC90	function	Material_ApplyRGBTrack	cdecl; material pair, track, mapped float time	native 0x72C891; 0x72BC90-0x72BDA4
+0x0072BDE0	function	Material_ApplyAlphaTrack	cdecl; material pair, track, mapped float time	native 0x72C8A7; 0x72BDE0-0x72BE67
+0x0073D530	function	Curve_LinearScalar	cdecl; keys, count, float time, output	native 0x73D530-0x73D5A7
+0x0073F020	function	Curve_LinearPair	cdecl; keys, count, float time, output	native 0x73F020-0x73F0A8
+0x0073D3C0	function	Curve_StepScalar	cdecl; keys, count, float time, output	native 0x73D3C0-0x73D40F
+0x0073EFD0	function	Curve_StepPair	cdecl; keys, count, float time, output	native 0x73EFD0-0x73F01D
+0x0073EC00	function	Curve_HermiteScalar	cdecl; keys, count, float time, output	native 0x73EC00-0x73ECA7
+0x0073DD10	function	Curve_TimeSolvedScalar	cdecl; keys, count, float time, output; 24-byte scalar Bezier keys	native 0x73DD10-0x73DDC8; calls 0x73D950
+0x00785350	function	CSD_CanvasSetDimensions	ECX record; width,height on stack; RET 8	CSD-CAST-COORDINATES.md
+0x00785390	function	CSD_CanvasGetDimensions	ECX record; two output pointers; RET 8	CSD-CAST-COORDINATES.md
+0x007853B0	function	CSD_CanvasGetOrigin	ECX record; two output pointers; RET 8	CSD-CAST-COORDINATES.md
+0x007853D0	function	CSD_CanvasSetPrimary	cdecl width,height	CSD-CAST-COORDINATES.md
+0x007853F0	function	CSD_CanvasSetSecondary	cdecl width,height	CSD-CAST-COORDINATES.md
+0x00785410	function	CSD_CanvasToPixelsPrimary	cdecl two in/out float pointers	CSD-CAST-COORDINATES.md
+0x00785440	function	CSD_CanvasToPixelsSecondary	cdecl two in/out float pointers	CSD-CAST-COORDINATES.md
+0x00785470	function	CSD_CanvasFromPixelsPrimary	cdecl two in/out float pointers	CSD-CAST-COORDINATES.md
+0x007854B0	function	CSD_CanvasFromPixelsSecondary	cdecl two in/out float pointers	CSD-CAST-COORDINATES.md
+0x00785530	function	CSD_CanvasOrigin	cdecl wrapper	CSD-CAST-COORDINATES.md
+0x00785550	function	CSD_CanvasScaleOrigin	cdecl wrapper	CSD-CAST-COORDINATES.md
+0x00785570	function	CSD_CanvasAspect	x87 float return	CSD-CAST-COORDINATES.md
+0x007855A0	function	CSD_CanvasPixelOrigin	cdecl wrapper	CSD-CAST-COORDINATES.md
+0x007855C0	function	CSD_CanvasAddOffset	cdecl two vec2 pointers	CSD-CAST-COORDINATES.md
+0x0078AB40	function	CSD_AffineTransformVec2	cdecl dst,matrix,src	CSD-CAST-COORDINATES.md
+0x00A715FC	global	CSD_PrimaryCanvas	7 floats; 28 bytes	CSD-CAST-COORDINATES.md
+0x00A71618	global	CSD_SecondaryCanvas	7 floats; 28 bytes	CSD-CAST-COORDINATES.md
+0x0073D950	function	Curve_SolveBezierTime	cdecl five floats; ST0 parameter; Newton and fallback search	native 0x73D950-0x73DD06
+0x004699B0	function	Field_UpdateDrawCallback	no stack arguments; partial ABI	native 0x4699B0; updates before adjacent calls 0x469A2C/0x469A31
+0x004775D0	function	Frame_MaintenanceTick	one stack argument; caller cleanup	native 0x4774DF; tick increment at 0x477634
+0x0072FFF0	function	Camera_CopyView	cdecl one pointer; RET	native 0x72FFF0-0x730002; destination 0xA5DF70
+0x007304B0	function	Camera_RebuildViewLightState	no stack arguments; partial ABI	native 0x7304B0; rebuilds records starting at 0xD6D198 using 0xA5DF70
+0x007211D0	function	Camera_SetProjection	cdecl two stack arguments; tail jump	native 0x7211D0-0x721215; copies matrices and calls D3D device
+0x00777BF0	function	Joystick_InitializeAll	cdecl no arguments; native settings and enumeration	0x777BF0-0x777C75
+0x00778020	function	Joystick_GetProcessedState	cdecl slot index; returns state pointer	0x778020-0x778042
+0x007733B0	function	JoystickWrapper_Update	thiscall; calls backend and processes presence	0x7733B0-0x773449
+0x00773450	function	JoystickWrapper_PublishState	thiscall; slot and state pointer; RET 8	0x773450-0x77347E
+0x00773480	function	JoystickWrapper_PublishAxes	thiscall; slot and state pointer; RET 8	0x773480-0x7734EA
+0x007734F0	function	JoystickWrapper_PublishButtons	thiscall; slot and state pointer; RET 8	0x7734F0-0x7735A1
+0x0085A4C0	data	Joystick_ConfigActionMasks	20 DWORDs, 16 nonzero	0x77879D-0x7787F6
+0x0085A188	data	Joystick_HigherLevelButtonMasks	32 DWORDs indexed by higher-level button index	0x773551
+0x005D08B0	function	Shadow_Prepare	partial ABI; no explicit stack args	native 0x4F342A
+0x005D0A30	function	Shadow_Composite	partial ABI; no explicit stack args	native 0x4F3439; calls 0x489320
+0x00489320	function	Camera_SelectAndSubmit	EAX index	native 0x489323 writes selected index
+0x00721840	function	Camera_SetViewportParameters	cdecl one pointer; tail jump	native 0x721840-0x7218B4
+0x007218C0	function	Camera_SetNearFar	cdecl two floats	native 0x7218C0-0x7218D3
+0x0071BB20	function	Matrix_Copy64	cdecl dest,src; RET	native 0x71BB20-0x71BB33
+0x00788190	function	CSD_SampleChannel	ECX descriptor; EAX status; four cdecl args; EAX output	78847B; 24-byte keys; dispatch 7883D4
+0x00788120	function	CSD_ScalarInterpolation	cdecl four args; EAX output	788143/154/16C/184
+0x007874E0	function	CSD_KeyHold	cdecl output,left,right,time; RET	7874E0..7874ED
+0x007874F0	function	CSD_KeyLinear	cdecl output,left,right,time; RET	7874F0..787538
+0x00787540	function	CSD_KeyHermite	cdecl output,left,right,time; RET	787570/7875C3 left key tangents
+0x007875E0	function	CSD_KeyPackedByteLinear	cdecl output,left,right,time; RET	787630..787671
+0x00787680	function	CSD_PackEncodedChannel	cdecl two ints and float; ST0	78769A..7876B2
+0x007876C0	function	CSD_UnpackEncodedChannel	cdecl three output pointers and float	7876C0..7876FC
+0x007883F0	function	CSD_ResolveChannels	ESI cast; four stack args; RET	788405/78847B/7884C8
+0x00788540	function	CSD_EvaluateCast	EAX cast; seven stack args; RET	7885BB/78863C
+0x00787700	function	CSD_RebuildCastTransform	EAX workspace; EDI cast; two stack args; RET	787784/795/82E/83B/845
+0x0078BD20	function	CSD_PushTraversal	cdecl cast pointer; RET	writes A71704/08/0C
+0x0078B830	function	CSD_PopTraversal	no explicit args; RET	writes traversal end pointer
+0x007872F0	function	CSD_TransformGeometry	EAX resource context; one stack arg; RET	787331..78734A geometry format branch
+0x00787960	function	CSD_RebuildEncodedGeometry	cdecl three args; RET	787998 and 787AB4
+0x0078B440	function	CSD_ComposeTranslation	cdecl x,y; shared traversal pointers	78B45C/78B475
+0x0078B5D0	function	CSD_ComposeRotation	cdecl float degrees; shared traversal pointers	78B5DC/78B5F0/78B5F6
+0x0078B710	function	CSD_ComposeScale	cdecl x,y scales; shared traversal pointers	78B710..78B744
+0x00786FE0	function	CSD_FillCornerColors	cdecl cast; RET	786FE0..787094
+0x007870A0	function	CSD_ApplyTint	cdecl cast; RET	7870A0..7872E4
+0x0078AE60	function	CSD_DispatchCastDraw	EAX resource; EDX cast; ECX texture context; two stack args partial	78AE60..78AEA3
+0x0078AC50	function	CSD_DrawSingleQuad	ESI cast; one stack arg; ECX context; RET	78ACA5/78ACD9
+0x0078ACF0	function	CSD_DrawMultipleQuads	EDI cast; two stack args; RET	78AD76/78AD90/78AE35
+0x0078AEB0	function	CSD_DrawCastGroup	EDI group descriptor; four cdecl args; RET	78AEDA
+0x0078AF00	function	CSD_DrawResource	cdecl four args; tail jump	78AF3A
+0x00781BD0	function	CSD_UpdateScene	ECX scene; one float argument; RET 4	781E0C evaluator then 781E8D..781EE0 advance
+0x00781F80	function	CSD_DrawScene	ECX scene; one argument; RET 4	782026 draw workspace; pre/post callbacks
+0x007888B0	function	CSD_EvaluateWorkspace	cdecl six arguments; RET	781E0C; clock before advancement
+0x00781EE0	instruction	CSD_ClockJoin	ESI scene; ESP+14 delta	all native clamp/block/interior branches converge; MOV EAX,[ESI+BC]
+0x0078B860	function	CSD_UseCurrentMatrix	no explicit args; RET	A71708 assigned top traversal cast before rotation/scale
+0x007829C0	function	CSD_SetRenderer	cdecl one pointer; RET	783C67 installs A715F0
+0x007829D0	function	CSD_GetRenderer	EAX result; RET	reads A715B4
+0x00785650	function	CSD_RendererSubmit	thiscall four arguments; RET 10h	vtable 85A8DC slots +14/+20; 785662 -> 71D160
+0x00789190	function	CSD_GetInnerCastOrigin	thiscall output vec2; RET 4	inner+8 live cast; +14 aspect numerator; 78AB40/785570/7855C0
+0x007735B0	function	JoystickWrapper_StartForce	thiscall slot and intensity; RET 8	0x7735B7-0x7735D1
+0x007735E0	function	JoystickWrapper_StopForce	thiscall slot; RET 4	0x7735E7-0x7735FA
+0x00778960	function	Joystick_StartConstantForce	cdecl slot and signed magnitude	0x778960-0x778A8F
+0x00778A90	function	Joystick_StopConstantForce	cdecl slot	0x778A90-0x778AEE
+0x0086C78C	data	Joystick_ConstantForceGuid	GUID; 16 bytes	0x7783F9
+0x005D49A0	function	Radar_ConstructCamera	EDI radar state; EAX state; RET	RADAR-CAMERA.md; creates camera slot 7
+0x00488470	function	Camera_Allocate	ESI slot index; EAX TCamera pointer; RET	RADAR-CAMERA.md; allocates 16-byte wrapper
+0x004884E0	function	Camera_Register	EBX wrapper, ECX slot; EAX wrapper; RET	RADAR-CAMERA.md; constructs core and pushes slot list
+0x00489A60	function	CameraCore_Construct	EDI core, EAX optional source; EAX core; RET	RADAR-CAMERA.md; constructs or copies 0x140-byte TCameraCore
+0x00489AE0	function	CameraCore_RebuildDirty	EBX core; RET	RADAR-CAMERA.md; bit 0 view rebuild, bit 1 projection rebuild, clear dirty word
+0x004896D0	function	Camera_BuildView	EAX params, ESI/EDI output vectors; two stack args; caller cleanup	RADAR-CAMERA.md; build view and inverse matrices and direction vectors
+0x00488670	function	Camera_RebuildAll	RET	RADAR-CAMERA.md; walks ten slot lists
+0x00489E90	function	Camera_ScheduledRefresh	RET/tail dispatch; exact entry owner pending	RADAR-CAMERA.md; rebuild all then submit selected camera
+0x00489040	function	Camera_GetViewMatrix	EAX slot, ECX output; RET	RADAR-CAMERA.md; copies cached view or default
+0x0071F620	function	Camera_BuildPerspectiveDescriptor	two stack args; caller cleanup	RADAR-CAMERA.md; dispatch tagged projection descriptor
+0x0071BAF0	function	Camera_BuildPerspectiveRH	five stack args; caller cleanup	RADAR-CAMERA.md; fixed angle to radians; call D3DXMatrixPerspectiveFovRH
+0x00D50F4C	global	CameraSlot7Head	TCamera pointer	RADAR-CAMERA.md; head of camera slot 7
+0x0088F89C	data	SmallRadarTranslations23To28	float[6][2]	RADAR-CAMERA.md; small radar native translation table
+0x0088F8CC	data	LargeRadarTranslations23To28	float[6][2]	RADAR-CAMERA.md; large radar native translation table
+0x0088F8FC	data	RadarScales23To28	float[6][2]	RADAR-CAMERA.md; native normalized scale table
+0x00909B10	data	RadarSafeAspect	float	RADAR-CAMERA.md; bits 0x3faaaaaa; near 4/3
+0x00564480	function	GetPhysicalAnchorDimensions	ESI output float2; EAX output; RET	ASPECT.md; physical screen dimensions or reference fallback
+0x005644D0	function	GetAnchorReferenceDimensions	EAX output float2; RET	ASPECT.md; lazy 640x480 reference dimensions
+0x00564510	function	GetPhysicalSafeMargin	ESI output float2; RET	ASPECT.md; physical dimensions multiplied by approximately 0.15
+0x00564580	function	GetReferenceSafeMargin	EAX output float2; RET	ASPECT.md; lazy reference margin 96x72
+0x0075B4B0	function	StoreResolutionMode	one stack argument; caller cleanup; AL=1	ASPECT.md; store native resolution mode at 0x93FE90
+0x00477744	site	ClassifyResolutionMode	EAX width; stack height	ASPECT.md; native resolution classifier with fallback 23
+0x00489350	function	ProjectPhysicalScreenPoint	three stack arguments; caller cleanup; full ABI pending	ASPECT.md; normalized projection to physical screen pixels
+0x00648300	function	QuestUnitTelop_Construct	ESI object; EAX object; RET	TELOP.md; TQuestUnitTelop constructor and inline string initialization
+0x00648410	function	QuestUnitTelop_Draw	ECX object; RET	TELOP.md; text and animated underline
+0x004B7AA0	function	Font_QueueWithDrawId	by-value font parameters; caller cleanup; AX draw ID	TELOP.md; queues font via 0x4B8090
+0x004B7AF0	function	Font_DrawQueuedId	AX draw ID; RET	TELOP.md; dispatches matching font draw ID
+0x0059D3F0	function	Radar_ManagerConstruct	stack object; RET 4	RADAR-FRAME-OWNER.md
+0x0059DE40	function	Radar_FrameConstruct	EDX parent; stack object; RET 4	RADAR-FRAME-OWNER.md
+0x0059D5A0	function	Radar_ManagerDestruct	stack object; partial ABI	RADAR-FRAME-OWNER.md
+0x0059E020	function	Radar_FrameDestruct	stack object; partial ABI	RADAR-FRAME-OWNER.md
+0x005D5680	function	Radar_DirectionRecordAppend	EAX owner, EDX position; three stack arguments, RET 12	RADAR-FRAME-OWNER.md
+0x005D56D0	function	Radar_DirectionDraw	EAX owner; RET	RADAR-FRAME-OWNER.md
+0x008BB5EC	vtable	TRadarMap_VTable	complete-object RTTI	RADAR-FRAME-OWNER.md
+0x0096DD90	data	Radar_DirectionProjectedBufferA	pointer	RADAR-FRAME-OWNER.md
+0x0096DDA0	data	Radar_DirectionProjectedBufferB	pointer	RADAR-FRAME-OWNER.md
+0x00595EB0	function	Number_Animation_A	ECX projected XY; EDX object; value/time/start/end; RET 16	evidence/combat-number-rise.md
+0x00595F80	function	Number_Animation_B	ECX projected XY; EDX object; value/time; RET 8	evidence/combat-number-rise.md
+0x00596000	function	Number_Animation_C	ECX projected XY; EDX object; value/time/start/end; RET 16	evidence/combat-number-rise.md
+0x00909B14	data	Number_Rise_Constant_Shared	float 30; shared read-only reference	evidence/combat-number-rise.md
+0x005EBD20	function	ScriptDialog_CloseCurrent	ESI conversation owner; AL result; RET	DIALOGUE.md
+0x005FA6C0	function	SoloDialog_CloseWindow	ECX TDialogSolo; handle resolution and tail virtual +40	DIALOGUE.md
+0x005EBDD0	data	ScriptDialog_CloseDispatch	5 state targets	DIALOGUE.md
+0x005B3320	function	ItemStatus_Graphics	ECX item status; RET	evidence/status-rating-icons.md
+0x005B0EE0	function	EquipStatus_Graphics	ECX equipment status; RET	evidence/status-rating-icons.md
+0x005C0EE0	function	StatusRating_AppendIcons	EBX icon template; stack rating; caller cleanup	evidence/status-rating-icons.md
+0x005B3460	function	Status_ItemSlotGraphics	EAX template; stack owner; RET 4	evidence/status-rating-icons.md
+0x005B21F0	function	Status_EquipSlotGraphics	EAX template; two stack arguments; RET 8	evidence/status-rating-icons.md
+0x005B1AC0	function	Status_EquipAttributeGraphics	EAX template; ESI item; stack owner; ABI partial	evidence/status-rating-icons.md
+0x005B3690	function	Status_SpecializedGraphicsDispatch	EAX owner; ECX template; RET	evidence/status-rating-icons.md
+0x005B56F0	function	Status_ColourGraphics	EAX template; stack owner; RET 4	evidence/status-rating-icons.md
+0x005B52F0	function	Status_StatGraphics	EBX template; stack owner; RET 4	evidence/status-rating-icons.md
+0x0056A460	function	Status_ElementIconLookup	CL selector; EAX icon ID; RET	evidence/status-rating-icons.md
+0x00493310	function	CProject_Construct	one stack object pointer; RET 4; returns EAX object	CSD-PROJECT-LIFETIME.md
+0x004933D0	function	CProject_ScalarDeletingDestructor	ECX this; stack deletion flags; RET 4	CSD-PROJECT-LIFETIME.md
+0x00784D70	function	CProject_CompleteDestructor	ECX this; RET	CSD-PROJECT-LIFETIME.md
+0x00493521	site	CProject_ConstructCall	stack object pointer	CSD-PROJECT-LIFETIME.md
+0x004933D3	site	CProject_CompleteDestructorCall	ECX this	CSD-PROJECT-LIFETIME.md
+0x005AFC10	function	TStatusDispAbility_Text	ECX this; RET	evidence/status-additional-owners.md
+0x005AFED0	function	TStatusDispAbility_Graphics	ECX this; RET	evidence/status-additional-owners.md
+0x005B28D0	function	TStatusDispMainMenuRight_Text	ECX this; RET	evidence/status-additional-owners.md
+0x005B29E0	function	TStatusDispMainMenuRight_Graphics	ECX this; RET	evidence/status-additional-owners.md
+0x005B5CA0	function	comparison_factory	two stack handle words; caller cleanup	evidence/compare-item-attachment.md
+0x005B5EF0	function	comparison_update	ECX this; RET	evidence/compare-item-attachment.md
+0x005B5F60	function	comparison_parent_attachment	EAX this; RET	evidence/compare-item-attachment.md
+0x005B6100	function	comparison_text	ECX this; RET	evidence/compare-item-attachment.md
+0x00563B60	function	parent_right_edge_position	ECX this; output vector stack arg; RET 4	evidence/compare-item-attachment.md
+0x005B6A90	function	job_status_update	native method	evidence/job-status-scale.md
+0x005B6DD0	function	job_status_text	native method	evidence/job-status-scale.md
+0x005B78B0	function	job_status_graphics	native method	evidence/job-status-scale.md
+0x00575960	function	shared_progress_bar	three format-1 quad layers	evidence/job-status-scale.md
+0x0088B6B8	data	job_class_icon_table	28 entries of 16 bytes	evidence/job-status-scale.md

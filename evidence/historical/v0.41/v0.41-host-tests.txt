@@ -1,0 +1,108 @@
+=== test_arrow_lifetime.py
+104 arrow draw-lifetime checks PASS (including exhausted and absent diagnostic sample slots)
+101 centered arrow draw and native-passthrough checks PASS
+107 creator draw-lifetime and scope checks PASS
+105 level-up draw-lifetime and scope checks PASS
+=== test_audit.py
+audit: run splitting, raw font deduplication, mixed outcome, extent and offscreen checks PASS
+=== test_backlog.py
+Historical backlog: 8 deduplication, stale evidence, mixed outcomes and control exclusion checks PASS
+=== test_components.py
+36 component classification and center checks PASS
+=== test_coverage.py
+Coverage ledger: 7 history/current separation and classification checks PASS
+=== test_dialogue.py
+200 dialogue anchor and shared geometry mapping checks PASS
+=== test_dialogue_font.py
+71 glyph provenance / experimental mapping checks PASS (including 6 new recursive cases)
+=== test_dialogue_tail.py
+8191 tail inverse mapping, interpolation, owner isolation and guard checks PASS
+=== test_expanded.py
+37 expanded mapping/guard tests PASS
+=== test_font.py
+36 glyph provenance / experimental mapping checks PASS
+=== test_framework.py
+config, verification, overlap, stale bytes, page split and rollback PASS
+=== test_input_lifecycle.py
+1000 cycles, 13001 native forwards, 14001 ordered events per observer PASS
+23 native signature records; 0 executable comparisons PASS
+=== test_installer.py
+8 journal scenarios PASS (mocked protection, not Windows runtime)
+=== test_levelup_anchor.py
+/tmp/tmpag6moei9/test.c: In function ‘capture_levelup_anchor’:
+/tmp/tmpag6moei9/test.c:28:9: warning: cast to pointer from integer of different size [-Wint-to-pointer-cast]
+   28 |     obj=(const u32*)(wrapper-0x88);
+      |         ^
+/tmp/tmpag6moei9/test.c:30:9: warning: cast to pointer from integer of different size [-Wint-to-pointer-cast]
+   30 |     ref=(const u32*)obj[0xb0/4];if(!ref||ref[1]!=cast)return;
+      |         ^
+111 anchor capture, project isolation, one-shot consumption and guard checks PASS
+=== test_lifecycle.py
+16 lifecycle records; 0 executable comparisons PASS
+=== test_menu.py
+114 shared menu / icon / guard checks PASS
+=== test_name_input.py
+114 name input owner, raw hook, lifetime and glyph checks PASS
+=== test_owner_scope.py
+/tmp/tmpocd4x_0m/test.c: In function ‘begin_lobby_text’:
+/tmp/tmpocd4x_0m/test.c:337:50: warning: cast from pointer to integer of different size [-Wpointer-to-int-cast]
+  337 |     q=find_project(obj[0x90/4]);if(!q||q->owner!=(u32)obj)return;
+      |                                                  ^
+/tmp/tmpocd4x_0m/test.c: In function ‘begin_selectable_text’:
+/tmp/tmpocd4x_0m/test.c:362:22: warning: cast from pointer to integer of different size [-Wpointer-to-int-cast]
+  362 |     if(!q||q->owner!=(u32)obj||q->vtable!=obj[0]||q->flags||q->selectable!=1||
+      |                      ^
+/tmp/tmpocd4x_0m/test.c: In function ‘begin_owner_text’:
+/tmp/tmpocd4x_0m/test.c:423:50: warning: cast from pointer to integer of different size [-Wpointer-to-int-cast]
+  423 |     q=find_project(obj[0x90/4]);if(!q||q->owner!=(u32)obj)return;
+      |                                                  ^
+/tmp/tmpocd4x_0m/test.c: In function ‘begin_creator_text’:
+/tmp/tmpocd4x_0m/test.c:445:14: warning: cast from pointer to integer of different size [-Wpointer-to-int-cast]
+  445 |     if(!obj||(u32)obj!=creation_owner||obj[0]!=0x8bc838||!obj[0x28/4])return;
+      |              ^
+134 ranking owner-scope queue, paired render and isolation cases PASS
+210 list owner-scope, legacy equivalence, icon and isolation cases PASS
+106 creator owner-scope, paired render and isolation cases PASS
+206 lobby owner-scope glyph, panel, cursor, icon and isolation cases PASS
+314 generic selectable text-pass scope checks PASS
+509 deferred low-atlas icon checks PASS
+102 legacy anchor snapshot and resolution checks PASS
+706 whole-message owner and boundary regression checks PASS
+103 announcement and timer regression checks PASS
+332 large-map panel/mask, choice and number scale checks PASS
+212 palette/CP and stack/heap regression checks PASS
+=== test_patch_claims.py
+375 current claims, adjacency and cross-feature conflict checks PASS
+392 opt-in claims including 6 rendering and 11 input lifecycle spans PASS
+=== test_radar.py
+125 radar geometry, camera-mode and scope checks PASS
+=== test_reference.py
+30 mapping/guard checks PASS
+=== test_refinement.py
+20 refinement mapping/guard tests PASS
+=== test_refinement_font.py
+41 glyph provenance / experimental mapping checks PASS
+=== test_render_lifecycle.py
+1000 device lifecycles, 12000 ordered notifications, 10001 native forwards PASS
+=== test_selectable.py
+129 selectable guard and synthetic stack checks PASS
+=== test_shop_headers.py
+13 shop header mapping and scope checks PASS
+=== test_startup_banner.py
+8 startup status/address cases and duplicate suppression PASS
+126 bounded logger capacity cases PASS
+8 startup status/address cases and duplicate suppression PASS
+126 bounded logger capacity cases PASS
+=== test_system_dinput.py
+5 failure/retry cases and 1000 forwarded calls PASS
+=== test_timing.py
+6000 native pacing calls; 10000 ordered observer events; policy isolation and batch discontinuity checks PASS
+7 timing signature records, 0 executable comparisons PASS
+=== test_turbo.py
+3000 mocked pacing calls, focus/key transitions and interval restoration PASS
+=== test_world.py
+63 world label transform and guard cases PASS
+=== test_world_font.py
+38 glyph provenance / experimental mapping checks PASS
+=== test_world_marker.py
+408 pre-clip marker mapping cases PASS

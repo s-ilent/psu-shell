@@ -1,0 +1,17 @@
+{
+  "GlareFirstStage_ps": "NativeGlareFirstPS",
+  "GlareFirstStage_vs": "NativeScreenXYVS",
+  "GlareSecondStage_ps": "NativeGlareSecondPS",
+  "GlareSecondStage_vs": "NativeScreenXYZWVS",
+  "SceneNrm_ps": "NativeWhitePS",
+  "SceneTex0_ps": "NativeWhitePS",
+  "SceneTex1_ps": "NativeWhitePS",
+  "SceneTex2_ps": "NativeWhitePS",
+  "ShadowPlayerBone_ps": "NativeDepthPS",
+  "ShadowPlayerRigid_ps": "NativeDepthPS",
+  "VelocityMap_ps": "NativeVelocityMapPS",
+  "VelocityMap_vs": "NativeScreenXYZWVS",
+  "VelocityPlayer_ps": "NativeDepthPS",
+  "VelocityPlayerBone_ps": "NativeVelocityPS",
+  "VelocityPlayerRigid_ps": "NativeVelocityPS"
+}

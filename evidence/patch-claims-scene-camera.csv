@@ -1,0 +1,5 @@
+feature,va,length,original_hex,replacement_kind,hook
+ui,0x00489B37,5,E8E4FBFFFF,call,hook_scene_projection
+ui,0x00488BB4,6,899030010000,call_nop,hook_scene_copy_dirty
+ui,0x0048855E,7,891CB5300FD500,call_nop,hook_scene_publish
+ui,0x00489E90,5,E8DBE7FFFF,call,hook_scene_refresh

@@ -1,0 +1,12 @@
+{
+  "source_sha256": "7734e7b159e4771e827fd6571aafa6c5096ff2ea2841937df53127f256482eb4",
+  "disassembly_word_checks": 3548,
+  "unique_words": 3547,
+  "lensflare_resolve_sites": 4,
+  "lut_samples": 1025,
+  "lut_max_error": 5.305380790798786e-07,
+  "ideal_binary_mask_counts": 65,
+  "fog_weight_cases": 1000,
+  "volume_policy_cases": 512,
+  "limitations": "Byte provenance and analytical tests only; no independent GPU or PPC execution."
+}

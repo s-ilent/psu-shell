@@ -1,0 +1,97 @@
+config, verification, overlap, stale bytes, page split and rollback PASS
+features=0 planned=0, verified=0
+features=2 planned=374, verified=849
+features=4 planned=1, verified=2
+features=6 planned=375, verified=851
+v0.36 byte-for-byte patched image parity, 375 writes PASS
+full enabled/disabled/rollback/late signature failure PASS
+screen 18 PASS
+secondary 110 PASS
+offset 42 PASS
+lookup 2 PASS
+root 43 PASS
+raw 100 PASS
+glyph 3 PASS
+mode 1 PASS
+CSD canvas, draw sites and original table signatures PASS; total 321
+mode 23 scale (1.0, 1.0) inverse (1.0, 1.0)
+mode 24 scale (1.25, 1.25) inverse (0.800000011920929, 0.800000011920929)
+mode 25 scale (1.600000023841858, 1.600000023841858) inverse (0.625, 0.625)
+mode 26 scale (2.0, 2.0) inverse (0.5, 0.5)
+mode 27 scale (2.0, 2.133333444595337) inverse (0.5, 0.46875)
+mode 28 scale (2.0, 1.5) inverse (0.5, 0.6666666865348816)
+276 wrapper return addresses PASS (not patched)
+menu_outer 24 PASS
+menu_direct 17 PASS
+Menu tail and list update sites PASS
+Selectable window signatures PASS
+Expanded menu and safe-area signatures PASS
+9 new call-site signatures PASS (one new hook)
+World label call sites and RTTI vtable slots PASS
+Refinement call-site signatures PASS
+Dialogue recursive layout, projection and next-page signatures PASS
+Radar frame, camera preset, viewport and CSD signatures PASS
+Character-edit font producer signatures PASS
+World marker calls and centered character creation signatures PASS
+Character editor parent anchor and project signatures PASS
+Character name input callbacks, glyph and rectangle signatures PASS
+Level-up projection, cast arguments, update and draw signatures PASS
+Ranking owner scope signatures PASS
+Creator owner virtual slot, shared row helper and return ABIs PASS
+Lobby action owner and constructor PASS
+Six selectable text slots, nested list call and method return ABIs PASS
+Low atlas queue slot, geometry ABI, flush and inline append signatures PASS
+Shared tail vector and four owner slots PASS
+Seven message window text and draw slots PASS
+Turbo pacer and announcement owner signatures PASS
+Large map and sprite-number calls PASS
+Palette and CP update, draw, anchor and font signatures PASS
+config, verification, overlap, stale bytes, page split and rollback PASS
+features=0 planned=0, verified=0
+features=2 planned=374, verified=849
+features=4 planned=1, verified=2
+features=6 planned=375, verified=851
+v0.36 byte-for-byte patched image parity, 375 writes PASS
+full enabled/disabled/rollback/late signature failure PASS
+screen 18 PASS
+secondary 110 PASS
+offset 42 PASS
+lookup 2 PASS
+root 43 PASS
+raw 100 PASS
+glyph 3 PASS
+mode 1 PASS
+CSD canvas, draw sites and original table signatures PASS; total 321
+mode 23 scale (1.0, 1.0) inverse (1.0, 1.0)
+mode 24 scale (1.25, 1.25) inverse (0.800000011920929, 0.800000011920929)
+mode 25 scale (1.600000023841858, 1.600000023841858) inverse (0.625, 0.625)
+mode 26 scale (2.0, 2.0) inverse (0.5, 0.5)
+mode 27 scale (2.0, 2.133333444595337) inverse (0.5, 0.46875)
+mode 28 scale (2.0, 1.5) inverse (0.5, 0.6666666865348816)
+276 wrapper return addresses PASS (not patched)
+menu_outer 24 PASS
+menu_direct 17 PASS
+Menu tail and list update sites PASS
+Selectable window signatures PASS
+Expanded menu and safe-area signatures PASS
+9 new call-site signatures PASS (one new hook)
+World label call sites and RTTI vtable slots PASS
+Refinement call-site signatures PASS
+Dialogue recursive layout, projection and next-page signatures PASS
+Radar frame, camera preset, viewport and CSD signatures PASS
+Character-edit font producer signatures PASS
+World marker calls and centered character creation signatures PASS
+Character editor parent anchor and project signatures PASS
+Character name input callbacks, glyph and rectangle signatures PASS
+Level-up projection, cast arguments, update and draw signatures PASS
+Ranking owner scope signatures PASS
+Creator owner virtual slot, shared row helper and return ABIs PASS
+Lobby action owner and constructor PASS
+Six selectable text slots, nested list call and method return ABIs PASS
+Low atlas queue slot, geometry ABI, flush and inline append signatures PASS
+Shared tail vector and four owner slots PASS
+Seven message window text and draw slots PASS
+Turbo pacer and announcement owner signatures PASS
+Large map and sprite-number calls PASS
+Palette and CP update, draw, anchor and font signatures PASS
+16 lifecycle records; 2 executable comparisons PASS

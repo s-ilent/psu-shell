@@ -1,0 +1,7 @@
+# Upstream dependencies, generated shader text and profiles held for ABI audit.
+third_party/**
+settings/imgui/**
+graphics/modules/*_source.inc
+profiles/**
+graphics/profiles/**
+graphics/shaders/**

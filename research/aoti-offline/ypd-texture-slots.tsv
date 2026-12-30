@@ -1,0 +1,6 @@
+class	vtable	offset	target	role
+TYPDSystem	0x008AE04C	0x5C	0x004AEB20	Resolve name into allocated texture handle; ret 8
+TYPDSystem	0x008AE04C	0x60	0x004A9BC0	Release handle; ret 4
+TYPDSystem	0x008AE04C	0x64	0x004AEC00	Convert pixel XY plus 0.5 to UV; ret 16
+TYPDSystem	0x008AE04C	0x68	0x004AEC80	Query native texture dimensions; ret 12
+TYPDSystem	0x008AE04C	0x6C	0x004AECC0	Select list and index; ret 4

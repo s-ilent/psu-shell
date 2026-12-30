@@ -1,0 +1,407 @@
+site	target	kind	context
+0x005D36A3	0x005672A0	call	large-map prompt A
+0x005D3744	0x005672A0	call	large-map prompt B
+0x005D37E6	0x005672A0	call	large-map prompt C
+0x005672EA	0x004B8090	call	text wrapper invokes layout
+0x004B8463	0x004B8090	call	layout recursion
+0x004B874E	0x004B6F10	call	glyph enqueue A
+0x004B8B78	0x004B6F10	call	glyph enqueue B
+0x004B8D82	0x004B6F10	call	glyph enqueue C
+0x005B3D77	0x00493660	call	status update; return 0x5B3D7C
+0x0057DF1D	0x00574EB0	call	selector text updates independent cursor
+0x00574F0E	0x00493660	call	cursor CSD update
+0x00574F79	0x00784170	call	cursor project draw
+0x0057D798	0x00572B20	call	selector position setter delegates to generic window
+0x00572C09	0x00782420	call	find CSD cast
+0x00572C2E	0x00785A40	call	write cast position
+0x005FA717	0x0057FFE0	call	create native selector, return handle pair
+0x005FA729	0x005551A0	call	resolve selector handle
+0x005FA7B2	0x005551A0	call	resolve selector before virtual position setter
+0x005FA2A7	0x005FA6F0	call	TCustomDialog's +0x80 subobject
+0x005FA344	0x005FA6F0	call	TDialogSoloTask's +0x20 subobject
+0x005FA3B6	0x005FA4C0	call	construct TDialogSolo base
+0x005FA5C5	0x00753BD0	call	screen-size query before unmodified coordinate stores
+0x005EB908	0x005FA2C0	call	script conversation creates TDialogSoloTask
+0x005E4BA1	0x005EB880	call	conversation caller with final stack flag 0
+0x005E53B1	0x005EB880	call	conversation caller with final stack flag 1
+0x005D3C6A	0x005D3510	call	map icon callback invokes text
+0x005D45C7	0x005D4B80	call	camera update before marker projection
+0x005D45CF	0x005D5450	jump	marker projection tail dispatch
+0x005D50B1	0x005D4A80	call	large-map mode transition
+0x00595F6A	0x005960C0	call	number renderer animation caller A
+0x00595FE7	0x005960C0	call	number renderer animation caller B
+0x005960B4	0x005960C0	call	number renderer animation caller C
+0x00596351	0x005965C0	call	measure native atlas widths
+0x0059636B	0x00779E20	call	half-width vector scale
+0x005856D2	0x00779E40	call	bubble tail vector subtraction A
+0x00585768	0x00779E40	call	bubble tail vector subtraction B
+0x005857A9	0x00779E40	call	bubble tail vector subtraction C
+0x005E4A87	0x007DBAA0	call	read first script position operand
+0x005E4A90	0x007DBAA0	call	read second script position operand
+0x005E4AA3	0x00753BD0	call	query physical dimensions before multiplication
+0x005E5297	0x007DBAA0	call	read first script position operand (second handler)
+0x005E52A0	0x007DBAA0	call	read second script position operand (second handler)
+0x005E52B3	0x00753BD0	call	query physical dimensions before multiplication (second handler)
+0x0058003A	0x0057D900	call	Sirent factory invokes selector base constructor
+0x0057DC2F	0x00563DA0	jump	layout update tail dispatch
+0x0057DC58	0x00560360	call	active-window query before cursor processing
+0x0057DC8A	0x00560360	call	active-window query repeated
+0x0057DCBC	0x0057D5B0	call	selected-entry state check before hiding cursor
+0x0057DCFD	0x00574E90	call	cursor animation update
+0x0057E243	0x00572C70	call	recompute window size from width
+0x0057E266	0x00572C70	call	recompute window size from height
+0x007781E4	0x00778210	call	enum callback creates slot
+0x00777CA0	0x007780D0	call	release both slots
+0x00777D92	0x00778050	call	reset after acquire attempt
+0x00777F78	0x007786B0	call	primary X normalization
+0x00777F9B	0x007786B0	call	primary Y normalization
+0x00777FBF	0x007788C0	call	secondary X selection
+0x00777FE3	0x007788C0	call	secondary Y selection
+0x00777FF9	0x00778050	call	reset after failed state
+0x00778131	0x00778150	call	initialize released slot
+0x0077813F	0x00778050	call	clear released action state
+0x007784D6	0x00778670	call	axis GUID equality
+0x00778947	0x007786B0	call	secondary normalization
+0x00777C34	0x00778150	call	initialize slot during enumeration
+0x00777C42	0x00778050	call	clear slot during enumeration
+0x004FF098	0x0072C990	call	Material evaluation in ordinary update
+0x0072C9C7	0x0072BB90	call	Restore material base records
+0x0072C9D6	0x0072C780	call	Apply material tracks
+0x0072C926	0x0072C3E0	call	UV track dispatch
+0x0072C4D2	0x0073EFD0	call	Stepped paired UV
+0x0072C4E7	0x0073F020	call	Linear paired UV
+0x0072C5C9	0x0073D530	call	Linear scalar UV
+0x0072C5DE	0x0073D3C0	call	Stepped scalar UV
+0x0072C5F3	0x0073DD10	call	24-byte scalar curve
+0x0072C608	0x0073EC00	call	16-byte Hermite scalar UV
+0x0072C891	0x0072BC90	call	RGB dispatch
+0x0072C8A7	0x0072BDE0	call	Alpha dispatch
+0x007891B2	0x0078AB40	call	transform inner cast origin
+0x007891B7	0x00785570	call	read canvas aspect ratio
+0x007891D5	0x007855C0	call	apply canvas offset
+0x007855CD	0x007855A0	call	obtain pixel origin
+0x007855AC	0x00785530	call	read normalized canvas origin
+0x007855B3	0x00785550	call	scale canvas origin to pixels
+0x0078553F	0x007853B0	call	read origin fields
+0x0078558C	0x007853D0	call	set primary canvas
+0x00785593	0x007853F0	call	set secondary canvas
+0x007853DF	0x00785350	call	update primary dimensions
+0x007853FF	0x00785350	call	update secondary dimensions
+0x0073DD75	0x0073D950	call	Solve scalar cubic time parameter
+0x004699E2	0x005545A0	call	First task update traversal
+0x00469A05	0x00554600	call	Second task update traversal
+0x00469A2C	0x004F3400	call	First native drawing traversal
+0x00469A31	0x004F3630	call	Second native drawing traversal
+0x00469A5D	0x00554080	call	Conditional task cleanup
+0x004774DF	0x004775D0	call	Post-state-callback frame maintenance
+0x00489B57	0x0072FFF0	call	Copy camera view into global state
+0x00489B5F	0x007304B0	call	Rebuild view-dependent lighting state
+0x00489B7A	0x007211D0	call	Set projection state
+0x00773279	0x00777BF0	call	joystick wrapper constructor initializes backend
+0x007733B9	0x00777CB0	call	joystick wrapper update invokes backend
+0x0077330C	0x00777C80	call	joystick wrapper destructor releases backend
+0x007733E2	0x00778020	call	get processed state by slot
+0x0077341F	0x00773450	call	publish present joystick state
+0x00773462	0x00773480	call	publish analog pairs
+0x00773472	0x007734F0	call	publish held button mask
+0x007735C2	0x00778960	call	native vibration start
+0x007735EB	0x00778A90	call	native vibration stop
+0x00489C08	0x0072FFF0	call	Default camera view
+0x00489C10	0x007304B0	call	Default camera light refresh
+0x00489C3B	0x007211D0	call	Default camera projection
+0x004F233D	0x0072FFF0	call	Alternate light/view setup
+0x004F236B	0x007304B0	call	Alternate light/view refresh
+0x004F342A	0x005D08B0	call	Conditional shadow preparation
+0x004F3439	0x005D0A30	call	Conditional shadow composite
+0x004F3443	0x00553CB0	call	Unconditional draw group 4
+0x005D102B	0x00489320	call	Shadow composite camera restoration
+0x0048933F	0x00489B50	call	Selected camera submission
+0x0072FFFA	0x0071BB20	call	Copy 64-byte view
+0x0073063A	0x00720140	call	Disabled native light state
+0x00489B8D	0x007218C0	call	Set near/far
+0x00489BE8	0x00721840	call	Set viewport parameters
+0x0078847B	0x00788190	call	Effective motion channel sample
+0x007884C8	0x00789050	call	Fallback resource channel
+0x007885BB	0x007883F0	call	Resolve effective channel words
+0x00788604	0x00787960	call	Rebuild geometry for encoded channel
+0x00788615	0x00786FE0	call	Copy cast colour words to geometry
+0x0078863C	0x00787700	call	Rebuild derived cast transform
+0x00788317	0x00788120	call	Scalar key interpolation dispatch
+0x00788333	0x00788120	call	Encoded channel interpolation fraction
+0x00788399	0x007875E0	call	Packed byte interpolation
+0x007883B1	0x007874E0	call	Raw step value
+0x00788143	0x007874E0	call	Default scalar hold
+0x00788154	0x00787540	call	Hermite scalar
+0x0078816C	0x007874F0	call	Linear scalar
+0x00788184	0x007874E0	call	Scalar mode zero
+0x0078837E	0x00787680	call	Pack encoded channel
+0x00787998	0x007876C0	call	Unpack encoded channel
+0x00788708	0x0078BD20	call	Push cast traversal state
+0x00788766	0x00788540	call	Evaluate cast visual channels
+0x007887F0	0x0078B830	call	Pop cast traversal state
+0x00787784	0x0078B4F0	call	Set absolute translation
+0x00787795	0x0078B440	call	Compose translation
+0x0078782E	0x0078B5D0	call	Apply rotation channel
+0x0078783B	0x0078B710	call	Apply scale channels
+0x00787845	0x007872F0	call	Transform geometry
+0x00787740	0x00785550	call	Scale cast translation by canvas dimensions
+0x00787762	0x00785570	call	Read current canvas aspect
+0x0078730F	0x00785570	call	Read geometry canvas aspect
+0x00787326	0x007855A0	call	Read pixel canvas origin
+0x007873B4	0x0078AB40	call	Transform extended quad corner
+0x00787475	0x0078AB40	call	Transform compact quad corner
+0x00787942	0x007870A0	call	Multiply corner colour by inherited tint
+0x0078AE8E	0x0078ACF0	call	Draw multiquad cast
+0x0078AE9A	0x0078AC50	call	Draw single cast quad
+0x0078AEDA	0x0078AE60	call	Dispatch cast draw
+0x0078AF3A	0x0078AEB0	call	Draw resource cast group
+0x00781E0C	0x007888B0	call	CSD scene update evaluates visual workspace before clock advance
+0x00782026	0x0078AF00	call	CSD scene draws evaluated workspace
+0x00787825	0x0078B860	call	CSD selects current cast as matrix operand before rotation/scale
+0x00783C67	0x007829C0	call	Install stock CSD renderer singleton A715F0
+0x00785662	0x0071D160	call	CSD vertex submission; Track A owns this call site
+0x0078ACB5	0x00785650	vcall	Single textured CSD quad via renderer +14
+0x0078ACE9	0x00785650	vcall	Single untextured CSD quad via renderer +20
+0x0078AD88	0x00785650	vcall	Extended multi-quad via renderer +14
+0x0078AE35	0x00785650	vcall	Compact stack quad via renderer +20
+0x00785699	0x00789190	call	Cast origin wrapper invokes inner position getter
+0x005D49D7	0x00488470	call	allocate radar camera in slot 7
+0x005D49F3	0x00758530	call	get safe-area config
+0x005D4A28	0x005D4B00	call	initial small radar preset
+0x004884AE	0x004884E0	call	construct/register camera wrapper
+0x0048852D	0x00489A60	call	construct core from existing core
+0x00488536	0x00489A60	call	construct core defaults
+0x00489AB4	0x00489AE0	call	initial matrix rebuild
+0x00488687	0x00489AE0	call	scheduled dirty rebuild
+0x00489E90	0x00488670	call	all camera update
+0x00489B05	0x004896D0	call	dirty view rebuild
+0x00489B37	0x00489720	call	dirty projection rebuild
+0x005D54BB	0x00489040	call	marker cached view read
+0x00489061	0x0071BB20	call	copy cached view matrix
+0x005D560D	0x00489350	call	marker cached projection use
+0x00489750	0x0071F620	call	perspective descriptor
+0x0071F67F	0x0071BAF0	call	perspective wrapper
+0x0071BB12	0x0073F118	call	D3DXMatrixPerspectiveFovRH thunk
+0x00477738	0x00761150	call	screen dimensions before native mode classifier
+0x004777A0	0x0075B330	call	apply classified native mode
+0x00493C18	0x005644D0	call	reference anchor dimensions
+0x00493C23	0x00564480	call	physical anchor dimensions
+0x00493C2F	0x00779E40	call	subtract anchor dimensions
+0x00493C3B	0x005645C0	call	safe-area offset
+0x00493CEC	0x00785BF0	call	set CSD cast position
+0x0056448D	0x00753BD0	call	physical dimension wrapper
+0x005644BB	0x005644D0	call	reference dimension fallback
+0x00564513	0x00758530	call	configuration accessor
+0x00564522	0x00753BD0	call	physical dimension wrapper
+0x00564553	0x005644D0	call	reference dimension fallback
+0x00564567	0x00779E20	call	scale physical margin
+0x005645D2	0x00758530	call	read safe-area configuration
+0x005645E6	0x00564580	call	reference safe margin
+0x005645EF	0x00564510	call	physical safe margin
+0x00564601	0x00779E40	call	subtract reference margin
+0x00564615	0x00779E20	call	halve margin difference
+0x0075B337	0x0075B4B0	call	store mode
+0x0048936D	0x00753BD0	call	projection physical dimensions
+0x004893A1	0x00780340	call	projection helper
+0x004893B3	0x00762D00	call	projection helper
+0x0064843D	0x004B9FE0	call	measure title at 18px
+0x00648476	0x00753BD0	call	title physical dimension query
+0x00648544	0x004B7B30	call	initialize font parameter block
+0x0064858A	0x004B9FE0	call	measure title for centering
+0x006485D3	0x004B7AA0	call	queue title text
+0x004B7ADC	0x004B8090	call	font wrapper layout call
+0x0064866E	0x0071D160	call	submit animated title underline
+0x006486CC	0x004B7AF0	call	draw title group in phase 1
+0x006486F3	0x004B7AF0	call	draw title group in other phases
+0x004B7B1E	0x004B7180	call	draw matching queued font group
+0x0059D45F	0x0059DE40	call	manager allocates frame
+0x005D2C86	0x005D2CB0	call	physical offscreen direction clamp
+0x005D2CA4	0x005D5680	call	append bounded direction record
+0x005D5AE9	0x005D56D0	jump	direction draw tail
+0x005D59C7	0x0071D160	call	native projected direction triangle submission
+0x00595E89	0x00595EB0	call	combat-number animation phase A
+0x00595E5C	0x00595F80	call	combat-number animation phase B
+0x00595E2E	0x00596000	call	combat-number animation phase C
+0x005EB8C3	0x005EBD20	call	close active conversation before selector creation
+0x005EBD5F	0x005FA6C0	call	close current solo selector window
+0x005EBD77	0x005FA220	call	close state 3 conversation
+0x005EBD8F	0x005FB150	call	close state 4 conversation
+0x005FA6D1	0x005551A0	call	resolve solo selector handle during close
+0x005B33E7	0x005C0EE0	call	item detail rating strip
+0x005B1029	0x005C0EE0	call	equipment detail rating strip
+0x005B339A	0x005B3460	call	item detail slot indicators
+0x005B0FAA	0x005B21F0	call	equipment detail slot indicators
+0x005B0FD0	0x005B21F0	call	equipment comparison slot indicators
+0x005B0F97	0x005B1AC0	call	equipment detail attribute graphics
+0x005B0FF5	0x005B56F0	call	equipment detail colour icons
+0x005B33B6	0x005B56F0	call	item detail colour icons
+0x005B33A8	0x005B3690	call	item detail specialized graphics dispatch
+0x005B0FE3	0x005B3690	call	equipment specialized graphics dispatch
+0x005B36CD	0x005B52F0	call	status stat icon helper
+0x005B35E7	0x0056A460	call	element icon lookup
+0x005B2358	0x005C0B60	call	additional equipment slot record
+0x005B1C4C	0x005C0B60	call	equipment attribute icon record
+0x00493521	0x00493310	call	CSD control allocates and constructs CProject
+0x004933D3	0x00784D70	call	CProject scalar deleting destructor invokes complete destructor
+0x004F3434	0x00553CB0	call	Conditional shadow caster bucket 2; complete sequence in replay-groups.tsv
+0x005D08D2	0x005D0630	call	Shadow direction calculation candidate
+0x005D0921	0x005D0740	call	Shadow projection setup candidate
+0x005D1035	0x005540C0	call	Shadow finish following camera restoration
+0x005D103A	0x005D24F0	call	Shadow finish tail state helper
+0x005AFFED	0x005C0B60	call	ability icon enqueue A
+0x005B0047	0x005C0B60	call	ability icon enqueue B
+0x005B2A63	0x005B3690	call	main-menu right rating graphics
+0x005B2A96	0x005C0EE0	call	main-menu right graphics helper
+0x005AFCCA	0x005672A0	call	ability text wrapper
+0x005B295F	0x005B5A00	call	main-menu right text helper A
+0x005B29D0	0x005B5A00	call	main-menu right text helper B
+0x005B5D0A	0x005B5DB0	call	comparison constructor
+0x005B5F38	0x005B5F60	call	comparison parent attachment update
+0x005B5F4E	0x00493660	call	comparison CSD update
+0x005B61D9	0x00785690	call	comparison cast origin
+0x005B62C4	0x005672A0	call	comparison row text
+0x005B6B1A	0x00493660	call	Job CSD update
+0x005B6B5E	0x00785690	call	Job cast origin
+0x005B6DDF	0x005B71D0	call	Job text page
+0x005B6DE8	0x005B6DF0	call	Job text page
+0x005B78C1	0x005B7CD0	call	Job graphics page
+0x005B78C8	0x005B78D0	call	Job graphics page
+0x005B78EF	0x00785690	call	Job graphics cast
+0x005B7CF8	0x00785690	call	Job graphics cast
+0x005B7AC7	0x00575960	call	Job progress bar
+0x0046D99C	0x0046E630	call	native nominal rate setter; NATIVE-UPDATE-RATES.md
+0x0047201C	0x0046E630	call	native nominal rate setter; NATIVE-UPDATE-RATES.md
+0x00472213	0x0046E630	call	native nominal rate setter; NATIVE-UPDATE-RATES.md
+0x00477503	0x0046E630	call	native nominal rate setter; NATIVE-UPDATE-RATES.md
+0x004775B5	0x0046E630	call	native nominal rate setter; NATIVE-UPDATE-RATES.md
+0x00477C40	0x0046E630	call	native nominal rate setter; NATIVE-UPDATE-RATES.md
+0x004B3F16	0x0046E630	call	native nominal rate setter; NATIVE-UPDATE-RATES.md
+0x004B498D	0x0046E630	call	native nominal rate setter; NATIVE-UPDATE-RATES.md
+0x005E5D94	0x0046E630	call	native nominal rate setter; NATIVE-UPDATE-RATES.md
+0x005E5D9F	0x0046E630	call	native nominal rate setter; NATIVE-UPDATE-RATES.md
+0x005E5DAA	0x0046E630	call	native nominal rate setter; NATIVE-UPDATE-RATES.md
+0x005E5DB5	0x0046E630	call	native nominal rate setter; NATIVE-UPDATE-RATES.md
+0x005E5DEB	0x0046E630	call	native nominal rate setter; NATIVE-UPDATE-RATES.md
+0x005EBF5E	0x0046E630	call	native nominal rate setter; NATIVE-UPDATE-RATES.md
+0x005EC12E	0x0046E630	call	native nominal rate setter; NATIVE-UPDATE-RATES.md
+0x005EC4BA	0x0046E630	call	native nominal rate setter; NATIVE-UPDATE-RATES.md
+0x005ECE6B	0x0046E630	call	native nominal rate setter; NATIVE-UPDATE-RATES.md
+0x005ED09D	0x0046E630	call	native nominal rate setter; NATIVE-UPDATE-RATES.md
+0x005ED3F3	0x0046E630	call	native nominal rate setter; NATIVE-UPDATE-RATES.md
+0x005F1580	0x0046E630	call	native nominal rate setter; NATIVE-UPDATE-RATES.md
+0x005F15DF	0x0046E630	call	native nominal rate setter; NATIVE-UPDATE-RATES.md
+0x005FE97B	0x0046E630	call	native nominal rate setter; NATIVE-UPDATE-RATES.md
+0x005FEACC	0x0046E630	call	native nominal rate setter; NATIVE-UPDATE-RATES.md
+0x0064E3B3	0x0046E630	call	native nominal rate setter; NATIVE-UPDATE-RATES.md
+0x0064EE48	0x0046E630	call	native nominal rate setter; NATIVE-UPDATE-RATES.md
+0x006AB5ED	0x0046E630	call	native nominal rate setter; NATIVE-UPDATE-RATES.md
+0x006AB6DB	0x0046E630	call	native nominal rate setter; NATIVE-UPDATE-RATES.md
+0x0075ADFA	0x0075B480	call	integer frame multiplier consumer; NATIVE-UPDATE-RATES.md
+0x0075BB71	0x0075B480	call	integer frame multiplier consumer; NATIVE-UPDATE-RATES.md
+0x0075E9C6	0x0075B480	call	integer frame multiplier consumer; NATIVE-UPDATE-RATES.md
+0x0075EABF	0x0075B480	call	integer frame multiplier consumer; NATIVE-UPDATE-RATES.md
+0x0075EB04	0x0075B480	call	integer frame multiplier consumer; NATIVE-UPDATE-RATES.md
+0x007617EF	0x0075B480	call	integer frame multiplier consumer; NATIVE-UPDATE-RATES.md
+0x00762FD1	0x0075B480	call	integer frame multiplier consumer; NATIVE-UPDATE-RATES.md
+0x0075A913	0x0075AD40	call	controller held/repeat bitmask and counters; NATIVE-UPDATE-RATES.md
+0x0075BA45	0x0075BB30	call	keyboard key-slot repeat; NATIVE-UPDATE-RATES.md
+0x0076180F	0x00809580	call	mwPlySetFrmSync flag; NATIVE-UPDATE-RATES.md
+0x00762FE1	0x007633E0	call	preceding press history span; NATIVE-UPDATE-RATES.md
+0x00763024	0x00763450	call	qualifying double-press propagation; NATIVE-UPDATE-RATES.md
+0x00763035	0x00763390	call	input history shift; NATIVE-UPDATE-RATES.md
+0x00761E61	0x00763210	call	release-duration thresholds; NATIVE-UPDATE-RATES.md
+0x00760CF6	0x0075B5E0	call	keyboard update; NATIVE-UPDATE-RATES.md
+0x00760D0A	0x00762F00	call	input PR/RL/DB classification; NATIVE-UPDATE-RATES.md
+0x00477076	0x00477C30	call	selected rate initialization; NATIVE-UPDATE-RATES.md
+0x0046E675	0x0075B460	jmp	rate setter tail jump; NATIVE-UPDATE-RATES.md
+0x005ED79A	0x0075B460	call	inline restore platform rate setter; NATIVE-UPDATE-RATES.md
+0x004778B4	0x0046D910	call	initial platform timing parameter; NATIVE-UPDATE-RATES.md
+0x004778C2	0x00761270	call	initial platform timing argument 2; NATIVE-UPDATE-RATES.md
+0x004778D9	0x00761270	call	initial platform timing integer 60/rate; NATIVE-UPDATE-RATES.md
+0x006CFABF	0x006CF6B0	call	embedded duration/deadline record at owner+34; NATIVE-UPDATE-RATES.md
+0x006D20D5	0x006CF6B0	call	embedded duration/deadline record at owner+28; NATIVE-UPDATE-RATES.md
+0x006D218F	0x006CF6B0	call	iterated 24-byte deadline record; NATIVE-UPDATE-RATES.md
+0x004179F8	0x004176D0	call	conditional actor-linked period initialization; NATIVE-UPDATE-RATES.md
+0x00775B43	0x0075E9B0	call	sole direct native pacer call; NATIVE-UPDATE-RATES.md
+0x0075E1E5	0x007610E0	call	initialization record A6C7E0; NATIVE-UPDATE-RATES.md
+0x007610E7	0x0075E920	call	QPC frequency/base initialization; NATIVE-UPDATE-RATES.md
+0x0075E9B6	0x0075FE90	call	pacer active branch predicate; NATIVE-UPDATE-RATES.md
+0x0075EA8C	0x0075FF10	call	alternate pacer message pump; NATIVE-UPDATE-RATES.md
+0x0075A813	0x0075A940	call	previous held mask capture; NATIVE-UPDATE-RATES.md
+0x0075A81F	0x0075A960	call	native output reset; NATIVE-UPDATE-RATES.md
+0x0075A884	0x0075A980	call	absent pad previous counter reset; NATIVE-UPDATE-RATES.md
+0x0075A8A0	0x0075A980	call	unavailable pad previous counter reset; NATIVE-UPDATE-RATES.md
+0x0075B9C4	0x0075BAC0	call	keyboard retired slot cleanup; NATIVE-UPDATE-RATES.md
+0x00762DC8	0x00763490	call	native input reset; NATIVE-UPDATE-RATES.md
+0x00762DE8	0x00763490	call	native input reset; NATIVE-UPDATE-RATES.md
+0x00762EE5	0x00763490	call	native input reset; NATIVE-UPDATE-RATES.md
+0x007634CC	0x00763520	call	native 64-word press-history reset; NATIVE-UPDATE-RATES.md
+0x00477555	0x004775D0	call	temporary-rate maintenance; NATIVE-UPDATE-RATES.md
+0x006D16F5	0x006CF630	call	periodic embedded record; NATIVE-UPDATE-RATES.md
+0x006D1710	0x006CF630	call	periodic embedded record; NATIVE-UPDATE-RATES.md
+0x006D19AA	0x006CF630	call	periodic embedded record; NATIVE-UPDATE-RATES.md
+0x006D914B	0x006CF630	call	periodic embedded record; NATIVE-UPDATE-RATES.md
+0x006D918B	0x006CF630	call	periodic embedded record; NATIVE-UPDATE-RATES.md
+0x0070B9EA	0x006CF840	call	owner periodic deadline; NATIVE-UPDATE-RATES.md
+0x006CE507	0x006D1750	call	deadline expiry on copied record; NATIVE-UPDATE-RATES.md
+0x006DC41F	0x006DE4D0	call	owner+264 child timed update; NATIVE-UPDATE-RATES.md
+0x006DC476	0x006DE5E0	call	owner+264 child periodic update; NATIVE-UPDATE-RATES.md
+0x006DC57B	0x006DE470	call	owner+264 child state start; NATIVE-UPDATE-RATES.md
+0x006DC713	0x006DE400	call	owner+264 child constructor; NATIVE-UPDATE-RATES.md
+0x006DBA96	0x006DE440	call	owner+264 child resource destruction; NATIVE-UPDATE-RATES.md
+0x006DE436	0x006DE6B0	call	child resource initialization; NATIVE-UPDATE-RATES.md
+0x006DC641	0x006DE4A0	call	reset child timed state to 1; NATIVE-UPDATE-RATES.md
+0x006DC6EF	0x00753790	call	allocate 44h-byte timed child; NATIVE-UPDATE-RATES.md
+0x0075379A	0x007537B0	call	aligned allocation wrapper; NATIVE-UPDATE-RATES.md
+0x007537E1	0x00769850	call	aligned allocator; no explicit payload clear; NATIVE-UPDATE-RATES.md
+0x00706507	0x006CF750	call	owner+74 periodic constructor; NATIVE-UPDATE-RATES.md
+0x006CE646	0x006D16D0	call	periodic record aggregation; NATIVE-UPDATE-RATES.md
+0x0047B092	0x0047B0C0	call	six-slot cooldown owner construction; NATIVE-UPDATE-RATES.md
+0x0047C3B5	0x0047B0C0	call	six-slot cooldown owner construction; NATIVE-UPDATE-RATES.md
+0x0047B473	0x0047B4F0	call	six-slot cooldown update; NATIVE-UPDATE-RATES.md
+0x004344A5	0x00433AD0	call	six-slot cooldown helper EBP+198; NATIVE-UPDATE-RATES.md
+0x0043666B	0x00433AD0	call	six-slot cooldown helper indexed dynamic record; NATIVE-UPDATE-RATES.md
+0x00438216	0x00433AD0	call	six-slot cooldown helper EBP+3C; NATIVE-UPDATE-RATES.md
+0x0047AD89	0x00433AD0	call	six-slot cooldown helper EDI+40; NATIVE-UPDATE-RATES.md
+0x005A0845	0x00762820	call	allocate 130h-byte interaction owner; NATIVE-UPDATE-RATES.md
+0x005A0865	0x005A08B0	call	interaction owner constructor; NATIVE-UPDATE-RATES.md
+0x005A0F29	0x005A10F0	call	half-second interaction gate; NATIVE-UPDATE-RATES.md
+0x005A10B0	0x005A1340	call	conditional interaction release/reset; NATIVE-UPDATE-RATES.md
+0x0055F5F5	0x0071AC60	call	native integer angle table evaluator; NATIVE-UPDATE-RATES.md
+0x005C21F7	0x005C23D0	call	10B8h timeout task constructor; INTEGER-STEPS.md
+0x005C2A29	0x007EB44C	call	timeout relative-step conversion; INTEGER-STEPS.md
+0x00582644	0x00582760	call	numeric ramp helper; INTEGER-STEPS.md
+0x004E0C44	0x004E6A50	call	table timestep coefficient; INTEGER-STEPS.md
+0x0048DCC9	0x0048DE90	call	smoothing coefficient; INTEGER-STEPS.md
+0x0048DD0C	0x0048DE90	call	smoothing coefficient; INTEGER-STEPS.md
+0x0048DD78	0x0048DE90	call	smoothing coefficient; INTEGER-STEPS.md
+0x0048DD97	0x0048DE90	call	smoothing coefficient; INTEGER-STEPS.md
+0x0048DDB3	0x0048DE90	call	smoothing coefficient; INTEGER-STEPS.md
+0x0048DE3C	0x0048DE90	call	smoothing coefficient; INTEGER-STEPS.md
+0x0051DD6B	0x00525DF0	call	decaying displacement vector; MOVEMENT-STEPS.md
+0x0051E06D	0x00525DF0	call	state-gated displacement; MOVEMENT-STEPS.md
+0x0051E388	0x00525DF0	call	state-gated displacement; MOVEMENT-STEPS.md
+0x005260EB	0x00779A80	call	add three component displacement; MOVEMENT-STEPS.md
+0x0052D2B5	0x00532AD0	call	angular recurrence to movement vector; MOVEMENT-STEPS.md
+0x0052D9DA	0x00532AD0	call	angular recurrence to heading expression; MOVEMENT-STEPS.md
+0x00533368	0x00532AA0	call	random heading initialization; MOVEMENT-STEPS.md
+0x00532B06	0x00713C80	call	random target heading; MOVEMENT-STEPS.md
+0x0045FE6A	0x004602D0	call	state 3 effect burst attempt; MOVEMENT-STEPS.md
+0x00460023	0x004602D0	call	state 4 effect burst attempt; MOVEMENT-STEPS.md
+0x00567C8E	0x00582380	call	178h-byte numeric ramp owner construction; RAMP-CANDIDATES.md
+0x006B38EB	0x00582380	call	178h-byte numeric ramp owner construction; RAMP-CANDIDATES.md
+0x006B7229	0x006B7840	call	130h-byte second ramp owner construction; RAMP-CANDIDATES.md
+0x006B79C5	0x007541E0	call	numeric ramp sound dispatch; RAMP-CANDIDATES.md
+0x006B7A39	0x00563DA0	jmp	second ramp common tail update; RAMP-CANDIDATES.md
+0x006B7A4E	0x00563DA0	jmp	second ramp direct target tail update; RAMP-CANDIDATES.md
+0x0043752E	0x00437560	call	7Ch multi-element angle task construction; INTEGER-DIVISIONS.md
+0x00437B5A	0x00437CE0	call	multi-element angular update; INTEGER-DIVISIONS.md
+0x006B9E46	0x006BAFA0	call	child angular controller update; INTEGER-DIVISIONS.md
+0x006BAFC3	0x006BB070	call	state2 angular acceleration; INTEGER-DIVISIONS.md
+0x006BAFCC	0x006BB070	call	state3 angular acceleration; INTEGER-DIVISIONS.md
+0x006BC405	0x006BB0B0	call	child angular command; INTEGER-DIVISIONS.md
+0x006BC4D5	0x006BB0B0	call	child angular command; INTEGER-DIVISIONS.md
+0x006BC607	0x006BB0B0	call	child angular command; INTEGER-DIVISIONS.md
+0x005F9BDA	0x005FC190	call	script base constructor; INTEGER-DIVISIONS.md
+0x005FB406	0x005FC190	call	script base constructor; INTEGER-DIVISIONS.md
+0x005FBF64	0x005FC190	call	script base constructor; INTEGER-DIVISIONS.md

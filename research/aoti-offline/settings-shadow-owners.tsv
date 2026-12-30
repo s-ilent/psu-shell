@@ -1,0 +1,61 @@
+vtable_va	rtti_class	slot_offset	function_va	meaning
+00882F74	TObjBossTransporter	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+00897DE4	TObjBreak	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+0089890C	TObjCureMachine	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+00898AF4	TObjCureMachinePP	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+00898CDC	TObjDamage	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+00898EBC	TObjDoor	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+008999A4	TObjItem	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+00899B84	TObjKey	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+00899D64	TObjNameBoard	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+00899F4C	TObjRadarMapMarker	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+0089A134	TObjSavePoint	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+0089A31C	TObjScenario	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+0089A504	TObjServerTransporter	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+0089A73C	TObjSwitchContact	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+0089A93C	TObjSwitchTerminal	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+0089AB24	TObjUnbreak	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+0089AD04	TObjUnitTransporter	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+0089AF1C	TObjColliBlock	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+0089B104	TObjColliCamera	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+0089B2EC	TObjColliChair	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+0089B4D4	TObjColliDressRoom	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+0089B6BC	TObjColliEffect	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+0089B8A4	TObjColliEvent	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+0089BA8C	TObjColliGoalWithEvent	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+0089BC7C	TObjColliJobCounter	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+0089BE64	TObjColliPath	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+0089C04C	TObjColliPositionFlag	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+0089C23C	TObjColliQuestCounter	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+0089C42C	TObjColliSearch	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+0089C614	TObjColliShopCounter	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+0089C804	TObjColliStartWithEvent	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+0089C9F4	TObjColliVehiclePos	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+0089CBDC	TObjFence	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+0089D354	TObjPhotonPoint	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+0089D644	TObjSeedCore	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+0089D884	TObjSeedCoreOption	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+0089DAC4	TObjSeedFlower	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+0089DE94	TObjTentacle	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+0089E07C	TObjLODModel	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+0089E264	TObjLODModelPlayer	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+008B2D34	TObjColliStartBase	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+008B32DC	TObjBase	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+008E9104	TMyRoomObjectReact	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+008E93B4	TMyRoomSetter	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+008E959C	TMyRoomSetterCamera	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+008E980C	TMyRoomSetterIlminas	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+008EC54C	TRouletteCounter	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+008EC734	TSacredLotCounter	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+008EC98C	TSlotMachineCounter	0x10	00512BD0	level >=5 in shadow render phase; other object gates apply
+008C2AEC	TShadowMap	0x0	005D0530	deleting destructor
+008B2A58	TPartyClient			constructor vtable and membership owner
+008C8E3C	TEnemyComponent	0x14	00620A60	calls level >=4 consumer
+008B365C	TPlayer	0x10	0051B3B0	player caster eligibility
+008B365C	TPlayer	0x14	0051B430	paired normal rendering path
+008B3BDC	TPlayerPad	0x10	0051B3B0	player caster eligibility
+008B3BDC	TPlayerPad	0x14	0051B430	paired normal rendering path
+008B3F94	TPlayerSender	0x10	0051B3B0	player caster eligibility
+008B3F94	TPlayerSender	0x14	0051B430	paired normal rendering path
+008C65D4	TApc	0x10	0051B3B0	player caster eligibility
+008C65D4	TApc	0x14	0051B430	paired normal rendering path

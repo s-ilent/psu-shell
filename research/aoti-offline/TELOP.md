@@ -1,0 +1,17 @@
+# Native TQuestUnitTelop layout and draw group
+
+Pinned AOTI offline PE SHA-256 97241f5e8a61e1a07da4d9269f393b98b06c22ffc5ca44297a3e34949e016f32. Static disassembly and RTTI, not live game evidence. Names are descriptive except RTTI class identity.
+
+Constructor 0x648300 uses ESI object, returns EAX, plain RET; calls task initialization, sets vtable 0x8E8388 (TQuestUnitTelop, TTask base). Zeroes float +24 and 130 bytes at +28, and clears fields +AC/+B0/+B4/+B8. Destructor slot +0 is 0x648390; draw slot +0x10 is 0x648410, ECX complete object, RET, no stack arguments. Draw requires +AC nonzero. +24 controls opacity and animation offsets, +B0 selects phase (1 and 3 have distinct paths); full update state machine remains unmapped.
+
+## Native coordinate derivation
+
+0x64843D calls font measurement 0x4B9FE0 with size 18.0, input string at this+28. Initial underline length is max(248, measured width+36) before animation (0x648442..64846C). 0x648476 calls physical dimension wrapper 0x753BD0 with pointers to width/height locals. Native x87 operations 0x648482..6484B7 use W*(1/640) and H*(1/480); the constants at 0x8864C0 (320), 0x8B4594 (140) and 0x909FCC (121) give horizontal center W/2, underline Y=H*140/480 and text Y=H*121/480. At the mod's established 1280x720 logical canvas, these are x=640, line y=210 and text y=181.5. Original 1/640 and 1/480 are IEEE float bits 0x3ACCCCCD and 0x3B088889. 0x6484ED..648539 uses the progress and phase to derive horizontal offsets from the 20.0 constant at 0x909A5C, and underline extents. Do not replace native animation with a new one.
+
+## Submission
+
+0x648544 calls font parameter initializer 0x4B7B30, then 0x64858A measures width again; the text position subtracts half the measured width from its center and adds animation offset. 0x6485D3 calls 0x4B7AA0, a caller-cleanup wrapper taking a by-value 64-byte font parameter block and returning AX group ID. Its native 0x4B7ADC call queues via 0x4B8090; return 0x4B7AE1 and outer 0x6485D8 identify the exact deferred text producer in the established injection sidecar. 0x6485D8 onward reads the line coordinates and adds 2.0 to the Y extent (constant at 0x9099A4). 0x64866E calls Draw2DVertices 0x71D160 with primitive 1, four vertices, depth -1.0. Original title group is drawn via 0x4B7AF0 (AX group ID, RET) at 0x6486CC or 0x6486F3; that helper calls 0x4B7180 at 0x4B7B1E under the existing font manager/filter conditions. No new queue ownership or native submissions are introduced.
+
+The existing mod redirects only the title dimension query to 1280x720 on admitted high-resolution rasters, then applies transform 13 at both native font sinks and the underline site. Historically this transformation always used full display scale irrespective of UI scale. New shared submission mapping preserves the logical (640,210) anchor and scales local distances by the chosen UI percentage before mapping to physical coordinates. The text and line retain their relative spacing and native animation; exact old multiplication remains at 100%. This is a mod policy, not a recovered native scaling option. True non-16:9 and native 720p remain outside the current admission gate.
+
+See evidence/mission-title-scale.md. Four named anchors, ten direct edges, two RTTI slots and four field notes added to the canonical map. Native verifier checks the 54-byte arithmetic span and nine constants. Original font data and game assets remain local.

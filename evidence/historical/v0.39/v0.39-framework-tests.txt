@@ -1,0 +1,22 @@
+config, verification, overlap, stale bytes, page split and rollback PASS
+features=0 planned=0, verified=0
+features=2 planned=374, verified=849
+features=4 planned=1, verified=2
+features=6 planned=375, verified=851
+features=8 planned=6, verified=12
+features=10 planned=380, verified=861
+features=12 planned=7, verified=14
+features=14 planned=381, verified=863
+v0.36 byte-for-byte patched image parity, 375 writes PASS
+full enabled/disabled/rollback/late signature failure PASS
+config, verification, overlap, stale bytes, page split and rollback PASS
+features=0 planned=0, verified=0
+features=2 planned=374, verified=849
+features=4 planned=1, verified=2
+features=6 planned=375, verified=851
+features=8 planned=6, verified=12
+features=10 planned=380, verified=861
+features=12 planned=7, verified=14
+features=14 planned=381, verified=863
+v0.36 byte-for-byte patched image parity, 375 writes PASS
+full enabled/disabled/rollback/late signature failure PASS

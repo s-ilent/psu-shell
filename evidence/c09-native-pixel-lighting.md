@@ -1,0 +1,7 @@
+# C09 — Native programmable per-pixel lighting
+
+0d24c1a extends exact SceneN and SceneT1N (manager slots 9/10) with a transformed interpolated normal, native two-directional-light equation in the PS, and original interpolated vertex alpha. VS constants c39–50 are copied into PS c80–91, scoped and restored by the existing shader transaction. The shader uses the same original texture/shadow equations, preserves subtractive shadows and table fog, and separates the saturated direct and ambient endpoints for GTAO. Baked vertex-colour materials do not have sufficient normal/light information; no speculative relighting of those materials.
+
+A retained material packet records whether per-pixel colour actually succeeded; native AO variants use matching normal interpolation and lighting, including fog. A failed per-pixel AO variant preserves original per-pixel colour rather than replaying vertex-lit colour. No new native hook or setting; the existing candidate flag and per-pixel lighting enable control govern the experiment. The shared neutral/fog/reference fallbacks remain available.
+
+Updated actual transaction and cache fixtures for the new variants. No execution of these revised fixtures, SM3 compilation, complete build or game visual acceptance claimed in this commit.

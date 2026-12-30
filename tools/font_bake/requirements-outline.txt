@@ -1,0 +1,5 @@
+numpy
+numba
+Pillow
+fonttools
+shapely>=2

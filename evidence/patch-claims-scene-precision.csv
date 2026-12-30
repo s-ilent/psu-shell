@@ -1,0 +1,4 @@
+feature,va,length,original_hex,replacement_kind,hook
+scene_precision,0x0049B2D0,5,E88B4B2800,call,hook_scene_precision_create
+scene_precision,0x0049B497,6,FF9194000000,call,hook_scene_precision_bind
+scene_precision,0x0049B540,6,FF9094000000,call,hook_scene_precision_exit

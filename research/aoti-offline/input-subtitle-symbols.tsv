@@ -1,0 +1,34 @@
+va	kind	label	abi_or_type	evidence
+0x00762DF0	function	Mouse_Allocate	0x1C byte object	0x762E2F; INPUT.md
+0x00761D70	function	Mouse_Construct	ECX this	0x761DA0; INPUT.md
+0x00761F90	function	Mouse_Poll	ECX this; present and state output pointers; RET 8	0x761F90-0x7620B0; INPUT.md
+0x00762500	function	Mouse_CursorClientPosition	absolute coordinates minus window origin; full ABI pending	0x76251B; INPUT.md
+0x00763190	function	Mouse_IsAvailable	AL boolean	0x5484D4; INPUT.md
+0x007631B0	function	Mouse_Buttons	current mask	INPUT.md
+0x007631C0	function	Mouse_Pressed	new press mask	INPUT.md
+0x007631D0	function	Mouse_Released	new release mask	INPUT.md
+0x007631E0	function	Mouse_RelativeDelta	three output pointers; caller cleanup	INPUT.md
+0x00763250	function	Mouse_GetClientPosition	ECX device; two int pointers; RET 8	0x763257-0x7632AF; INPUT.md
+0x007632B0	function	Mouse_GetGamePosition	ECX device; two int pointers; RET 8	0x7632C2/0x7632E2; INPUT.md
+0x00762190	function	Mouse_ClientToGame	ECX device; two int pointers; RET 8	0x7621B4/0x7621E1/0x7621F2; INPUT.md
+0x00762240	function	Mouse_GameToClient	ECX device; two int pointers; RET 8	0x762273; INPUT.md
+0x00548470	function	Pointing_Allocate	0x24 byte object	0x476F61; INPUT.md
+0x005484C0	function	Pointing_Update	frame dispatch	0x4776BA; INPUT.md
+0x005487D0	function	Pointing_UpdateWorldRay	EBX pointing object; one stack device pointer; RET 4	0x5484ED; INPUT.md
+0x005485B0	function	Pointing_GetVectorA	EBX pointing object; EDI output float3; AL success	0x52DF33; INPUT.md
+0x005485F0	function	Pointing_GetVectorB	EBX pointing object; EDI output float3; AL success	0x52DF44; INPUT.md
+0x00548680	function	Pointing_DispatchLists	EAX mouse; EDI pointing object; RET	0x5484FA; INPUT.md
+0x00548750	function	Pointing_EventMask	one stack mouse pointer; RET 4	0x548689; INPUT.md
+0x00548AA0	function	Pointing_DispatchRectangles	EAX list head; five stack words; RET 0x14	0x5486C3/0x54870B; INPUT.md
+0x00548A70	function	Pointing_CopyRectangle	EAX dst; ECX src; one stack word; RET 4	0x548B0A; INPUT.md
+0x00548BF0	function	Pointing_PruneList	ECX node; EAX surviving head	0x5486D4/0x54871C; INPUT.md
+0x00D5DECC	global	PointingDevicePointer	pointer	0x5484C0; INPUT.md
+0x00A6C9A8	global	PointingMouseInterface	pointer	0x5484CA; INPUT.md
+0x00A6C7CC	global	PolledMousePointer	pointer	0x760BD3; INPUT.md
+0x00556D00	function	Subtitle_Construct	ECX object; full ABI pending	0x556D6E/0x556D76; SUBTITLE.md
+0x00557010	function	Subtitle_Update	ECX this; CSD update	0x55703A; SUBTITLE.md
+0x00557050	function	Subtitle_Text	ECX this; RET	0x557204; SUBTITLE.md
+0x00557240	function	Subtitle_Draw	ECX this; project draw	0x557298; SUBTITLE.md
+0x00557209	site	Subtitle_TextReturn	return address, not function entry	0x557204; SUBTITLE.md
+0x004B9FE0	function	Text_Measure	EAX string; ESI output float2; two stack words; caller cleanup	0x557159; SUBTITLE.md
+0x00789190	function	CSD_CalculateCastPosition	full ABI and coordinate domain pending	0x785699; SUBTITLE.md

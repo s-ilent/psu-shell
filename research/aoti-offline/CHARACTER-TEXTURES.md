@@ -1,0 +1,35 @@
+# Character texture composition and skin provenance (AOTI offline)
+
+SHA-pinned PsuIlluminusOff.exe 97241f5e8a61e1a07da4d9269f393b98b06c22ffc5ca44297a3e34949e016f32. Static native inspection, descriptive labels only. No live mask classification claim. Extends CHARACTER-PALETTES.md.
+
+## Bank ownership and lifetime
+
+0x542750 allocates 0x138 bytes, calls 0x544100 at 0x542799, stores the resulting manager pointer at 0xD5DEA4 (0x5427AA). Manager +0x1C owns a separate 0x138-byte table of 78 pointers (0x5442F2–544322). In the group initialization loop, the bank write at 0x5443FA and +4 increment at 0x54445A flatten all 12 groups in order. Organic skin resource IDs 75,76,77,72,73,74 occupy **bank slots 0–5**, not slots 72–77. Android IDs 69–71 occupy slots 55–57. Palette object +0 flags, +4 element stride (4), +8 count, +0xC storage. Teardown 0x542801 calls 0x544640, which frees each slot's storage and object, then bank and clears manager+0x1C at 0x544988; global cleared at 0x54280F.
+
+## Character palette modification
+
+0x542D60 checks stage count 19, calls 0x543620 at 0x542D75 after readiness 0x5434A0. Synchronous path also calls it at 0x542AD9. Dispatch table 0x54375C indexed by task+0x3C. Stage 3 selects 0x54367F -> 0x53FF20. Task+0x38 supplies character object to ESI, +0x54/+0x58 other context pointers. 0x53FF20 queries asset flags through manager+0x18 and character+0x124, skips on bit 9, chooses 0x540040 if flags & 0x1C is zero, otherwise 0x53FF60. These branches are named by actual source palette membership rather than asserting full race semantics.
+
+Organic path 0x53FF60 uses asset flag bit 0 to choose slots 0–2 or 3–5. Character+0x15C determines adjacent pair via high 15 bits and blend weights via second byte (BH); exact selector domains still require live validation. Target derived from character first texture record +0x10, EBX at call 0x540030; two source descriptors, weights 256-BH and BH, zero source offset, destination start 128, count 64. Alternate 0x540040 reads slots 55–57 (bank offsets 0xDC,0xE0,0xE4), same pair-selection pattern, count 32 starting at 160 (call 0x5400E5). Distinct organic vs android provenance.
+
+Blend helper 0x5CCBB0 takes EAX source count, EBX destination palette object, stack (source descriptor list, destination element offset, element count), RET 0xC. Each source descriptor is 12 bytes (palette object pointer, weight, element offset). Checks destination flag 0x20000; allocates and clears int32 scratch for stride*count bytes; accumulates each unsigned source byte times weight (0x5CCC30); writes bytes of arithmetic sum >> 8 at destination+stride*offset (0x5CCC6A–5CCC96). Other calls blend other regions. This is a bytewise palette blend, not a proof of complete palette provenance. Capture all initialization, reset, copy, blend and later writes to the relevant palette before certifying a mask. Other groups overlap ranges; last writer must win. Pointer reuse and texture generations must be tracked.
+
+## CPU expansion and actual texture boundary
+
+0x5CC630 takes ESI texture collection and EAX index (-1 means all); collection+0 record array, +4 count, +8 backing texture list. 24-byte records; +0 flags, +4 width, +8 height, +0x10 palette descriptor, +0x14 retained indices for indexed path. For records with flag 0x02000000, 0x5CC6E0 calls 0x5CC8D0 at 0x5CC6FC. The latter reads indexed bytes and 32-bit palette entries (+0xC data, +4 stride=4). For bit0 clear, 8-bit indices are expanded directly: 0x5CC946 reads index, 0x5CC949 reads palette[index], 0x5CC94C writes dword. For bit0 set, 4-bit path expands high nibble then low nibble (0x5CC997–5CC9AD), width/2 bytes per row; odd width semantics not established. Do not tag 4-bit or other formats merely because a palette exists.
+
+Expansion destination is backing+0x20[index] CPU buffer. 0x5CC6E0 resolves backing+8 texture array, 0x60-byte record, +0x20 COM texture. Calls texture LockRect (vtable +0x4C) at 0x5CC737 then copies CPU bytes using backing+0x1C[index] minus 0x40 length (0x5CC763–5CC776) and UnlockRect (+0x50) at 0x5CC786. Native code doesn't provide the safe replacement contracts we would require. Verify actual surface format, dimensions, row order, mip levels, pitch, success and current device owner. 0x5CC630 also has non-indexed 0x5CCB00 copy paths; unknown formats remain native. Refresh calls include 0x541717, 0x542B3E, 0x542C1A, 0x542CA3. No new hooks installed.
+
+## Reference policy and prototype
+
+Use per-palette-entry writer tags, derived from verified organic stage and bank membership, then map final native 8-bit indices to R8 mask (not finished RGB). Last writer wins; unknown writes clear tags; incomplete generation gives all-zero mask. Do not use a global 128–191 heuristic. Reference is deliberately offline and accepts a caller-certified complete event list, not evidence that actual native writers are all covered. Next: characterize 0x5CC790 index edits, 0x5CCB00 copies, palette reset and all later stage writes, bind a sidecar mask to actual texture identity with generation/lifetime checks. No global sampler override, no UI changes, no specular model.
+
+Diffuse reference: 128x16 RGB pre-integrated angular convolution of Lambert over a Gaussian normal distribution, 64-point quadrature in cos(theta), 128 azimuth samples. Artist spread parameter; maximum angular sigma RGB 40/24/14 degrees, normalized at frontal lighting. This is not physically calibrated SSS or curvature recovery. Row zero exactly Lambert at sample points. For confirmed mask only, blend native Lambert with LUT at NdotL/spread and bounded per-light view rim (grazing cubic times positive NdotL); preserve native light colour, attenuation, alpha, combiners, AO ambient and fog. No specular or self-emission. Intended PS3 path sample with half-texel endpoints, linear non-sRGB LUT and explicit skin mask, no global changes until native eligibility is proven. Not compiled or GPU-bound in this change.
+
+## Reproduction and limitations
+
+Run python research/aoti-offline/verify_skin_native.py EXE; python graphics/research/test_skin_reference.py (NumPy). Local executed: 31 native spans, 16 call edges, 78 bank slots, stage-3 table, all 6084 ordered slot pairs, 512 overlapping writes, four malformed ranges and 6144 diffuse/rim sample combinations. Maximum-spread near-terminator response RGB 0.29389/0.17296/0.09555 (NdotL=-1/127), bounds/monotonicity, frontal/back endpoints and mask/strength zero identities pass. Tests are mathematical/synthetic, no actual game character assets obtained, no Windows test, no claim of live skin mask. Prior palette evidence remains valid. Source and original EXE stay local.
+
+## CAST material policy update
+
+Maintainer explicitly requests special shading on android/CAST skin as well as organic skin. The prior organic-only policy is superseded, not the native evidence. Classify bank slots 55–57 as CAST skin, independent of organic 0–5. Secondary-colour slots 58–63, eyes, hair, clothing and other resources are not included. Output two independently filterable coverage channels; unknown and mixed sources remain zero. See [mask core](../../evidence/skin-mask-core.md).

@@ -1,0 +1,37 @@
+# Shadow coverage owners and native shadow-map lifetime
+
+Reference: pinned AOTI offline executable. Complements SETTINGS-SAMPLER-SHADOW.md. No native code change, no runtime execution. Reproduce with:
+
+```sh
+python3 research/aoti-offline/verify_settings_shadow_owners.py /path/to/reference.zip > /tmp/shadow-owners.tsv
+diff -u research/aoti-offline/shadow-owners.tsv /tmp/shadow-owners.tsv
+```
+
+Local verification passed 16 exact instruction-span digests, 15 call edges, 57 RTTI table receipts and three format entries. Script Git blob 164f4b9af2f44e8064bf197865dbe005cc7ef9fa; generated owner TSV blob eb8b58bc1fe7733d4c897d85765bfc664852a895. The verifier checks a pinned set of observed primary tables, not an exhaustive census of all derived classes or virtual dispatches.
+
+## Recovered class owners
+
+The primary vtable at 0x8C2AEC (complete-object locator and type descriptor verified by following the RTTI pointers) identifies TShadowMap. Constructor 0x5D0470 writes the table and publishes global 0xD5E8EC at 0x5D04A9; it receives object on stack, returns EAX, RET 4. Allocator path 0x5D0400 reserves 0xA0 bytes. Its destructor wrapper 0x5D0530 takes ECX and one stack flag, returns object EAX, RET 4. Fields +0x88/+0x8C/+0x90 are the three configured shadow DWORDs. The separate resource at +0x30 is initialized via 0x4884E0 and released in 0x5D0560; that helper clears the global. See shadow-owner-fields.tsv.
+
+The following vtable evidence strengthens earlier category labels:
+
+- TPlayer, TPlayerPad, TPlayerSender and TApc each have slots 4/5 pointing to 0x51B3B0/0x51B430, which call 0x51C3F0. Effective level 1 selects only identity matching object+0x30 and global 0x9A3890. For higher levels the additional identity from object+0x334 is passed in EDX to 0x504C30. The owner of 0xD5DDB0 is TPartyClient (primary table 0x8B2A58 assigned at 0x502967; allocated size 0x638 at 0x502BA3). Its constructor initializes six records from +0x34, stride 0xC0, at 0x502A23..0x502A3E. 0x504C30 takes EDX and returns AL, plain RET, checks six +4 fields against that identity; null identity is rejected if the owner exists, but absent party owner returns true. The alternate context byte at 0x9A5046+20*index == 3 also admits a character. This proves party membership in the higher-tier path, not separate behavior for levels 2 and 3. No claim that all players are admitted at level 3.
+- TEnemyComponent primary table 0x8C8E3C slot 5 is 0x620A60; ECX object, calls 0x623040 with &object[0x5C] on stack at 0x620A6D. That helper tests effective shadow level >=4 and render-state DWORD 0x96D1C0 == 2 before an additional rendering branch, subject to component state. Thus level 4+ has a concrete enemy-component owner.
+- 49 observed primary RTTI tables have slot 4 = 0x512BD0, including TObjDoor, TObjItem, TObjCureMachine, TObjLODModel, TObjLODModelPlayer, TObjBase and room/collision/counter classes. This routine requires non-null object+0x1A4, shadow-render context 2 and effective level >=5 before selecting callback 0x5D1050 and drawing via 0x4F4940/0x4F4AC0. A shared inherited slot does not prove each class has a model or casts a shadow. The 49 classes are possible participants at this dispatch boundary, not 49 verified in-game casters.
+- TLandDisplayerTask primary table 0x8B4DD0 slots 3/4/5 = 0x54E610/0x54E7E0/0x54E940. These read effective shadow availability; the existing code can pass a shadow-associated transform to land rendering. Detailed receivers and material masks remain open.
+
+The effective-level gate remains as documented at 0x5D05D0. SHADOW_OBJ and SHADOW_TARGET are copied to TShadowMap +0x8C/+0x90; no final consumers verified. The original AA DWORD remains a clamped 0..2 setting copied to runtime config +0x2C (0x5CB716..0x5CB732); no downstream multisample or other AA consumer established. Do not expose these hidden settings based on their names.
+
+## Render-target format, dimensions and ownership
+
+0x477021 calls 0x5D01E0 at initialization. This routine has no explicit arguments, returns AL status, plain RET. It clears bit 0 of 0xD5E8F0, checks the device and configured shadow level; zero bypasses allocation. It obtains the existing backbuffer/depth descriptions and root interface; the format candidates at 0x8C2B18 are 111 (R16F), 114 (R32F), 21 (A8R8G8B8). Important: the comparison at 0x5D02BA exits the candidate loop on 21, so this path does **not** attempt A8R8G8B8 as a third floating-target fallback. For the first two formats, it tests IDirect3D9 slots +0x28 and +0x30 (CheckDeviceFormat and CheckDepthStencilMatch). On a supported candidate, 0x5D032C calls IDirect3DDevice9 slot +0x5C CreateTexture, width/height 0x400, one level, usage 1 (RENDERTARGET), pool 0 (DEFAULT), format ESI, output global 0xD5E900. Both size immediates at 0x5D0321/0x5D0326. If output is null, initialization fails. It then requests 1024x1024 depth-stencil surface via +0x74 at 0x5D0367, using original depth format, multisample none, quality zero, discard true, output 0xD5E8F4. Width/height immediate sites 0x5D035C/0x5D0361. Texture surface level 0 acquired at 0x5D0382 into 0xD5E8FC. No promise of successful allocation on a specific GPU; effective-level gate checks required resources later.
+
+Render entry 0x4F3400 reads effective level and a context condition; if true it invokes 0x5D08B0, dispatches EDI=2 via 0x553CB0, then invokes 0x5D0A30 before subsequent normal passes. 0x5D08B0 (no explicit arguments, plain RET) saves context at owner+0x34, GetDepthStencilSurface into +0x84 at 0x5D0952, SetDepthStencilSurface at 0x5D0969, GetRenderTarget into +0x80 at 0x5D0988, SetRenderTarget index 0 at 0x5D09A2. At 0x5D09B4 loads immediate 1024 and uses it for both viewport dimensions; SetViewport at 0x5D09DE, then Clear flags 3 at 0x5D09F8. Exit 0x5D0A30 restores target and depth at 0x5D0FC5/0x5D0FFC and releases saved COM refs; calls context restore at 0x5D102B. Several early failure paths exist; their full restoration guarantees require runtime checking. Shutdown 0x47725E -> 0x5D0390 releases texture, depth surface, level surface and TShadowMap owner, zeros globals; no duplicate ownership proposed.
+
+The original dimensions are independent of screen resolution and coverage level in this allocation path. A 2048 or 4096 map is a candidate Track C improvement, not a ready patch. At minimum audit both allocation dimensions, viewport immediate, texel-size/bias constants and shader sampling/PCF, projection and clipping, device capability limits, render target/depth compatibility and resource recreation. Do not just multiply a single immediate or edit shared math constants. Pixel work at 2048/4096 is 4x/16x original at equal coverage; this is not a measured performance cost. Track C owns shadow enhancement; this batch makes no runtime changes.
+
+## Remaining boundaries
+
+Party and enemy owner identity now verified; separate level 2/3 behavior, precise shadow receiver/caster selection and hidden flags still open. ANTIALIASING has only clamp/copy evidence and is not exposed. WORDWRAP remains untraced beyond its reader and clamp; no new claim of unused setting. The source archive includes executables but not full asset data, so shader payload/translation availability may require additional assets. No new UI control or defaults.
+
+Correction: the initial version misnamed numeric format 111; SDK defines R16F=111 and G16R16F=112. See [SHADOW-FILTER.md](SHADOW-FILTER.md) for recovered shader text and filtering-first priority.

@@ -1,0 +1,20 @@
+# E46 — Remaining checked status and row scaling
+
+Base E45 `ca2f1a0857d225d51d0be36ec9ecf6c8097bd380`. Tested production source `4778b5d013973e11ecdbb306ea38a5841d44b1b2`, tree `0783e2709d1dd4b3ec2aa6cf7ff1451cf660a68a`. Integrate #163 at `a9f562c02574df7a5fea81d8414a28270d9cc138`, 38 paths: 34 exact topic blobs and four reconciled files, preserving E45 live FOV. All changed runtime code and locally run updated test/claim blobs matched exact Git object hashes; four combined blobs match local three-way merge. Other topic fixtures and research/docs carried by exact existing blobs, not all individually materialized or rerun. No new hosted Actions run.
+
+## Behavior
+
+Native selectable row inline icon and direct decoration scaling; ability and right status; attached item/equipment comparison using the parent's shared safe-area mapping; Job text, class/rank icons and three progress bar layers; partner cards, shop-search, terminal, item/player/product details. Scoped existing owner/queue/raw geometry paths and exact native guard validation. Dependency span capacity 4096 (previous 2048); new full active combined plan needs 2116 spans. No broadened executable admission, changed INI, or settings source changes. E45 live FOV and E44 fixes retained.
+
+## Local verification
+
+- Full mapped AOTI offline framework exit 0: 65,536 mixed configurations, 1,152 HighFPS combinations, 64 camera combinations, prepared live FOV with/without B, rollback and late signature failure. All-active lean 566 writes/1949 spans, overlay 611 writes/2116 spans. Default 404 and all 421 native claims exactly equal updated topic CSV files, with separate four optional scene-camera claims disjoint. SHA256 default `64489447ac57f98e7c2b76756c7228eedb8d7426bdc9db727901b9d50d786339`, all `04e2b7bc2658d744563d563679d98085fc89a6abfac20388644b4952ee1b8074`.
+- Extra status 1632 preflight +1632 late guard mutations /12 rollback faults; compare 698+698 /3; Job 1088+1088 /6; auxiliary 1766+1766 /27; inline rows 185+185 /9; direct rows 238+238 retained write sites. All pass actual mapped planner.
+- Exact updated owner fixture GCC and Clang ASan/UBSan: 33,672 item/equipment/ability/right text-panel scope cases, 1,692 Job cases, 1,138 comparison cases per compiler and existing owner regressions pass.
+- Exact auxiliary status fixture GCC/Clang: 3,366 owner/display/scale cases, 4,006 icon variant cases, 1766 preflight +1766 late guard mutations, 27 rollback faults, 2051-span capacity pass per compiler. Actual offline and earlier online PE: six RTTI pairs and 30 method slots each, 115 valid window candidates /89 dispatch families, three unresolved candidates excluded; offline 91 spans/1766 bytes verified. No online runtime admission.
+- Fresh lean, normal and developer x86 proxies build locally. Normal PE32 single export, system imports, actual panel and relocations verified. Settings executable reused byte-identical from E45 because Settings source/schema untouched; verified exact 46,980-byte resource and package identity. Not every newly carried UI fixture rerun (e.g. separate row direct, status-icon and choice-fit runners); no native Windows execution or visual acceptance claim.
+
+## Package
+
+`psu-shell-e46-combined.zip`, 3,098,342 bytes, SHA256 `69a8791719334de1ff05b5daf17836843368b820fc993fbb0e8dd6a211bf8ab9`.
+Normal proxy `f3d767892460e7d9e58cd58f28c812a89efcf99d23c67fa6aa78f71efb9af662`; developer not packaged `e73618c4accbbaad89bb2cc06a13fd672d80b418c447da6217b8762a1d6681be`; reused GUI `43f9f8f15e5ea45cdfedaaa989cf805034561cf4cf34daa32d0a82b4e5ffcf31`. Eight ZIP members, CRC, pinned SDL3 runtime/license, unchanged INI and exact Settings package identity pass. One proxy, one INI. Test 720p, 1080p, 4K/non-16:9 and UI scale 50–100%, row and text/icon/bar parity, comparison gap, scrolling, existing HUD and input, E45 live camera interaction. No standalone test EXE. Next #153/#178 settings, experimental native-rate work with safety gates.

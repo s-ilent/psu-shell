@@ -1,0 +1,57 @@
+name: Post-processing validation
+on:
+  push:
+    branches: [track-c/post-processing-integration, integration/forward-post-acceptance]
+  pull_request:
+    paths:
+      - 'graphics/**'
+      - 'core/**'
+      - 'debug/**'
+      - 'tests/**'
+      - 'build*.cmd'
+      - 'build*.sh'
+      - '.github/workflows/post-processing-validation.yml'
+permissions:
+  contents: read
+concurrency:
+  group: post-validation-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  host:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Exact-source host gates
+        run: python3 graphics/tools/validate_post.py
+      - name: Forward executor and shader gates
+        if: github.ref_name == 'integration/forward-post-acceptance'
+        run: |
+          python3 graphics/tools/embed_native_shared.py --check
+          python3 graphics/tests/test_forward_executor.py
+          python3 graphics/tests/test_forward_shader.py
+  windows:
+    runs-on: windows-2022
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: MSVC x86 build and shader compile
+        shell: cmd
+        run: |
+          for /f "usebackq tokens=*" %%i in (`"%ProgramFiles(x86)%\Microsoft Visual Studio\Installer\vswhere.exe" -latest -products * -requires Microsoft.VisualStudio.Component.VC.Tools.x86.x64 -property installationPath`) do set "VS_PATH=%%i"
+          if not defined VS_PATH exit /b 1
+          call "%VS_PATH%\Common7\Tools\VsDevCmd.bat" -arch=x86 -host_arch=x64 || exit /b 1
+          if "%GITHUB_REF_NAME%"=="integration/forward-post-acceptance" set PSU_NATIVE_SHARED_CANDIDATE=1
+          call build.cmd || exit /b 1
+          mkdir artifacts
+          copy /y dinput8.dll artifacts\lean.dll || exit /b 1
+          dumpbin /headers /exports artifacts\lean.dll > artifacts\lean-headers.txt || exit /b 1
+          call build-imgui.cmd || exit /b 1
+          copy /y dinput8.dll artifacts\imgui.dll || exit /b 1
+          dumpbin /headers /exports artifacts\imgui.dll > artifacts\imgui-headers.txt || exit /b 1
+          cl /nologo /EHsc /std:c++17 graphics\tools\compile_post_sm3.cpp /Fe:compile_post_sm3.exe /link d3dcompiler.lib || exit /b 1
+          compile_post_sm3.exe || exit /b 1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: post-processing-x86
+          path: artifacts/

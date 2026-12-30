@@ -1,0 +1,62 @@
+# B-R integer step audit — offline reference
+
+Issue [#169](https://github.com/s-ilent/psu-shell-dev/issues/169). Delivery baseline: PR #130 commit 1167a6b, E43 main 694db58. This topic branch changes research and host models only; no new native installer or delivery build changes. Addresses are preferred VAs in the pinned offline executable with SHA-256 97241f5e8a61e1a07da4d9269f393b98b06c22ffc5ca44297a3e34949e016f32. No assertion about original PSU, AOTI online or PSUC layouts.
+
+## Bounded census
+
+The original float relative timestep at 9A3834 is 60/rate. At 120 it is exactly 0.5, which the native conversion helper 7EB44C truncates to zero. There are 193 direct disassembled references to 9A3834 (141 FLD, 21 FDIV, 12 FSUB, 9 MOV, 8 FMUL, 2 FSTP). A bounded scan of the FLD-to-conversion straight-line instruction pattern found 31 edges; add the conditional 64F91C -> 64F934 separately (branch at 64F932 bypasses conversion). These 32 are not all propagated or indirect conversions. The verifier emits all addresses, call sites and classified consumers. Of the 32, 11 are the existing fatal integer-period adapters and 2 are the forced-mode entry predicates in delivery 1167a6b; these do not constitute native gameplay acceptance.
+
+| Remaining class | Count | Consequence |
+|---|---:|---|
+| Stall / skipped recurrence | 6 | Zero integer steps skip work or freeze a counter |
+| Timeout candidate | 1 | Strict auto-dispatch timeout never advances |
+| Clamp | 4 | Nonzero but wrong scale or table coefficient |
+| Zero operand | 4 | Angle calculation or table selection changes |
+| Mode-state branch | 3 | Stored mode values or constructor formula differ |
+| Parity candidate | 1 | Zero iteration count can be mathematically correct |
+
+Do not globally alter 7EB44C or clamp every converted step to one. That doubles some rates and changes mode branches. Do not equate any repeated field offset across owners without checking vtable and constructor provenance.
+
+## First bounded timeout correction candidate (not installed)
+
+5C21CD allocates 10B8h bytes, sole direct constructor call 5C21F7 -> 5C23D0. Constructor publishes vtable 8BF610 at 5C2412, zeros EBX at 5C23F7, initializes [EBP+10B0] to EBX at 5C2478. Vtable 8BF614 (+4) points to 5C2670: ECX=this, plain RET at 5C2B10; copies ECX to EBP. Multiple native input checks can trigger the action dispatch at 5C29F9; absent those, signed CMP [EBP+10B0],600 at 5C29ED and JLE at 5C29F7 skip dispatch while <=600. Dispatch selects native helper 5C2C00, 5C33A0, or 5C2FC0 using +74; then zeroes counter at 5C2A19. FLD relative step at 5C2A23, CALL 7EB44C at 5C2A29, ADD EAX to field at 5C2A2E. These are exactly four disassembled direct accesses to +10B0 across the pinned text; computed aliases and external serialization are not disproved. Descriptive timeout task identity, no recovered original symbol or UI scene identity. Counter runs on qualifying update visits only.
+
+At 60 Hz the timeout is ~10 seconds of visits; at 120 it cannot advance. Candidate: reinterpret the existing DWORD in half-frame units from initial creation, replace 600 with 1200 at the CMP immediate (5C29F3), and replace only the conversion CALL at 5C2A29 with an adapter that consumes the original x87 operand using 7EB44C, doubles its returned integer, except returns 1 for converted zero at exactly 120. Keep both zero writers, strict comparison, event ordering and native input checks. Do not change the global conversion routine. No new per-object allocation or global phase gating. Exact proposed threshold bytes B0 04 00 00, original 58 02 00 00. Guard the entire original compare, constructor/dispatch/step sequence and conversion helper before staging; use existing timing owner and startup transaction if Track B implements it. No direct incoming edge into either displaced instruction interior. Not a compiled or installed adapter yet.
+
+At the five legacy rates the model is bit-equivalent for reachable nonnegative state after scaling by two (including legacy truncation at 25, intentionally not a new correction of that rate). At 60, first auto event is qualifying visit 602; at 120 it is 1202, because the native condition is strict and precedes increment. Reset is followed by increment, even on an externally triggered event. After first dispatch, retain original order rather than reanchor wall time. Mixed rates accumulate half-frame units per actual qualifying call. This is not a guarantee that task visits occur at the nominal rate or that the dispatch callbacks are otherwise 120-safe. Early external event and rate transitions included in model; no gameplay execution.
+
+## Three distinct recurrence domains
+
+### 48DE90: do not repair blindly
+
+This helper is callee-clean RET 4, receives scalar p on stack and returns ST0. Six direct callers: 48DCC9, 48DD0C, 48DD78, 48DD97, 48DDB3, 48DE3C; arguments include 0.1, 0.2, 0.5 and 0.01. It initializes x87 result to p at 48DE9B, then each iteration performs x <- x+(1-x)*p (48DF30..3F; larger counts use unrolled groups). Thus n=1 at 60 returns 2p-p², n=0 at 120 returns p, not zero. For fixed target the residual factor for two high-rate updates is (1-p)^2, exactly the one-60-update residual in real arithmetic. This is a parity candidate, not a stall: forcing n=1 at 120 would double the smoothing exponent. Finite precision, dynamic targets, integer angle conversion at 48DCD2/48DD15 and actual call cadence still need runtime testing. Model verifies 65,537 exact binary-fraction identities; it does not emulate the native entire caller.
+
+### Numeric ramps
+
+582380 publishes vtable 8B8DC4 at 5823C1 and zeros +110/+108/+104/+100 at 582567..79. 582620 receives ECX=this, calls 582760 at 582644 with ESI=owner and EBX=target (owner+100 or player-like global 9A396C +5F4), stores returned EAX to +104. 582760 returns immediately if +104 == target; otherwise if +108 differs, builds a fixed table at +118 of 7,15,23 samples using signed integer interpolation from old +108 to target (thresholds 100 and 10000), writes +110=count and +108=target. Then subtracts integer step from +110 and returns table[remaining] if >0 else target. At 120 the ramp cannot finish once initialized. Candidate use a half-frame countdown with explicit odd-half-step handling: hold the previously displayed value on the first half step and look up the legacy index after the second. Do not simply use ceiling(remaining/2): immediately after construction it would select index N on a table of N elements (out of bounds). Flooring may show the target early on the final odd half and trip the native equality short circuit. Preserve target changes and native signed interpolation; prove exact sample ordering, reset/early-equality behavior and all consumers before writing. 582E52 also reads offset +110 and passes it with +114 to task lookup 5551A0, but this is in distinct constructor 582C30, with vtable 8B8F64 at 582C8E; it is not evidence of an alias to 8B8DC4. Correct earlier preliminary inference.
+
+Second ramp: 6B7840 constructor zeroes +D0/+C8/+C4 (6B78A3..AF), publishes vtable 8ED684; +4 slot at 8ED688 -> 6B7950. Update takes ECX=this, target +B8 +BC, gate +CC==1. If displayed +C4 already equals target, returns; changed target builds same 7/15/23 table at +D4 (6B79D4..F9), stores +D0 length and +C8 target; then subtracts step, reads table[remaining] or target, stores +C4, tail jumps 563DA0. At 120 the countdown stalls. Similar half-frame proposal, but owner fields and dispatch distinct. Native lifecycle and transition tests required.
+
+### Table and angular clamps
+
+4E0A49 and 4E6A50 convert 60/rate, accept integer 1..4 else 1. Verified float table entries at 8879A8..8879B4 are 0.5,1.0,1.5,2.0. First adds table step to +1C8 in candidate and checks against bounds (4E0A66..B08); second returns table value to sole direct caller 4E0C44, which adds it to +1C8 and stores at 4E0C50. Both pick 0.5 at 120, twice the legacy 60 increment per nominal second. Correct local step at 120 is 0.25, not index 0 (unrelated data). Preserve existing table for legacy rates. Need compare other +1C8 writers and boundary callbacks before admission.
+
+4063D5 and 40DCA0 clamp to one before multiplying by 192 and applying to two wrapping angular fields (+25C/+260, +340/+344 respectively). At 120 nominal applied angular offset doubles. Separate float elapsed counters +264/+348 accumulate true relative step and compare against verified 600.0 at 909B04; they add another 192 to one angle when threshold passes before native calls 405D60/40E060. Therefore cannot treat the entire function as a single integer step: initial local increment candidate 96 at 120, preserve the distinct periodic offset, audit surrounding smoothing and callback cadence.
+
+## P0 follow-up
+
+45FE4F/46000E are the two paths in 45FB60: modulo-4 outer gate on +43C, decrement per visit, then 3*integer step calls to 4602D0. Zero skips calls; replacing with one would overproduce work when outer gate cadence doubles, and initialization at 45FE8E..A5 depends on rate. Trace 4602D0 output and gate units together. 532B11: 532AD0 obtains flags via 478480, samples WORD +222 modulo converted float *rate* (not relative step) at 532AFB, chooses target +6C4 when remainder zero, then performs signed angular acceleration iterations on +6C0/+6C8. Zero step skips those iterations while target selection remains active. Direct callers 52D2B5/52D9DA. 525E89 uses integer iteration limit ESI for a position integration loop, with float rate-derived reciprocal/step elsewhere; zero limit reaches 5260FA without iterations. These are higher priority for runtime observations than visual phase adjustments. 5EC4A6 saves zero converted step in +5C before forced 30; its own constructor 5EC87E initializes -1, other offset consumers need ownership tracing. 5FED65 selects duration formula branch for constructor vtable 8C654C (+224/+22C); 612AAE selects +170=4/2/1; do not force 60 branch without reading downstream uses.
+
+Direct integer-rate divisor census: 23 IDIV and 10 FIDIV at verified addresses in script. Constant numerators 9000h/24000h/15000h and 1,000,000 cannot become zero merely at 120, but small dynamic signed numerators in 437D5F/437EA8 (owner+68, wrapping angle accumulation) and 6BB074 (owner+14, acceleration) can truncate to zero. 300/rate at 477678 writes pointed object's +4 during maintenance, 4A5D25 passes corresponding constructor argument to 4AE720 -> 7C2DC0; confirm actual consumer before fractional carry. 256/rate at 5278E5 produces 4 vs 2 at 60/120 so nominal 240 decrements/s both; do not fix based on division alone. Further dynamic numerator bounds and indirect rate operands remain outstanding.
+
+## Reproduction
+
+Run `python3 research/aoti-offline/audit_integer_steps.py 'PHANTASY STAR UNIVERSE Illuminus.zip'`. Actual pinned PE verified, 193 direct references, 32 conversion edges, 23 IDIV / 10 FIDIV, seven exact timeout byte spans, four direct timeout field accesses, one direct ctor edge, native vtable update slot, no direct branch into two replacement interiors, ramp owner distinction, seven direct helper edges, table data and smoothing recurrence. 1,006,060 timeout model decisions, 3,599 mixed-rate dispatches; 65,537 fixed-target mathematical smoothing checks. No executable was modified or run. No code compiled, linked or installed. This is evidence and a candidate contract for delivery, not a new 120 build. The larger global census includes indirect and multi-step calculations outside this bounded scan; more runtime and static analysis remain necessary.
+
+Follow-up: [MOVEMENT-STEPS.md](MOVEMENT-STEPS.md) resolves the three P0 recurrence paths into finite displacement, discrete angular movement and effect spawn scheduling, with fixed-rate candidate models and lifecycle/phase blockers.
+
+Follow-up: [STEP-CANDIDATES.md](STEP-CANDIDATES.md) traces the state dispatcher/reset order and provides four compiled research-only adapters for the timeout pair and fixed-rate displacement triple, with a reproducible verifier.
+
+Follow-up: [RAMP-CANDIDATES.md](RAMP-CANDIDATES.md) establishes the numeric ramp allocation bounds, including an out-of-object read at 120, and compiled local correction candidates for both ramps and increment pairs.
+
+Follow-up: [INTEGER-DIVISIONS.md](INTEGER-DIVISIONS.md) traces the dynamic numerator and script-work-budget consumers; the script budget now has a compiled research-only candidate.

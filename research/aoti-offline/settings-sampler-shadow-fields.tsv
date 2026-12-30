@@ -1,0 +1,7 @@
+owner	base_or_type	offset	type	meaning	evidence
+native texture record	stride 0x60	0x4C	WORD	min/mip preset index	0x71EF7E; 0x71EBC0
+native texture record	stride 0x60	0x4E	WORD	mag preset index	0x71EF3B; 0x71EBBA
+native sampler cache	0xD6DA00 stride 12	0x0	DWORD	dirty flag	0x71FF55; 0x71FF95; 0x71FFB6
+native sampler cache	0xD6DA00 stride 12	0x4	DWORD	last requested value not readback	0x71FF58; 0x71FF86; 0x71FFB0
+shadow owner	[0xD5E8EC]	0x88	DWORD	configured shadow level	0x5D04EF; 0x5D061D
+language resource state	0xD5D990	0x0	pointer	owned DWORD index, released at teardown	0x4F19EC; 0x4F1A7C; 0x4F1AB8

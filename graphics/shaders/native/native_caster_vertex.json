@@ -1,0 +1,6 @@
+{
+  "ShadowPlayerRigid_vs": "CasterShadowRigidVS",
+  "ShadowPlayerBone_vs": "CasterShadowBoneVS",
+  "VelocityPlayerRigid_vs": "CasterVelocityRigidVS",
+  "VelocityPlayerBone_vs": "CasterVelocityBoneVS"
+}

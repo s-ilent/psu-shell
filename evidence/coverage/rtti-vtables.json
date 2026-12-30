@@ -1,0 +1,3065 @@
+{
+  "TAssertWindow": [
+    {
+      "vtable": "0x8b694c",
+      "complete_object_locator": "0x918de4",
+      "first_method": "0x5718d0",
+      "subobject_offset": 184
+    },
+    {
+      "vtable": "0x8b6954",
+      "complete_object_locator": "0x918df8",
+      "first_method": "0x5718c0",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8b695c",
+      "complete_object_locator": "0x918e0c",
+      "first_method": "0x571790",
+      "subobject_offset": 0
+    }
+  ],
+  "TCasinoLineWindow": [
+    {
+      "vtable": "0x8b6bbc",
+      "complete_object_locator": "0x918f04",
+      "first_method": "0x572440",
+      "subobject_offset": 0
+    }
+  ],
+  "TCasinoMenuBase": [
+    {
+      "vtable": "0x8ecb2c",
+      "complete_object_locator": "0x922618",
+      "first_method": "0x6b22c0",
+      "subobject_offset": 640
+    },
+    {
+      "vtable": "0x8ecb34",
+      "complete_object_locator": "0x92262c",
+      "first_method": "0x69a350",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8ecb5c",
+      "complete_object_locator": "0x922640",
+      "first_method": "0x6b1800",
+      "subobject_offset": 0
+    }
+  ],
+  "TConverFukidasi": [
+    {
+      "vtable": "0x8c5d9c",
+      "complete_object_locator": "0x91d9e4",
+      "first_method": "0x5f9d20",
+      "subobject_offset": 0
+    }
+  ],
+  "TCustomDialog": [
+    {
+      "vtable": "0x8c5df4",
+      "complete_object_locator": "0x91da48",
+      "first_method": "0x5fa810",
+      "subobject_offset": 128
+    },
+    {
+      "vtable": "0x8c5e1c",
+      "complete_object_locator": "0x91da5c",
+      "first_method": "0x5fa170",
+      "subobject_offset": 0
+    }
+  ],
+  "TDeliveryMenu": [
+    {
+      "vtable": "0x8ec270",
+      "complete_object_locator": "0x922164",
+      "first_method": "0x6ad860",
+      "subobject_offset": 36
+    },
+    {
+      "vtable": "0x8ec278",
+      "complete_object_locator": "0x922178",
+      "first_method": "0x6ad6b0",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8ec2a0",
+      "complete_object_locator": "0x92218c",
+      "first_method": "0x6aca40",
+      "subobject_offset": 0
+    }
+  ],
+  "TDialogSolo": [
+    {
+      "vtable": "0x8c5ecc",
+      "complete_object_locator": "0x91db78",
+      "first_method": "0x5fa810",
+      "subobject_offset": 0
+    }
+  ],
+  "TDialogSoloTask": [
+    {
+      "vtable": "0x8c5e74",
+      "complete_object_locator": "0x91dafc",
+      "first_method": "0x5fa810",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8c5e9c",
+      "complete_object_locator": "0x91db10",
+      "first_method": "0x5fa3e0",
+      "subobject_offset": 0
+    }
+  ],
+  "TDialogWindow": [
+    {
+      "vtable": "0x8c5ef4",
+      "complete_object_locator": "0x91dbc0",
+      "first_method": "0x5fad80",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8c5f1c",
+      "complete_object_locator": "0x91dbd4",
+      "first_method": "0x5fac40",
+      "subobject_offset": 0
+    }
+  ],
+  "TDistributeMenu": [
+    {
+      "vtable": "0x8eccac",
+      "complete_object_locator": "0x9227a4",
+      "first_method": "0x6b47f0",
+      "subobject_offset": 640
+    },
+    {
+      "vtable": "0x8eccb4",
+      "complete_object_locator": "0x9227b8",
+      "first_method": "0x6b43b0",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8eccdc",
+      "complete_object_locator": "0x9227cc",
+      "first_method": "0x6b3990",
+      "subobject_offset": 0
+    }
+  ],
+  "TDlMenuFortuneSlip": [
+    {
+      "vtable": "0x8ede60",
+      "complete_object_locator": "0x92318c",
+      "first_method": "0x6bfe20",
+      "subobject_offset": 640
+    },
+    {
+      "vtable": "0x8ede68",
+      "complete_object_locator": "0x9231a0",
+      "first_method": "0x6bef90",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8ede94",
+      "complete_object_locator": "0x9231b4",
+      "first_method": "0x6beb50",
+      "subobject_offset": 0
+    }
+  ],
+  "TDlMenuOffertoryBox": [
+    {
+      "vtable": "0x8edf1c",
+      "complete_object_locator": "0x92320c",
+      "first_method": "0x6c0ca0",
+      "subobject_offset": 640
+    },
+    {
+      "vtable": "0x8edf24",
+      "complete_object_locator": "0x923220",
+      "first_method": "0x6c0580",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8edf4c",
+      "complete_object_locator": "0x923234",
+      "first_method": "0x6c01f0",
+      "subobject_offset": 0
+    }
+  ],
+  "TDungeonCounterMap": [
+    {
+      "vtable": "0x8ec06c",
+      "complete_object_locator": "0x921fe0",
+      "first_method": "0x6a9b00",
+      "subobject_offset": 0
+    }
+  ],
+  "TDynamicEnvMap": [
+    {
+      "vtable": "0x8ae164",
+      "complete_object_locator": "0x9139c8",
+      "first_method": "0x4b25a0",
+      "subobject_offset": 0
+    }
+  ],
+  "TExchangeMenu": [
+    {
+      "vtable": "0x8ecc18",
+      "complete_object_locator": "0x922724",
+      "first_method": "0x6b4810",
+      "subobject_offset": 640
+    },
+    {
+      "vtable": "0x8ecc20",
+      "complete_object_locator": "0x922738",
+      "first_method": "0x6b2c80",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8ecc4c",
+      "complete_object_locator": "0x92274c",
+      "first_method": "0x6b2510",
+      "subobject_offset": 0
+    }
+  ],
+  "TFontBoardManager": [
+    {
+      "vtable": "0x8aeeec",
+      "complete_object_locator": "0x913e00",
+      "first_method": "0x4b6680",
+      "subobject_offset": 0
+    }
+  ],
+  "TFontCalculator": [],
+  "TFontCharBoard": [
+    {
+      "vtable": "0x8aef00",
+      "complete_object_locator": "0x913e60",
+      "first_method": "0x4b6970",
+      "subobject_offset": 0
+    }
+  ],
+  "TFontDispList": [
+    {
+      "vtable": "0x8aef28",
+      "complete_object_locator": "0x913e8c",
+      "first_method": "0x4b6e80",
+      "subobject_offset": 0
+    }
+  ],
+  "TFontDispManager": [
+    {
+      "vtable": "0x8aef68",
+      "complete_object_locator": "0x913ed4",
+      "first_method": "0x4b76a0",
+      "subobject_offset": 316
+    },
+    {
+      "vtable": "0x8aef98",
+      "complete_object_locator": "0x913ee8",
+      "first_method": "0x4b7000",
+      "subobject_offset": 0
+    }
+  ],
+  "TFontManager": [
+    {
+      "vtable": "0x8aefc0",
+      "complete_object_locator": "0x913ff8",
+      "first_method": "0x4b7e60",
+      "subobject_offset": 316
+    },
+    {
+      "vtable": "0x8aeff0",
+      "complete_object_locator": "0x91400c",
+      "first_method": "0x4b7800",
+      "subobject_offset": 0
+    }
+  ],
+  "TFontNBLSearch": [],
+  "TFontSeekManager": [
+    {
+      "vtable": "0x8af014",
+      "complete_object_locator": "0x9140b0",
+      "first_method": "0x4b91c0",
+      "subobject_offset": 316
+    },
+    {
+      "vtable": "0x8af044",
+      "complete_object_locator": "0x9140c4",
+      "first_method": "0x4b7ff0",
+      "subobject_offset": 0
+    }
+  ],
+  "TFontSeekManagerBase": [],
+  "TFontTag": [],
+  "TFontTagExe2D": [],
+  "TFontTagExe3D": [],
+  "TFukidasi": [
+    {
+      "vtable": "0x8b90e4",
+      "complete_object_locator": "0x919b64",
+      "first_method": "0x583790",
+      "subobject_offset": 0
+    }
+  ],
+  "TFukidasiBase": [
+    {
+      "vtable": "0x8b91e4",
+      "complete_object_locator": "0x919bb0",
+      "first_method": "0x583bd0",
+      "subobject_offset": 0
+    }
+  ],
+  "TFukidasiCtrl": [
+    {
+      "vtable": "0x8b9324",
+      "complete_object_locator": "0x919c00",
+      "first_method": "0x5867e0",
+      "subobject_offset": 0
+    }
+  ],
+  "TFukidasiDialog": [
+    {
+      "vtable": "0x8c5f5c",
+      "complete_object_locator": "0x91dc20",
+      "first_method": "0x5fa810",
+      "subobject_offset": 152
+    },
+    {
+      "vtable": "0x8c5f84",
+      "complete_object_locator": "0x91dc34",
+      "first_method": "0x5fb040",
+      "subobject_offset": 0
+    }
+  ],
+  "TFukidasiJackCtrl": [
+    {
+      "vtable": "0x8b9364",
+      "complete_object_locator": "0x919c48",
+      "first_method": "0x586e00",
+      "subobject_offset": 0
+    }
+  ],
+  "TFukidasiNormal": [
+    {
+      "vtable": "0x8b9384",
+      "complete_object_locator": "0x919c8c",
+      "first_method": "0x586f30",
+      "subobject_offset": 0
+    }
+  ],
+  "TFukidasiObject": [
+    {
+      "vtable": "0x8b94a4",
+      "complete_object_locator": "0x919ce0",
+      "first_method": "0x587c20",
+      "subobject_offset": 0
+    }
+  ],
+  "TFukidasiQuestion": [
+    {
+      "vtable": "0x8b95c4",
+      "complete_object_locator": "0x919d94",
+      "first_method": "0x588a30",
+      "subobject_offset": 0
+    }
+  ],
+  "TFukidasiSurprise": [
+    {
+      "vtable": "0x8b96ec",
+      "complete_object_locator": "0x919de8",
+      "first_method": "0x589700",
+      "subobject_offset": 0
+    }
+  ],
+  "TFukidasiWindow": [
+    {
+      "vtable": "0x8b9810",
+      "complete_object_locator": "0x919e3c",
+      "first_method": "0x58a5f0",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8b981c",
+      "complete_object_locator": "0x919e50",
+      "first_method": "0x58a0f0",
+      "subobject_offset": 0
+    }
+  ],
+  "TGuildCardWindow": [
+    {
+      "vtable": "0x8c8b58",
+      "complete_object_locator": "0x91e240",
+      "first_method": "0x61b840",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8c8b64",
+      "complete_object_locator": "0x91e254",
+      "first_method": "0x61aad0",
+      "subobject_offset": 0
+    }
+  ],
+  "TItemExchangeSubWindowEvCb": [
+    {
+      "vtable": "0x8ee0a4",
+      "complete_object_locator": "0x9233e4",
+      "first_method": "0x6c4000",
+      "subobject_offset": 0
+    }
+  ],
+  "TItemExchangeWindowMessage": [
+    {
+      "vtable": "0x8ee124",
+      "complete_object_locator": "0x92348c",
+      "first_method": "0x6c42d0",
+      "subobject_offset": 184
+    },
+    {
+      "vtable": "0x8ee12c",
+      "complete_object_locator": "0x9234a0",
+      "first_method": "0x6c42c0",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8ee134",
+      "complete_object_locator": "0x9234b4",
+      "first_method": "0x6c18c0",
+      "subobject_offset": 0
+    }
+  ],
+  "TItemPutWindowCallback": [
+    {
+      "vtable": "0x8b004c",
+      "complete_object_locator": "0x9148c8",
+      "first_method": "0x4cbee0",
+      "subobject_offset": 0
+    }
+  ],
+  "TLandRadarBlockParameter": [
+    {
+      "vtable": "0x8b4d74",
+      "complete_object_locator": "0x9179fc",
+      "first_method": "0x54c660",
+      "subobject_offset": 0
+    }
+  ],
+  "TLineWindow": [
+    {
+      "vtable": "0x8b6d7c",
+      "complete_object_locator": "0x918fa4",
+      "first_method": "0x571fc0",
+      "subobject_offset": 0
+    }
+  ],
+  "TLineWindowCore": [
+    {
+      "vtable": "0x8b6adc",
+      "complete_object_locator": "0x918ed0",
+      "first_method": "0x5719b0",
+      "subobject_offset": 0
+    }
+  ],
+  "TLobbyActionMenu": [
+    {
+      "vtable": "0x8bbeb0",
+      "complete_object_locator": "0x91aba4",
+      "first_method": "0x5a1390",
+      "subobject_offset": 184
+    },
+    {
+      "vtable": "0x8bbeb8",
+      "complete_object_locator": "0x91abb8",
+      "first_method": "0x5a1380",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8bbec4",
+      "complete_object_locator": "0x91abcc",
+      "first_method": "0x5a0c70",
+      "subobject_offset": 0
+    }
+  ],
+  "TLogWindow": [
+    {
+      "vtable": "0x8bc054",
+      "complete_object_locator": "0x91ac34",
+      "first_method": "0x5a2c90",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8bc05c",
+      "complete_object_locator": "0x91ac48",
+      "first_method": "0x5a18b0",
+      "subobject_offset": 0
+    }
+  ],
+  "TLogWindowSelect": [
+    {
+      "vtable": "0x8bc1ac",
+      "complete_object_locator": "0x91ace4",
+      "first_method": "0x5a2740",
+      "subobject_offset": 0
+    }
+  ],
+  "TMainMenu": [
+    {
+      "vtable": "0x8ba1d4",
+      "complete_object_locator": "0x91a1cc",
+      "first_method": "0x5920c0",
+      "subobject_offset": 164
+    },
+    {
+      "vtable": "0x8ba1dc",
+      "complete_object_locator": "0x91a1e0",
+      "first_method": "0x5920b0",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8ba1e4",
+      "complete_object_locator": "0x91a1f4",
+      "first_method": "0x58fb90",
+      "subobject_offset": 0
+    }
+  ],
+  "TMainMenuAddBlackList": [
+    {
+      "vtable": "0x8ee324",
+      "complete_object_locator": "0x923578",
+      "first_method": "0x6c5320",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8ee34c",
+      "complete_object_locator": "0x92358c",
+      "first_method": "0x6c4e30",
+      "subobject_offset": 0
+    }
+  ],
+  "TMainMenuLookOthers": [
+    {
+      "vtable": "0x8ee394",
+      "complete_object_locator": "0x9235d8",
+      "first_method": "0x6c5d50",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8ee3bc",
+      "complete_object_locator": "0x9235ec",
+      "first_method": "0x6c5550",
+      "subobject_offset": 0
+    }
+  ],
+  "TMainMenuSendGuildCard": [
+    {
+      "vtable": "0x8ee400",
+      "complete_object_locator": "0x923638",
+      "first_method": "0x6c6340",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8ee428",
+      "complete_object_locator": "0x92364c",
+      "first_method": "0x6c5ea0",
+      "subobject_offset": 0
+    }
+  ],
+  "TMainMenuSub": [
+    {
+      "vtable": "0x8ba0d0",
+      "complete_object_locator": "0x91a150",
+      "first_method": "0x591fe0",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8ba0fc",
+      "complete_object_locator": "0x91a164",
+      "first_method": "0x591d00",
+      "subobject_offset": 0
+    }
+  ],
+  "TMapAnimeMonitor": [
+    {
+      "vtable": "0x8ebb60",
+      "complete_object_locator": "0x921bac",
+      "first_method": "0x6a0ef0",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8ebb68",
+      "complete_object_locator": "0x921bc0",
+      "first_method": "0x6a0e50",
+      "subobject_offset": 0
+    }
+  ],
+  "TMapAreaInvation": [
+    {
+      "vtable": "0x8ebbb4",
+      "complete_object_locator": "0x921c28",
+      "first_method": "0x6a1320",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8ebbbc",
+      "complete_object_locator": "0x921c3c",
+      "first_method": "0x6a10a0",
+      "subobject_offset": 0
+    }
+  ],
+  "TMapDisplayer": [
+    {
+      "vtable": "0x8ec0b4",
+      "complete_object_locator": "0x922044",
+      "first_method": "0x6aa190",
+      "subobject_offset": 0
+    }
+  ],
+  "TMapIcon": [
+    {
+      "vtable": "0x8ebc0c",
+      "complete_object_locator": "0x921c8c",
+      "first_method": "0x6a15c0",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8ebc14",
+      "complete_object_locator": "0x921ca0",
+      "first_method": "0x6a1500",
+      "subobject_offset": 0
+    }
+  ],
+  "TMapIconPoint": [
+    {
+      "vtable": "0x8ebc50",
+      "complete_object_locator": "0x921cd4",
+      "first_method": "0x6a1920",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8ebc58",
+      "complete_object_locator": "0x921ce8",
+      "first_method": "0x6a1770",
+      "subobject_offset": 0
+    }
+  ],
+  "TMapIconSelect": [
+    {
+      "vtable": "0x8ebcd8",
+      "complete_object_locator": "0x921d38",
+      "first_method": "0x6a1b40",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8ebce0",
+      "complete_object_locator": "0x921d4c",
+      "first_method": "0x6a1a50",
+      "subobject_offset": 0
+    }
+  ],
+  "TMemoryCardWindow": [
+    {
+      "vtable": "0x8c3158",
+      "complete_object_locator": "0x91c878",
+      "first_method": "0x5dedc0",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8c3180",
+      "complete_object_locator": "0x91c88c",
+      "first_method": "0x5de8d0",
+      "subobject_offset": 0
+    }
+  ],
+  "TMenuSeqCallback": [
+    {
+      "vtable": "0x89a8c0",
+      "complete_object_locator": "0x90b7d8",
+      "first_method": "0x5e9310",
+      "subobject_offset": 0
+    }
+  ],
+  "TMenuSeqManage": [
+    {
+      "vtable": "0x8b3498",
+      "complete_object_locator": "0x916b18",
+      "first_method": "0x516ff0",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8b34c0",
+      "complete_object_locator": "0x916b2c",
+      "first_method": "0x516a10",
+      "subobject_offset": 0
+    }
+  ],
+  "TMenuSeqObjSwitch": [
+    {
+      "vtable": "0x89d278",
+      "complete_object_locator": "0x90cb14",
+      "first_method": "0x516ff0",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x89d2a0",
+      "complete_object_locator": "0x90cb28",
+      "first_method": "0x41c9f0",
+      "subobject_offset": 0
+    }
+  ],
+  "TMessageDisp": [
+    {
+      "vtable": "0x8bd218",
+      "complete_object_locator": "0x91b23c",
+      "first_method": "0x5baa20",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8bd224",
+      "complete_object_locator": "0x91b250",
+      "first_method": "0x5b01f0",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuBase": [
+    {
+      "vtable": "0x8e9994",
+      "complete_object_locator": "0x91fd3c",
+      "first_method": "0x69a350",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8e99bc",
+      "complete_object_locator": "0x91fd50",
+      "first_method": "0x668a20",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8e99c4",
+      "complete_object_locator": "0x91fd64",
+      "first_method": "0x6683b0",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuClock": [
+    {
+      "vtable": "0x8e9a08",
+      "complete_object_locator": "0x91fdcc",
+      "first_method": "0x668e20",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8e9a30",
+      "complete_object_locator": "0x91fde0",
+      "first_method": "0x6697a0",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8e9a3c",
+      "complete_object_locator": "0x91fdf4",
+      "first_method": "0x668b30",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuCommonBox": [
+    {
+      "vtable": "0x8e9c3c",
+      "complete_object_locator": "0x91ff28",
+      "first_method": "0x669bc0",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8e9c64",
+      "complete_object_locator": "0x91ff3c",
+      "first_method": "0x669c60",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8e9c6c",
+      "complete_object_locator": "0x91ff50",
+      "first_method": "0x6698f0",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuGachaGacha": [
+    {
+      "vtable": "0x8e9cb8",
+      "complete_object_locator": "0x91ffa4",
+      "first_method": "0x66a600",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8e9ce0",
+      "complete_object_locator": "0x91ffb8",
+      "first_method": "0x66c950",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8e9cec",
+      "complete_object_locator": "0x91ffcc",
+      "first_method": "0x669fd0",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuGiveItem": [
+    {
+      "vtable": "0x8e9d4c",
+      "complete_object_locator": "0x92002c",
+      "first_method": "0x66f3f0",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8e9d74",
+      "complete_object_locator": "0x920040",
+      "first_method": "0x66faf0",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8e9d7c",
+      "complete_object_locator": "0x920054",
+      "first_method": "0x66ce40",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuInputNumber": [
+    {
+      "vtable": "0x8e9e00",
+      "complete_object_locator": "0x9200b0",
+      "first_method": "0x66fb90",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuItemListBase": [],
+  "TMyRoomMenuItemStock": [
+    {
+      "vtable": "0x8e9e60",
+      "complete_object_locator": "0x9200f8",
+      "first_method": "0x6711f0",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8e9e88",
+      "complete_object_locator": "0x92010c",
+      "first_method": "0x671320",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8e9e90",
+      "complete_object_locator": "0x920120",
+      "first_method": "0x670eb0",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuItemStockLeave": [
+    {
+      "vtable": "0x8e9edc",
+      "complete_object_locator": "0x920174",
+      "first_method": "0x671b40",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8e9f04",
+      "complete_object_locator": "0x920188",
+      "first_method": "0x671f00",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8e9f0c",
+      "complete_object_locator": "0x92019c",
+      "first_method": "0x671410",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuItemStockTake": [
+    {
+      "vtable": "0x8e9f60",
+      "complete_object_locator": "0x9201f8",
+      "first_method": "0x672660",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8e9f88",
+      "complete_object_locator": "0x92020c",
+      "first_method": "0x672950",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8e9f90",
+      "complete_object_locator": "0x920220",
+      "first_method": "0x671fd0",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuJukeBox": [
+    {
+      "vtable": "0x8e9fe4",
+      "complete_object_locator": "0x92027c",
+      "first_method": "0x672eb0",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8ea00c",
+      "complete_object_locator": "0x920290",
+      "first_method": "0x673910",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8ea014",
+      "complete_object_locator": "0x9202a4",
+      "first_method": "0x672a60",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuListBase": [
+    {
+      "vtable": "0x8ea060",
+      "complete_object_locator": "0x920300",
+      "first_method": "0x69a350",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8ea088",
+      "complete_object_locator": "0x920314",
+      "first_method": "0x673960",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8ea090",
+      "complete_object_locator": "0x920328",
+      "first_method": "0x673930",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuObjectBase": [
+    {
+      "vtable": "0x8ea154",
+      "complete_object_locator": "0x9203ec",
+      "first_method": "0x69a350",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8ea17c",
+      "complete_object_locator": "0x920400",
+      "first_method": "0x674b30",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8ea184",
+      "complete_object_locator": "0x920414",
+      "first_method": "0x673ca0",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuObjectCommon": [
+    {
+      "vtable": "0x8ea0d8",
+      "complete_object_locator": "0x920364",
+      "first_method": "0x69a350",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8ea100",
+      "complete_object_locator": "0x920378",
+      "first_method": "0x674b50",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8ea10c",
+      "complete_object_locator": "0x92038c",
+      "first_method": "0x6749e0",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuPedestal": [
+    {
+      "vtable": "0x8ea22c",
+      "complete_object_locator": "0x9204a0",
+      "first_method": "0x675030",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8ea254",
+      "complete_object_locator": "0x9204b4",
+      "first_method": "0x6754d0",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8ea25c",
+      "complete_object_locator": "0x9204c8",
+      "first_method": "0x674f60",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuPresentBox": [
+    {
+      "vtable": "0x8ea2f8",
+      "complete_object_locator": "0x920570",
+      "first_method": "0x676180",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8ea320",
+      "complete_object_locator": "0x920584",
+      "first_method": "0x6772f0",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8ea32c",
+      "complete_object_locator": "0x920598",
+      "first_method": "0x6758f0",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuProbo": [
+    {
+      "vtable": "0x8ea38c",
+      "complete_object_locator": "0x9205f8",
+      "first_method": "0x677bb0",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8ea3b4",
+      "complete_object_locator": "0x92060c",
+      "first_method": "0x677d40",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8ea3bc",
+      "complete_object_locator": "0x920620",
+      "first_method": "0x677450",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuProboInputName": [
+    {
+      "vtable": "0x8ea404",
+      "complete_object_locator": "0x920674",
+      "first_method": "0x678760",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8ea42c",
+      "complete_object_locator": "0x920688",
+      "first_method": "0x6787b0",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8ea434",
+      "complete_object_locator": "0x92069c",
+      "first_method": "0x677e60",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuProboReception": [
+    {
+      "vtable": "0x8ea484",
+      "complete_object_locator": "0x9206f0",
+      "first_method": "0x678e30",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8ea4ac",
+      "complete_object_locator": "0x920704",
+      "first_method": "0x679220",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8ea4b4",
+      "complete_object_locator": "0x920718",
+      "first_method": "0x678c80",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuProboSetModeCtrl": [
+    {
+      "vtable": "0x8ea504",
+      "complete_object_locator": "0x92076c",
+      "first_method": "0x679610",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8ea52c",
+      "complete_object_locator": "0x920780",
+      "first_method": "0x679ae0",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8ea534",
+      "complete_object_locator": "0x920794",
+      "first_method": "0x679510",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuProboStatus": [
+    {
+      "vtable": "0x8ea584",
+      "complete_object_locator": "0x9207e8",
+      "first_method": "0x69a350",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8ea5ac",
+      "complete_object_locator": "0x9207fc",
+      "first_method": "0x67a000",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8ea5b4",
+      "complete_object_locator": "0x920810",
+      "first_method": "0x679bb0",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuProduct": [
+    {
+      "vtable": "0x8ea604",
+      "complete_object_locator": "0x92086c",
+      "first_method": "0x67a470",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8ea62c",
+      "complete_object_locator": "0x920880",
+      "first_method": "0x67a670",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8ea634",
+      "complete_object_locator": "0x920894",
+      "first_method": "0x67a0e0",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuProductBoard": [
+    {
+      "vtable": "0x8ea67c",
+      "complete_object_locator": "0x9208e8",
+      "first_method": "0x67b1b0",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8ea6a4",
+      "complete_object_locator": "0x9208fc",
+      "first_method": "0x67bb20",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8ea6ac",
+      "complete_object_locator": "0x920910",
+      "first_method": "0x67a8f0",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuProductBoardDelete": [
+    {
+      "vtable": "0x8ea6fc",
+      "complete_object_locator": "0x92096c",
+      "first_method": "0x67c130",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8ea724",
+      "complete_object_locator": "0x920980",
+      "first_method": "0x67c8c0",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8ea72c",
+      "complete_object_locator": "0x920994",
+      "first_method": "0x67be20",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuProductCancel": [
+    {
+      "vtable": "0x8ea784",
+      "complete_object_locator": "0x9209f0",
+      "first_method": "0x67cec0",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8ea7ac",
+      "complete_object_locator": "0x920a04",
+      "first_method": "0x67d580",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8ea7b4",
+      "complete_object_locator": "0x920a18",
+      "first_method": "0x67cbb0",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuProductEntry": [
+    {
+      "vtable": "0x8ea808",
+      "complete_object_locator": "0x920a74",
+      "first_method": "0x67e000",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8ea830",
+      "complete_object_locator": "0x920a88",
+      "first_method": "0x67fc60",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8ea838",
+      "complete_object_locator": "0x920a9c",
+      "first_method": "0x67d900",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuProductHint": [
+    {
+      "vtable": "0x8ea888",
+      "complete_object_locator": "0x920af8",
+      "first_method": "0x67fec0",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8ea8b0",
+      "complete_object_locator": "0x920b0c",
+      "first_method": "0x6807d0",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8ea8b8",
+      "complete_object_locator": "0x920b20",
+      "first_method": "0x67fd20",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuProductMaterial": [
+    {
+      "vtable": "0x8ea904",
+      "complete_object_locator": "0x920b74",
+      "first_method": "0x6819c0",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8ea92c",
+      "complete_object_locator": "0x920b88",
+      "first_method": "0x682a30",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8ea934",
+      "complete_object_locator": "0x920b9c",
+      "first_method": "0x680ab0",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuProductTask": [
+    {
+      "vtable": "0x8ea988",
+      "complete_object_locator": "0x920bf8",
+      "first_method": "0x683560",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8ea9b0",
+      "complete_object_locator": "0x920c0c",
+      "first_method": "0x685370",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8ea9b8",
+      "complete_object_locator": "0x920c20",
+      "first_method": "0x682e20",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuReform": [
+    {
+      "vtable": "0x8eaa1c",
+      "complete_object_locator": "0x920c7c",
+      "first_method": "0x685890",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8eaa44",
+      "complete_object_locator": "0x920c90",
+      "first_method": "0x6860a0",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8eaa4c",
+      "complete_object_locator": "0x920ca4",
+      "first_method": "0x685540",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuRock": [
+    {
+      "vtable": "0x8eaa98",
+      "complete_object_locator": "0x920d00",
+      "first_method": "0x686bd0",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8eaac0",
+      "complete_object_locator": "0x920d14",
+      "first_method": "0x686e10",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8eaac8",
+      "complete_object_locator": "0x920d28",
+      "first_method": "0x686230",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuSetObject": [
+    {
+      "vtable": "0x8eab0c",
+      "complete_object_locator": "0x920d7c",
+      "first_method": "0x687650",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8eab34",
+      "complete_object_locator": "0x920d90",
+      "first_method": "0x687c10",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8eab3c",
+      "complete_object_locator": "0x920da4",
+      "first_method": "0x686fa0",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuSetObjectEx": [
+    {
+      "vtable": "0x8eab8c",
+      "complete_object_locator": "0x920e00",
+      "first_method": "0x688170",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8eabb4",
+      "complete_object_locator": "0x920e14",
+      "first_method": "0x688b50",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8eabbc",
+      "complete_object_locator": "0x920e28",
+      "first_method": "0x687f10",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuShop": [
+    {
+      "vtable": "0x8eac0c",
+      "complete_object_locator": "0x920e84",
+      "first_method": "0x689120",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8eac34",
+      "complete_object_locator": "0x920e98",
+      "first_method": "0x689400",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8eac3c",
+      "complete_object_locator": "0x920eac",
+      "first_method": "0x688cc0",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuShopAdvertise": [
+    {
+      "vtable": "0x8eac80",
+      "complete_object_locator": "0x920f00",
+      "first_method": "0x69a350",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8eaca8",
+      "complete_object_locator": "0x920f14",
+      "first_method": "0x689a60",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8eacb0",
+      "complete_object_locator": "0x920f28",
+      "first_method": "0x6894b0",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuShopGuest": [
+    {
+      "vtable": "0x8ead00",
+      "complete_object_locator": "0x920f7c",
+      "first_method": "0x68b2e0",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8ead28",
+      "complete_object_locator": "0x920f90",
+      "first_method": "0x68b960",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8ead30",
+      "complete_object_locator": "0x920fa4",
+      "first_method": "0x689ef0",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuShopList": [
+    {
+      "vtable": "0x8ead80",
+      "complete_object_locator": "0x921000",
+      "first_method": "0x68bff0",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8eada8",
+      "complete_object_locator": "0x921014",
+      "first_method": "0x68ca00",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8eadb0",
+      "complete_object_locator": "0x921028",
+      "first_method": "0x68ba50",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuShopPre": [
+    {
+      "vtable": "0x8eadfc",
+      "complete_object_locator": "0x921084",
+      "first_method": "0x68cdf0",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8eae24",
+      "complete_object_locator": "0x921098",
+      "first_method": "0x68ce70",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8eae2c",
+      "complete_object_locator": "0x9210ac",
+      "first_method": "0x68caa0",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuShopStock": [
+    {
+      "vtable": "0x8eae74",
+      "complete_object_locator": "0x921100",
+      "first_method": "0x68d460",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8eae9c",
+      "complete_object_locator": "0x921114",
+      "first_method": "0x68dcd0",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8eaea4",
+      "complete_object_locator": "0x921128",
+      "first_method": "0x68d140",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuTermBBS": [
+    {
+      "vtable": "0x8eaef4",
+      "complete_object_locator": "0x921184",
+      "first_method": "0x68e7a0",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8eaf1c",
+      "complete_object_locator": "0x921198",
+      "first_method": "0x690600",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8eaf24",
+      "complete_object_locator": "0x9211ac",
+      "first_method": "0x68e290",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuTermGoRoom": [
+    {
+      "vtable": "0x8eaf6c",
+      "complete_object_locator": "0x921204",
+      "first_method": "0x690fa0",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8eaf94",
+      "complete_object_locator": "0x921218",
+      "first_method": "0x691540",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8eaf9c",
+      "complete_object_locator": "0x92122c",
+      "first_method": "0x690840",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuTermNews": [
+    {
+      "vtable": "0x8eb064",
+      "complete_object_locator": "0x921304",
+      "first_method": "0x692d10",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8eb08c",
+      "complete_object_locator": "0x921318",
+      "first_method": "0x693130",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8eb094",
+      "complete_object_locator": "0x92132c",
+      "first_method": "0x692530",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuTermRecord": [
+    {
+      "vtable": "0x8eb0f4",
+      "complete_object_locator": "0x921388",
+      "first_method": "0x6936c0",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8eb11c",
+      "complete_object_locator": "0x92139c",
+      "first_method": "0x693db0",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8eb124",
+      "complete_object_locator": "0x9213b0",
+      "first_method": "0x693220",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuTermSearchShop": [
+    {
+      "vtable": "0x8eb174",
+      "complete_object_locator": "0x92140c",
+      "first_method": "0x695a90",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8eb19c",
+      "complete_object_locator": "0x921420",
+      "first_method": "0x697c80",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8eb1a4",
+      "complete_object_locator": "0x921434",
+      "first_method": "0x6944c0",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuTermVisitShop": [
+    {
+      "vtable": "0x8eb1f8",
+      "complete_object_locator": "0x921490",
+      "first_method": "0x698320",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8eb220",
+      "complete_object_locator": "0x9214a4",
+      "first_method": "0x6988e0",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8eb228",
+      "complete_object_locator": "0x9214b8",
+      "first_method": "0x697d70",
+      "subobject_offset": 0
+    }
+  ],
+  "TMyRoomMenuTerminal": [
+    {
+      "vtable": "0x8eafec",
+      "complete_object_locator": "0x921288",
+      "first_method": "0x691ca0",
+      "subobject_offset": 44
+    },
+    {
+      "vtable": "0x8eb014",
+      "complete_object_locator": "0x92129c",
+      "first_method": "0x692280",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8eb01c",
+      "complete_object_locator": "0x9212b0",
+      "first_method": "0x6916b0",
+      "subobject_offset": 0
+    }
+  ],
+  "TNextPage": [
+    {
+      "vtable": "0x8b6e9c",
+      "complete_object_locator": "0x91900c",
+      "first_method": "0x572810",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8b6ea4",
+      "complete_object_locator": "0x919020",
+      "first_method": "0x572630",
+      "subobject_offset": 0
+    }
+  ],
+  "TObjRadarMapMarker": [
+    {
+      "vtable": "0x899ee4",
+      "complete_object_locator": "0x90b344",
+      "first_method": "0x5144d0",
+      "subobject_offset": 412
+    },
+    {
+      "vtable": "0x899f04",
+      "complete_object_locator": "0x90b358",
+      "first_method": "0x5e9310",
+      "subobject_offset": 324
+    },
+    {
+      "vtable": "0x899f24",
+      "complete_object_locator": "0x90b36c",
+      "first_method": "0x572820",
+      "subobject_offset": 320
+    },
+    {
+      "vtable": "0x899f40",
+      "complete_object_locator": "0x90b380",
+      "first_method": "0x410820",
+      "subobject_offset": 80
+    },
+    {
+      "vtable": "0x899f4c",
+      "complete_object_locator": "0x90b394",
+      "first_method": "0x410700",
+      "subobject_offset": 0
+    }
+  ],
+  "TOnlineLoadWindow": [
+    {
+      "vtable": "0x8a2e94",
+      "complete_object_locator": "0x910f0c",
+      "first_method": "0x464be0",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8a2ebc",
+      "complete_object_locator": "0x910f20",
+      "first_method": "0x464b40",
+      "subobject_offset": 0
+    }
+  ],
+  "TOnlineLoginDialog": [
+    {
+      "vtable": "0x8a304c",
+      "complete_object_locator": "0x911020",
+      "first_method": "0x468f60",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8a3074",
+      "complete_object_locator": "0x911034",
+      "first_method": "0x468e80",
+      "subobject_offset": 0
+    }
+  ],
+  "TPremiumMenu": [
+    {
+      "vtable": "0x8eced8",
+      "complete_object_locator": "0x922898",
+      "first_method": "0x6b5540",
+      "subobject_offset": 640
+    },
+    {
+      "vtable": "0x8ecee0",
+      "complete_object_locator": "0x9228ac",
+      "first_method": "0x6b4f50",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8ecf0c",
+      "complete_object_locator": "0x9228c0",
+      "first_method": "0x6b4a10",
+      "subobject_offset": 0
+    }
+  ],
+  "TQuestDialogWindow": [
+    {
+      "vtable": "0x8c4dd8",
+      "complete_object_locator": "0x91ccac",
+      "first_method": "0x5ebbb0",
+      "subobject_offset": 56
+    },
+    {
+      "vtable": "0x8c4e00",
+      "complete_object_locator": "0x91ccc0",
+      "first_method": "0x5ebdf0",
+      "subobject_offset": 24
+    },
+    {
+      "vtable": "0x8c4e30",
+      "complete_object_locator": "0x91ccd4",
+      "first_method": "0x5eb620",
+      "subobject_offset": 0
+    }
+  ],
+  "TQuestFukidasi": [
+    {
+      "vtable": "0x8c521c",
+      "complete_object_locator": "0x91ce00",
+      "first_method": "0x5ecc50",
+      "subobject_offset": 24
+    },
+    {
+      "vtable": "0x8c524c",
+      "complete_object_locator": "0x91ce14",
+      "first_method": "0x5ec900",
+      "subobject_offset": 0
+    }
+  ],
+  "TQuestSystemWindow": [
+    {
+      "vtable": "0x8c5534",
+      "complete_object_locator": "0x91d1f8",
+      "first_method": "0x5ef5b0",
+      "subobject_offset": 24
+    },
+    {
+      "vtable": "0x8c5564",
+      "complete_object_locator": "0x91d20c",
+      "first_method": "0x5ef0a0",
+      "subobject_offset": 0
+    }
+  ],
+  "TQuestUnitTelop": [
+    {
+      "vtable": "0x8e8388",
+      "complete_object_locator": "0x91f21c",
+      "first_method": "0x648390",
+      "subobject_offset": 0
+    }
+  ],
+  "TQuestWindowMove": [],
+  "TRadarMap": [
+    {
+      "vtable": "0x8bb5ec",
+      "complete_object_locator": "0x91a874",
+      "first_method": "0x59d570",
+      "subobject_offset": 0
+    }
+  ],
+  "TRadarMapCompass": [
+    {
+      "vtable": "0x8bb7b4",
+      "complete_object_locator": "0x91a92c",
+      "first_method": "0x59de20",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8bb7bc",
+      "complete_object_locator": "0x91a940",
+      "first_method": "0x59d7b0",
+      "subobject_offset": 0
+    }
+  ],
+  "TRadarMapCompassLarge": [
+    {
+      "vtable": "0x8bb6d0",
+      "complete_object_locator": "0x91a8c0",
+      "first_method": "0x59de30",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8bb6dc",
+      "complete_object_locator": "0x91a8d4",
+      "first_method": "0x59dd00",
+      "subobject_offset": 0
+    }
+  ],
+  "TRadarMapFrame": [
+    {
+      "vtable": "0x8bb8f8",
+      "complete_object_locator": "0x91a994",
+      "first_method": "0x59e3c0",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8bb904",
+      "complete_object_locator": "0x91a9a8",
+      "first_method": "0x59dff0",
+      "subobject_offset": 0
+    }
+  ],
+  "TRadarMapMainMenu": [
+    {
+      "vtable": "0x8c2c90",
+      "complete_object_locator": "0x91c51c",
+      "first_method": "0x69a350",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8c2cb8",
+      "complete_object_locator": "0x91c530",
+      "first_method": "0x5d39b0",
+      "subobject_offset": 0
+    }
+  ],
+  "TRadarMapManager": [
+    {
+      "vtable": "0x8c2cfc",
+      "complete_object_locator": "0x91c57c",
+      "first_method": "0x5d4080",
+      "subobject_offset": 0
+    }
+  ],
+  "TRadarMapMaskDisplayer": [
+    {
+      "vtable": "0x8c2d94",
+      "complete_object_locator": "0x91c60c",
+      "first_method": "0x5d5fe0",
+      "subobject_offset": 0
+    }
+  ],
+  "TRadarMapObject": [
+    {
+      "vtable": "0x8c2c3c",
+      "complete_object_locator": "0x91c4d4",
+      "first_method": "0x5d2b20",
+      "subobject_offset": 0
+    }
+  ],
+  "TRadarMapParts": [
+    {
+      "vtable": "0x8c2c0c",
+      "complete_object_locator": "0x91c48c",
+      "first_method": "0x5d27a0",
+      "subobject_offset": 0
+    }
+  ],
+  "TRadarMapPlayerDirection": [
+    {
+      "vtable": "0x8c2d2c",
+      "complete_object_locator": "0x91c5c4",
+      "first_method": "0x5d5a70",
+      "subobject_offset": 0
+    }
+  ],
+  "TRateDispWindow": [
+    {
+      "vtable": "0x8ecd3c",
+      "complete_object_locator": "0x922824",
+      "first_method": "0x6b47d0",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8ecd44",
+      "complete_object_locator": "0x922838",
+      "first_method": "0x6b3280",
+      "subobject_offset": 0
+    }
+  ],
+  "TRouletteMenu": [
+    {
+      "vtable": "0x8ed3cc",
+      "complete_object_locator": "0x922a64",
+      "first_method": "0x6b6cf0",
+      "subobject_offset": 640
+    },
+    {
+      "vtable": "0x8ed3d4",
+      "complete_object_locator": "0x922a78",
+      "first_method": "0x6b5e10",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8ed3fc",
+      "complete_object_locator": "0x922a8c",
+      "first_method": "0x6b5860",
+      "subobject_offset": 0
+    }
+  ],
+  "TSaveWindow": [
+    {
+      "vtable": "0x8bfda0",
+      "complete_object_locator": "0x91c028",
+      "first_method": "0x5c9620",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8bfdac",
+      "complete_object_locator": "0x91c03c",
+      "first_method": "0x5c8df0",
+      "subobject_offset": 0
+    }
+  ],
+  "TSaveWindowCtrl": [
+    {
+      "vtable": "0x8bff00",
+      "complete_object_locator": "0x91c094",
+      "first_method": "0x5cb550",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8bff0c",
+      "complete_object_locator": "0x91c0a8",
+      "first_method": "0x5c9ea0",
+      "subobject_offset": 0
+    }
+  ],
+  "TServerLineWindow": [
+    {
+      "vtable": "0x8b6c9c",
+      "complete_object_locator": "0x918f54",
+      "first_method": "0x5721d0",
+      "subobject_offset": 0
+    }
+  ],
+  "TShadowMap": [
+    {
+      "vtable": "0x8c2aec",
+      "complete_object_locator": "0x91c2c0",
+      "first_method": "0x5d0530",
+      "subobject_offset": 0
+    }
+  ],
+  "TShopMenuBase": [
+    {
+      "vtable": "0x8e81dc",
+      "complete_object_locator": "0x91f0ac",
+      "first_method": "0x69a350",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8e8204",
+      "complete_object_locator": "0x91f0c0",
+      "first_method": "0x645780",
+      "subobject_offset": 0
+    }
+  ],
+  "TSlotMachineCounterWindow": [
+    {
+      "vtable": "0x8ec8b8",
+      "complete_object_locator": "0x9224dc",
+      "first_method": "0x516ff0",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8ec8e0",
+      "complete_object_locator": "0x9224f0",
+      "first_method": "0x6b12d0",
+      "subobject_offset": 0
+    }
+  ],
+  "TSlotMenu": [
+    {
+      "vtable": "0x8ed5ec",
+      "complete_object_locator": "0x922b50",
+      "first_method": "0x6b80f0",
+      "subobject_offset": 640
+    },
+    {
+      "vtable": "0x8ed5f4",
+      "complete_object_locator": "0x922b64",
+      "first_method": "0x69a350",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8ed61c",
+      "complete_object_locator": "0x922b78",
+      "first_method": "0x6b72b0",
+      "subobject_offset": 0
+    }
+  ],
+  "TStatusDispMainMenuRight": [
+    {
+      "vtable": "0x8bd9d4",
+      "complete_object_locator": "0x91b488",
+      "first_method": "0x5b2bd0",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8bd9dc",
+      "complete_object_locator": "0x91b49c",
+      "first_method": "0x5b2670",
+      "subobject_offset": 0
+    }
+  ],
+  "TSuccessionWindowCtrl": [
+    {
+      "vtable": "0x8bffe4",
+      "complete_object_locator": "0x91c0f8",
+      "first_method": "0x5cb430",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8c000c",
+      "complete_object_locator": "0x91c10c",
+      "first_method": "0x5cad30",
+      "subobject_offset": 0
+    }
+  ],
+  "TSystemWindow": [
+    {
+      "vtable": "0x8c5fdc",
+      "complete_object_locator": "0x91dcbc",
+      "first_method": "0x5fb5d0",
+      "subobject_offset": 0
+    }
+  ],
+  "TTransScrollWindow": [
+    {
+      "vtable": "0x8c6034",
+      "complete_object_locator": "0x91dcf0",
+      "first_method": "0x5fb9a0",
+      "subobject_offset": 0
+    }
+  ],
+  "TTransWindow": [
+    {
+      "vtable": "0x8c607c",
+      "complete_object_locator": "0x91dd58",
+      "first_method": "0x5fc050",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowAP": [
+    {
+      "vtable": "0x8b6374",
+      "complete_object_locator": "0x918bc8",
+      "first_method": "0x56ea20",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8b644c",
+      "complete_object_locator": "0x918bdc",
+      "first_method": "0x56c050",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowAPHelp": [
+    {
+      "vtable": "0x8b667c",
+      "complete_object_locator": "0x918cc8",
+      "first_method": "0x56f4c0",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8b6754",
+      "complete_object_locator": "0x918cdc",
+      "first_method": "0x56ec20",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowAPSmallHelp": [
+    {
+      "vtable": "0x8b6598",
+      "complete_object_locator": "0x918c60",
+      "first_method": "0x56f4d0",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8b65a4",
+      "complete_object_locator": "0x918c74",
+      "first_method": "0x56f240",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowActionPalette": [
+    {
+      "vtable": "0x8b6174",
+      "complete_object_locator": "0x918b30",
+      "first_method": "0x56adb0",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowActive": [
+    {
+      "vtable": "0x8b5c34",
+      "complete_object_locator": "0x918778",
+      "first_method": "0x560100",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowActiveCtrl": [
+    {
+      "vtable": "0x8b5c2c",
+      "complete_object_locator": "0x918734",
+      "first_method": "0x5601e0",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowBlackList": [
+    {
+      "vtable": "0x8c8c94",
+      "complete_object_locator": "0x91e2a8",
+      "first_method": "0x61bb50",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8c8cbc",
+      "complete_object_locator": "0x91e2bc",
+      "first_method": "0x61b950",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowCP": [
+    {
+      "vtable": "0x8b67d4",
+      "complete_object_locator": "0x918d30",
+      "first_method": "0x571350",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8b68ac",
+      "complete_object_locator": "0x918d44",
+      "first_method": "0x56f870",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowCPCursor": [
+    {
+      "vtable": "0x8b6944",
+      "complete_object_locator": "0x918d98",
+      "first_method": "0x571460",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowCSD": [
+    {
+      "vtable": "0x8b5d38",
+      "complete_object_locator": "0x918830",
+      "first_method": "0x5643e0",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowCallbackEx": [
+    {
+      "vtable": "0x8b5c3c",
+      "complete_object_locator": "0x9187bc",
+      "first_method": "0x560450",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowCasinoCoin": [
+    {
+      "vtable": "0x8b8db8",
+      "complete_object_locator": "0x919a20",
+      "first_method": "0x582b60",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8b8dc4",
+      "complete_object_locator": "0x919a34",
+      "first_method": "0x5825d0",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowCasinoMeseta": [
+    {
+      "vtable": "0x8b8cd0",
+      "complete_object_locator": "0x9199b4",
+      "first_method": "0x582b70",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8b8cdc",
+      "complete_object_locator": "0x9199c8",
+      "first_method": "0x582a80",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowCharaMake": [
+    {
+      "vtable": "0x8bc6f0",
+      "complete_object_locator": "0x91af54",
+      "first_method": "0x5a8560",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowCharaMakeBack": [
+    {
+      "vtable": "0x8bc734",
+      "complete_object_locator": "0x91af9c",
+      "first_method": "0x5a8cf0",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8bc73c",
+      "complete_object_locator": "0x91afb0",
+      "first_method": "0x5a87a0",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowCharaMakeCore": [
+    {
+      "vtable": "0x8bc7d8",
+      "complete_object_locator": "0x91b018",
+      "first_method": "0x5a8e60",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8bc7e0",
+      "complete_object_locator": "0x91b02c",
+      "first_method": "0x5a8da0",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowCharaMakeEdit": [
+    {
+      "vtable": "0x8bc830",
+      "complete_object_locator": "0x91b060",
+      "first_method": "0x5ac910",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8bc838",
+      "complete_object_locator": "0x91b074",
+      "first_method": "0x5a9060",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowCharaMakeRace": [
+    {
+      "vtable": "0x8bcf40",
+      "complete_object_locator": "0x91b0c4",
+      "first_method": "0x5acba0",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8bcf48",
+      "complete_object_locator": "0x91b0d8",
+      "first_method": "0x5ac9b0",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowCommon": [
+    {
+      "vtable": "0x8b6f90",
+      "complete_object_locator": "0x919074",
+      "first_method": "0x573900",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8b6f9c",
+      "complete_object_locator": "0x919088",
+      "first_method": "0x5735a0",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowCommonActive": [
+    {
+      "vtable": "0x8b7194",
+      "complete_object_locator": "0x9190c4",
+      "first_method": "0x5746d0",
+      "subobject_offset": 184
+    },
+    {
+      "vtable": "0x8b719c",
+      "complete_object_locator": "0x9190d8",
+      "first_method": "0x5746c0",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8b71a4",
+      "complete_object_locator": "0x9190ec",
+      "first_method": "0x573a60",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowCompareItem": [
+    {
+      "vtable": "0x8bdff4",
+      "complete_object_locator": "0x91b650",
+      "first_method": "0x5b6630",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8bdffc",
+      "complete_object_locator": "0x91b664",
+      "first_method": "0x5b5ea0",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowCore": [
+    {
+      "vtable": "0x8b5c54",
+      "complete_object_locator": "0x918800",
+      "first_method": "0x563ca0",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowCtrl": [
+    {
+      "vtable": "0x8b5d40",
+      "complete_object_locator": "0x918878",
+      "first_method": "0x564870",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowCursor": [
+    {
+      "vtable": "0x8b7330",
+      "complete_object_locator": "0x919130",
+      "first_method": "0x574f90",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8b733c",
+      "complete_object_locator": "0x919144",
+      "first_method": "0x574900",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowCustomPut": [
+    {
+      "vtable": "0x8c60d4",
+      "complete_object_locator": "0x91dd8c",
+      "first_method": "0x5fc2b0",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowData": [],
+  "TWindowDataCallback": [
+    {
+      "vtable": "0x8b5d7c",
+      "complete_object_locator": "0x9188c0",
+      "first_method": "0x565b10",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowDialog": [
+    {
+      "vtable": "0x8b74f4",
+      "complete_object_locator": "0x919198",
+      "first_method": "0x575760",
+      "subobject_offset": 184
+    },
+    {
+      "vtable": "0x8b74fc",
+      "complete_object_locator": "0x9191ac",
+      "first_method": "0x575750",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8b7504",
+      "complete_object_locator": "0x9191c0",
+      "first_method": "0x575340",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowEventCallback": [
+    {
+      "vtable": "0x882ebc",
+      "complete_object_locator": "0x90a480",
+      "first_method": "0x69a350",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowFPS": [
+    {
+      "vtable": "0x8bb300",
+      "complete_object_locator": "0x91a758",
+      "first_method": "0x59b670",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8bb30c",
+      "complete_object_locator": "0x91a76c",
+      "first_method": "0x59b2d0",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowFortuneSlip": [
+    {
+      "vtable": "0x8edce0",
+      "complete_object_locator": "0x923100",
+      "first_method": "0x6bfe40",
+      "subobject_offset": 184
+    },
+    {
+      "vtable": "0x8edce8",
+      "complete_object_locator": "0x923114",
+      "first_method": "0x6bfe30",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8edcf4",
+      "complete_object_locator": "0x923128",
+      "first_method": "0x6bf970",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowItem": [
+    {
+      "vtable": "0x8b7680",
+      "complete_object_locator": "0x919224",
+      "first_method": "0x57da90",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowKey": [
+    {
+      "vtable": "0x8b9a4c",
+      "complete_object_locator": "0x919ef4",
+      "first_method": "0x58b4c0",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8b9a54",
+      "complete_object_locator": "0x919f08",
+      "first_method": "0x58ad10",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowKeyCtrl": [
+    {
+      "vtable": "0x8b9974",
+      "complete_object_locator": "0x919ea8",
+      "first_method": "0x58b3c0",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowLevelUp": [
+    {
+      "vtable": "0x8baadc",
+      "complete_object_locator": "0x91a45c",
+      "first_method": "0x595a60",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8baae4",
+      "complete_object_locator": "0x91a470",
+      "first_method": "0x595750",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowLevelUpDelay": [
+    {
+      "vtable": "0x8baaac",
+      "complete_object_locator": "0x91a414",
+      "first_method": "0x5959e0",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowList": [
+    {
+      "vtable": "0x8b7688",
+      "complete_object_locator": "0x919268",
+      "first_method": "0x57b8b0",
+      "subobject_offset": 184
+    },
+    {
+      "vtable": "0x8b7690",
+      "complete_object_locator": "0x91927c",
+      "first_method": "0x57b8a0",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8b769c",
+      "complete_object_locator": "0x919290",
+      "first_method": "0x578ca0",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowLockOn": [
+    {
+      "vtable": "0x8bb440",
+      "complete_object_locator": "0x91a7c0",
+      "first_method": "0x59b980",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowLockOnInfo": [
+    {
+      "vtable": "0x8bb480",
+      "complete_object_locator": "0x91a808",
+      "first_method": "0x59d1b0",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8bb48c",
+      "complete_object_locator": "0x91a81c",
+      "first_method": "0x59bc90",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowMailAddressList": [
+    {
+      "vtable": "0x8c8d00",
+      "complete_object_locator": "0x91e308",
+      "first_method": "0x61c760",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8c8d28",
+      "complete_object_locator": "0x91e31c",
+      "first_method": "0x61c530",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowMailList": [
+    {
+      "vtable": "0x8c8d70",
+      "complete_object_locator": "0x91e368",
+      "first_method": "0x61cc10",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8c8d98",
+      "complete_object_locator": "0x91e37c",
+      "first_method": "0x61c970",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowMailMessage": [
+    {
+      "vtable": "0x8c8dd8",
+      "complete_object_locator": "0x91e3c8",
+      "first_method": "0x61d200",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowMessage": [
+    {
+      "vtable": "0x8b78c0",
+      "complete_object_locator": "0x91930c",
+      "first_method": "0x57c290",
+      "subobject_offset": 184
+    },
+    {
+      "vtable": "0x8b78c8",
+      "complete_object_locator": "0x919320",
+      "first_method": "0x57c280",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8b78d4",
+      "complete_object_locator": "0x919334",
+      "first_method": "0x57bb90",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowMessage2": [
+    {
+      "vtable": "0x8b7a50",
+      "complete_object_locator": "0x91937c",
+      "first_method": "0x57c4b0",
+      "subobject_offset": 184
+    },
+    {
+      "vtable": "0x8b7a58",
+      "complete_object_locator": "0x919390",
+      "first_method": "0x57c4a0",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8b7a64",
+      "complete_object_locator": "0x9193a4",
+      "first_method": "0x57c3c0",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowMessageNI": [
+    {
+      "vtable": "0x8b7c10",
+      "complete_object_locator": "0x919450",
+      "first_method": "0x57cce0",
+      "subobject_offset": 184
+    },
+    {
+      "vtable": "0x8b7c18",
+      "complete_object_locator": "0x919464",
+      "first_method": "0x57ccd0",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8b7c24",
+      "complete_object_locator": "0x919478",
+      "first_method": "0x57c4f0",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowMsgManager": [
+    {
+      "vtable": "0x8b7be0",
+      "complete_object_locator": "0x919408",
+      "first_method": "0x57c5c0",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowMyParty": [
+    {
+      "vtable": "0x8ebfdc",
+      "complete_object_locator": "0x921f0c",
+      "first_method": "0x6a81d0",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowNumber": [
+    {
+      "vtable": "0x8babf4",
+      "complete_object_locator": "0x91a4c8",
+      "first_method": "0x595c50",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowNumberDelay": [
+    {
+      "vtable": "0x8baccc",
+      "complete_object_locator": "0x91a514",
+      "first_method": "0x5959e0",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowOneShotCSD": [
+    {
+      "vtable": "0x8b5da4",
+      "complete_object_locator": "0x918924",
+      "first_method": "0x567770",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8b5dac",
+      "complete_object_locator": "0x918938",
+      "first_method": "0x567650",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowPage": [
+    {
+      "vtable": "0x8b7db4",
+      "complete_object_locator": "0x9194dc",
+      "first_method": "0x57d5a0",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8b7dbc",
+      "complete_object_locator": "0x9194f0",
+      "first_method": "0x596800",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowPlayerCtrl": [
+    {
+      "vtable": "0x8b5e84",
+      "complete_object_locator": "0x9189bc",
+      "first_method": "0x567d20",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowPossessionParam": [
+    {
+      "vtable": "0x8bba0c",
+      "complete_object_locator": "0x91a9fc",
+      "first_method": "0x59f020",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8bba14",
+      "complete_object_locator": "0x91aa10",
+      "first_method": "0x59ea70",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowResultCommon": [
+    {
+      "vtable": "0x8bf6fc",
+      "complete_object_locator": "0x91be00",
+      "first_method": "0x5c5e80",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8bf704",
+      "complete_object_locator": "0x91be14",
+      "first_method": "0x5c4e00",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowResultRanking": [
+    {
+      "vtable": "0x8bf88c",
+      "complete_object_locator": "0x91be70",
+      "first_method": "0x5c7370",
+      "subobject_offset": 184
+    },
+    {
+      "vtable": "0x8bf894",
+      "complete_object_locator": "0x91be84",
+      "first_method": "0x5c7360",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8bf89c",
+      "complete_object_locator": "0x91be98",
+      "first_method": "0x5c6560",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowResultSection": [
+    {
+      "vtable": "0x8bfa20",
+      "complete_object_locator": "0x91bef8",
+      "first_method": "0x5c8180",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8bfa2c",
+      "complete_object_locator": "0x91bf0c",
+      "first_method": "0x5c74f0",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowResultTotal": [
+    {
+      "vtable": "0x8bfbb8",
+      "complete_object_locator": "0x91bf6c",
+      "first_method": "0x5c8a00",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8bfbc4",
+      "complete_object_locator": "0x91bf80",
+      "first_method": "0x5c82e0",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowScreen": [
+    {
+      "vtable": "0x8b5eec",
+      "complete_object_locator": "0x918a04",
+      "first_method": "0x5686e0",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowSelect": [
+    {
+      "vtable": "0x8b7f48",
+      "complete_object_locator": "0x919548",
+      "first_method": "0x57e990",
+      "subobject_offset": 184
+    },
+    {
+      "vtable": "0x8b7f50",
+      "complete_object_locator": "0x91955c",
+      "first_method": "0x57e980",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8b7f5c",
+      "complete_object_locator": "0x919570",
+      "first_method": "0x57da60",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowSelectClock": [
+    {
+      "vtable": "0x8e9a84",
+      "complete_object_locator": "0x91fe9c",
+      "first_method": "0x669790",
+      "subobject_offset": 184
+    },
+    {
+      "vtable": "0x8e9a8c",
+      "complete_object_locator": "0x91feb0",
+      "first_method": "0x669780",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8e9a94",
+      "complete_object_locator": "0x91fec4",
+      "first_method": "0x669280",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowSelectNumber": [
+    {
+      "vtable": "0x8b827c",
+      "complete_object_locator": "0x919644",
+      "first_method": "0x57ffb0",
+      "subobject_offset": 184
+    },
+    {
+      "vtable": "0x8b8284",
+      "complete_object_locator": "0x919658",
+      "first_method": "0x57ffa0",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8b828c",
+      "complete_object_locator": "0x91966c",
+      "first_method": "0x57ecd0",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowSelectNumberCoin": [
+    {
+      "vtable": "0x8b80e8",
+      "complete_object_locator": "0x9195b8",
+      "first_method": "0x57ffd0",
+      "subobject_offset": 184
+    },
+    {
+      "vtable": "0x8b80f0",
+      "complete_object_locator": "0x9195cc",
+      "first_method": "0x57ffc0",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8b80fc",
+      "complete_object_locator": "0x9195e0",
+      "first_method": "0x57f760",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowSelectSirent": [
+    {
+      "vtable": "0x8b85e0",
+      "complete_object_locator": "0x919758",
+      "first_method": "0x580180",
+      "subobject_offset": 184
+    },
+    {
+      "vtable": "0x8b85e8",
+      "complete_object_locator": "0x91976c",
+      "first_method": "0x580170",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8b85f4",
+      "complete_object_locator": "0x919780",
+      "first_method": "0x580090",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowSelectStar": [
+    {
+      "vtable": "0x8b840c",
+      "complete_object_locator": "0x9196b4",
+      "first_method": "0x57ff90",
+      "subobject_offset": 184
+    },
+    {
+      "vtable": "0x8b8414",
+      "complete_object_locator": "0x9196c8",
+      "first_method": "0x57ff80",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8b841c",
+      "complete_object_locator": "0x9196dc",
+      "first_method": "0x57fc80",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowServerName": [
+    {
+      "vtable": "0x8b8b04",
+      "complete_object_locator": "0x9198f8",
+      "first_method": "0x582b90",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8b8b0c",
+      "complete_object_locator": "0x91990c",
+      "first_method": "0x582330",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowShopName": [
+    {
+      "vtable": "0x8bbb14",
+      "complete_object_locator": "0x91aa64",
+      "first_method": "0x59f4a0",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8bbb1c",
+      "complete_object_locator": "0x91aa78",
+      "first_method": "0x59f250",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowSort": [
+    {
+      "vtable": "0x8b8770",
+      "complete_object_locator": "0x9197e4",
+      "first_method": "0x5804e0",
+      "subobject_offset": 184
+    },
+    {
+      "vtable": "0x8b8778",
+      "complete_object_locator": "0x9197f8",
+      "first_method": "0x5804d0",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8b8784",
+      "complete_object_locator": "0x91980c",
+      "first_method": "0x580390",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowStatusBase": [
+    {
+      "vtable": "0x8bad34",
+      "complete_object_locator": "0x91a55c",
+      "first_method": "0x57d5a0",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8bad3c",
+      "complete_object_locator": "0x91a570",
+      "first_method": "0x596800",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowStatusItem": [
+    {
+      "vtable": "0x8baea4",
+      "complete_object_locator": "0x91a5cc",
+      "first_method": "0x57d5a0",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8baeac",
+      "complete_object_locator": "0x91a5e0",
+      "first_method": "0x596800",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowStatusPlayer": [
+    {
+      "vtable": "0x8bb014",
+      "complete_object_locator": "0x91a640",
+      "first_method": "0x598bd0",
+      "subobject_offset": 216
+    },
+    {
+      "vtable": "0x8bb01c",
+      "complete_object_locator": "0x91a654",
+      "first_method": "0x598bc0",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8bb024",
+      "complete_object_locator": "0x91a668",
+      "first_method": "0x598160",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowStatusProduct": [
+    {
+      "vtable": "0x8bb18c",
+      "complete_object_locator": "0x91a6e4",
+      "first_method": "0x59aa60",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8bb194",
+      "complete_object_locator": "0x91a6f8",
+      "first_method": "0x599070",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowStopWatch": [
+    {
+      "vtable": "0x8bfd4c",
+      "complete_object_locator": "0x91bfe0",
+      "first_method": "0x5c8a10",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowTextInput": [
+    {
+      "vtable": "0x8b8974",
+      "complete_object_locator": "0x919870",
+      "first_method": "0x581130",
+      "subobject_offset": 184
+    },
+    {
+      "vtable": "0x8b897c",
+      "complete_object_locator": "0x919884",
+      "first_method": "0x581120",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8b8984",
+      "complete_object_locator": "0x919898",
+      "first_method": "0x5806c0",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowTitle": [
+    {
+      "vtable": "0x8b8be8",
+      "complete_object_locator": "0x919964",
+      "first_method": "0x582b80",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8b8bf4",
+      "complete_object_locator": "0x919978",
+      "first_method": "0x581da0",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowWaitServer": [
+    {
+      "vtable": "0x8ecbbc",
+      "complete_object_locator": "0x9226ac",
+      "first_method": "0x6b22a0",
+      "subobject_offset": 32
+    },
+    {
+      "vtable": "0x8ecbc4",
+      "complete_object_locator": "0x9226c0",
+      "first_method": "0x6b21e0",
+      "subobject_offset": 0
+    }
+  ],
+  "TWindowYesNo": [
+    {
+      "vtable": "0x8b8f28",
+      "complete_object_locator": "0x919aa4",
+      "first_method": "0x582f70",
+      "subobject_offset": 280
+    },
+    {
+      "vtable": "0x8b8f50",
+      "complete_object_locator": "0x919ab8",
+      "first_method": "0x583030",
+      "subobject_offset": 184
+    },
+    {
+      "vtable": "0x8b8f58",
+      "complete_object_locator": "0x919acc",
+      "first_method": "0x583020",
+      "subobject_offset": 136
+    },
+    {
+      "vtable": "0x8b8f64",
+      "complete_object_locator": "0x919ae0",
+      "first_method": "0x582f00",
+      "subobject_offset": 0
+    }
+  ]
+}

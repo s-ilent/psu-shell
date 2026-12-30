@@ -1,0 +1,10 @@
+owner	base_or_type	offset	type	meaning	evidence
+TShadowMap	[0xD5E8EC]	0x30	pointer	auxiliary transform resource	0x5D04DA; 0x5D07CB; 0x5D0593
+TShadowMap	[0xD5E8EC]	0x34	DWORD	saved render context	0x5D091E; 0x5D1028
+TShadowMap	[0xD5E8EC]	0x40	matrix region	shadow transform	0x5D087C; 0x4D9F98; 0x54EEC8
+TShadowMap	[0xD5E8EC]	0x80	pointer	saved render target surface	0x5D097F; 0x5D0FBC; 0x5D0FEC
+TShadowMap	[0xD5E8EC]	0x84	pointer	saved depth surface	0x5D0943; 0x5D0FF2; 0x5D1022
+TShadowMap	[0xD5E8EC]	0x88	DWORD	SHADOW_LEVEL	0x5D04EF; 0x5D061D
+TShadowMap	[0xD5E8EC]	0x8C	DWORD	SHADOW_OBJ; downstream unresolved	0x5D04FB
+TShadowMap	[0xD5E8EC]	0x90	DWORD	SHADOW_TARGET; downstream unresolved	0x5D0507
+TPartyClient	[0xD5DDB0]	0x34	6 records of 0xC0 bytes	party records; per-record +4 compared against identity	0x502A23; 0x504C4E

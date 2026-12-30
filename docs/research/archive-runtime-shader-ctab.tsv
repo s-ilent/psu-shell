@@ -1,0 +1,31 @@
+slot_name_associations	stage	fnv1a	ctab_descriptors_name_register_set_index_count_rowsxcols_elements
+0:ShadowPlayerRigid	vs	C6A7DD32	u_MtxWVP:2:12:4:4x4[1]
+0:ShadowPlayerRigid,1:ShadowPlayerBone	ps	F17EEE4D	
+1:ShadowPlayerBone	vs	B629BBCD	u_MtxBone:2:67:16:4x4[4];u_MtxVP:2:20:4:4x4[1]
+2:SceneC1T0	vs	53BCA4FA	u_MtxV:2:4:4:4x4[1];u_MtxW:2:0:4:4x4[1];u_MtxWVP:2:12:4:4x4[1]
+2:SceneC1T0	ps	12245DD2	s_Smp:3:0:4:1x1[4]
+3:SceneC2T0	vs	114284F2	u_MtxV:2:4:4:4x4[1];u_MtxW:2:0:4:4x4[1];u_MtxWVP:2:12:4:4x4[1]
+3:SceneC2T0	ps	657AD10E	s_Smp:3:0:4:1x1[4]
+4:SceneC1T1,13:SceneC2T1Add	vs	B0C0ED12	u_MtxV:2:4:4:4x4[1];u_MtxW:2:0:4:4x4[1];u_MtxWVP:2:12:4:4x4[1];u_UVOffset:2:33:1:1x2[1]
+4:SceneC1T1,11:SceneT1,13:SceneC2T1Add	ps	AAF6D94A	s_Smp:3:0:4:1x1[4]
+5:SceneC2T1	vs	37351A4F	u_MtxV:2:4:4:4x4[1];u_MtxW:2:0:4:4x4[1];u_MtxWVP:2:12:4:4x4[1];u_UVOffset:2:33:1:1x2[4]
+5:SceneC2T1	ps	1F25E532	s_Smp:3:0:4:1x1[4]
+6:SceneC1T2,12:SceneUserMatCallback	vs	A82FCD8A	u_Material_Ambient:2:29:1:1x4[1];u_Material_Diffuse:2:28:1:1x4[1];u_MtxV:2:4:4:4x4[1];u_MtxW:2:0:4:4x4[1];u_MtxWVP:2:12:4:4x4[1];u_UVOffset:2:33:1:1x4[1]
+6:SceneC1T2	ps	D35C08C0	s_Smp:3:0:4:1x1[4]
+7:SceneC1T2_Desert	vs	11DD0A6F	u_Material_Ambient:2:29:1:1x4[1];u_MtxV:2:4:4:4x4[1];u_MtxW:2:0:4:4x4[1];u_MtxWVP:2:12:4:4x4[1];u_UVOffset:2:33:1:1x4[1]
+7:SceneC1T2_Desert,8:SceneC2T2	ps	C8BD4A32	s_Smp:3:0:4:1x1[4]
+8:SceneC2T2	vs	EAEFAFEB	u_MtxV:2:4:4:4x4[1];u_MtxW:2:0:4:4x4[1];u_MtxWVP:2:12:4:4x4[1];u_UVOffset:2:33:1:1x4[1]
+9:SceneN	vs	1D480A25	u_Light:2:39:12:1x28[8];u_MtxV:2:4:4:4x4[1];u_MtxW:2:0:4:4x4[1];u_MtxWV:2:16:3:4x4[1];u_MtxWVP:2:12:4:4x4[1]
+9:SceneN	ps	5FD8A91B	s_Smp:3:0:4:1x1[4]
+10:SceneT1N	vs	8485166D	u_Light:2:39:12:1x28[8];u_MtxV:2:4:4:4x4[1];u_MtxW:2:0:4:4x4[1];u_MtxWV:2:16:3:4x4[1];u_MtxWVP:2:12:4:4x4[1];u_UVOffset:2:33:1:1x2[4]
+10:SceneT1N	ps	C46334CF	s_Smp:3:0:4:1x1[4]
+11:SceneT1	vs	3A8A054A	u_Material_Ambient:2:29:1:1x4[1];u_MtxV:2:4:4:4x4[1];u_MtxW:2:0:4:4x4[1];u_MtxWVP:2:12:4:4x4[1];u_UVOffset:2:33:1:1x2[4]
+12:SceneUserMatCallback	ps	9738C5B9	s_Smp:3:0:4:1x1[4]
+14:VelocityPlayerRigid	vs	15CD9384	u_MtxP:2:8:4:4x4[1];u_MtxV:2:4:3:4x4[1];u_MtxVP:2:20:4:4x4[1];u_MtxWV:2:16:4:4x4[1]
+14:VelocityPlayerRigid,15:VelocityPlayerBone	ps	F7571319	
+15:VelocityPlayerBone	vs	C04ACAF2	u_MtxBone:2:67:16:4x4[4];u_MtxBone2:2:39:16:4x4[4];u_MtxV:2:4:3:4x4[1];u_MtxVP:2:20:4:4x4[1]
+16:VelocityMap,18:GlareSecondStage	vs	1E77B78A	
+16:VelocityMap	ps	EBD3B9A5	s_Smp:3:0:2:1x1[4]
+17:GlareFirstStage	vs	FC5A564E	
+17:GlareFirstStage	ps	AE3289D5	s_Smp:3:0:1:1x1[4];u_UVOffset:2:0:8:1x2[8]
+18:GlareSecondStage	ps	849BD759	s_Smp:3:0:2:1x1[4]

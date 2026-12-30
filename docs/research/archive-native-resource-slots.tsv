@@ -1,0 +1,105 @@
+slot_hex	name_pointer_entry_va	default_name	callback_0_va	callback_1_va	archive_filename_match
+00	0096A9F0				empty
+01	0096A9F4	su_en_hum_share.nbl			exact
+02	0096A9F8	su_en_hum_gob_share.nbl			not-listed
+03	0096A9FC	su_en_hum_gob_mot_1.nbl			exact
+04	0096AA00	su_en_hum_gob_mot_1_tn.nbl			exact
+05	0096AA04	su_en_hum_gob_mot_2.nbl			not-listed
+06	0096AA08	su_en_hum_gob_mot_3.nbl			not-listed
+07	0096AA0C	su_en_hum_gob_mot_4.nbl			exact
+08	0096AA10	su_en_hum_gob_mot_4_tn.nbl			exact
+09	0096AA14	su_en_hum_gob_new_1.nbl			exact
+0A	0096AA18	su_en_hum_gob_new_1_tn.nbl			exact
+0B	0096AA1C	su_en_hum_gob_new_2.nbl			not-listed
+0C	0096AA20	su_en_hum_gob_new_3.nbl			not-listed
+0D	0096AA24	su_en_hum_gob_new_4.nbl			not-listed
+0E	0096AA28	su_en_hum_gob_parm_1.nbl			exact
+0F	0096AA2C	su_en_hum_gob_parm_1_tn.nbl			exact
+10	0096AA30	su_en_hum_gob_parm_1_tf.nbl			exact
+11	0096AA34	su_en_hum_gob_parm_1_ti.nbl			exact
+12	0096AA38	su_en_hum_gob_parm_2.nbl			not-listed
+13	0096AA3C	su_en_hum_gob_parm_3.nbl			not-listed
+14	0096AA40	su_en_hum_gob_parm_4.nbl			not-listed
+15	0096AA44	su_en_hum_gob_del_2.nbl			exact
+16	0096AA48	su_en_quad_share.nbl			exact
+17	0096AA4C	su_en_quad_colt_share.nbl			exact
+18	0096AA50	su_en_quad_colt_parm_1.nbl			exact
+19	0096AA54	su_en_quad_colt_live_1.nbl			exact
+1A	0096AA58	su_en_quad_colt_super_1.nbl			exact
+1B	0096AA5C	ga_ItemParam.nbl	004C9C90	004C9CB0	exact
+1C	0096AA60	stg01.nbl			not-listed
+1D	0096AA64	stg02.nbl			not-listed
+1E	0096AA68	stg03.nbl			not-listed
+1F	0096AA6C	stg04.nbl			not-listed
+20	0096AA70	WindowFukidasi.nbl			not-listed
+21	0096AA74	WindowInlineFukidasi.nbl			not-listed
+22	0096AA78	WindowStatus.nbl			not-listed
+23	0096AA7C	de_font.nbl	004B62E0	005E9310	exact
+24	0096AA80	ga_Text_J.nbl	00556470	005564C0	exact
+25	0096AA84	ga_Text_AE.nbl	00556470	005564C0	exact
+26	0096AA88	ga_Text_BE.nbl	00556470	005564C0	not-listed
+27	0096AA8C	ga_Text_F.nbl	00556470	005564C0	exact
+28	0096AA90	ga_Text_G.nbl	00556470	005564C0	exact
+29	0096AA94	ga_Text_S.nbl	00556470	005564C0	not-listed
+2A	0096AA98	ga_Text_I.nbl	00556470	005564C0	not-listed
+2B	0096AA9C	ga_Text_K.nbl	00556470	005564C0	not-listed
+2C	0096AAA0	ga_Text_CS.nbl	00556470	005564C0	not-listed
+2D	0096AAA4	ga_Text_CT.nbl	00556470	005564C0	not-listed
+2E	0096AAA8	ga_title.nbl	005E9310	005E9310	exact
+2F	0096AAAC	ga_screenshot.nbl	00648BF0	00648C00	exact
+30	0096AAB0	ga_window.nbl	00567560	00567570	exact
+31	0096AAB4	ga_window_cm.nbl	005A81A0	005A81B0	exact
+32	0096AAB8	ga_gameover.nbl	00647BC0	00647BD0	exact
+33	0096AABC	Lensflare.nbl	004A1100	004A1170	not-listed
+34	0096AAC0	ga_ParticleCommonGa.nbl	00638ED0	00638F40	exact
+35	0096AAC4	su_ParticleCommonSu.nbl	00638ED0	00638F40	exact
+36	0096AAC8	ypdEvent.nbl	004B3A20	004B3A50	not-listed
+37	0096AACC	de_loading.nbl	005D17F0	005D1800	exact
+38	0096AAD0	CommonModel.nbl	005FCCD0	005FCD20	not-listed
+39	0096AAD4	xf_DC_map_palm.nbl			exact
+3A	0096AAD8	xf_DC_map_motwob.nbl			exact
+3B	0096AADC	xf_DC_map_newdyz.nbl			exact
+3C	0096AAE0	xf_DC_map_icon.nbl	006A1430	006A1450	exact
+3D	0096AAE4	xf_DC_map_icon_w.nbl	006A1430	006A1450	exact
+3E	0096AAE8	ga_apc_chara.nbl	0060B070	005E9310	exact
+3F	0096AAEC	ga_apc_param.nbl	0060BA40	005E9310	exact
+40	0096AAF0	ga_apc_itempack.nbl	0060BA90	005E9310	exact
+41	0096AAF4	ga_apc_result.nbl	0060BAE0	005E9310	exact
+42	0096AAF8	xf_result.nbl	005C1DB0	005C1DC0	exact
+43	0096AAFC	xf_result_w.nbl	005C1DB0	005C1DC0	exact
+44	0096AB00	de_ending_J.nbl	00473CF0	00473D40	exact
+45	0096AB04	de_ending_AE.nbl	00473CF0	00473D40	exact
+46	0096AB08	de_ending_BE.nbl	00473CF0	00473D40	exact
+47	0096AB0C	de_ending_F.nbl	00473CF0	00473D40	exact
+48	0096AB10	de_ending_G.nbl	00473CF0	00473D40	exact
+49	0096AB14	de_ending_S.nbl	00473CF0	00473D40	exact
+4A	0096AB18	de_ending_I.nbl	00473CF0	00473D40	exact
+4B	0096AB1C	de_ending_K.nbl	00473CF0	00473D40	exact
+4C	0096AB20	de_ending_CS.nbl	00473CF0	00473D40	exact
+4D	0096AB24	de_ending_CT.nbl	00473CF0	00473D40	exact
+4E	0096AB28	de_staff_roll.nbl	004722E0	00472310	exact
+4F	0096AB2C	de_ending_logo.nbl	00472D20	00472DD0	exact
+50	0096AB30	xa_endroll01.nbl	0064F5E0	0064F600	exact
+51	0096AB34	xa_endroll02.nbl	0064F5E0	0064F600	exact
+52	0096AB38	xa_endroll03.nbl	0064F5E0	0064F600	exact
+53	0096AB3C	xa_endroll04.nbl	0064F5E0	0064F600	exact
+54	0096AB40	xa_endroll05.nbl	0064F5E0	0064F600	exact
+55	0096AB44	xa_endroll06.nbl	0064F5E0	0064F600	exact
+56	0096AB48	xa_endroll07.nbl	0064F5E0	0064F600	exact
+57	0096AB4C	xa_endroll08.nbl	0064F5E0	0064F600	exact
+58	0096AB50	xa_endroll09.nbl	0064F5E0	0064F600	exact
+59	0096AB54	xa_endroll10.nbl	0064F5E0	0064F600	exact
+5A	0096AB58	xa_endroll11.nbl	0064F5E0	0064F600	exact
+5B	0096AB5C	xa_moreyokoku01.nbl	0064F5E0	0064F600	exact
+5C	0096AB60	xa_moreyokoku02.nbl	0064F5E0	0064F600	exact
+5D	0096AB64	xa_moreyokoku03.nbl	0064F5E0	0064F600	exact
+5E	0096AB68	xa_moreyokoku04.nbl	0064F5E0	0064F600	exact
+5F	0096AB6C	xa_moreyokoku05.nbl	0064F5E0	0064F600	exact
+60	0096AB70	xa_moreyokoku06.nbl	0064F5E0	0064F600	exact
+61	0096AB74	xa_moreyokoku07.nbl	0064F5E0	0064F600	exact
+62	0096AB78	xa_moreyokoku08.nbl	0064F5E0	0064F600	exact
+63	0096AB7C	xa_moreyokoku09.nbl	0064F5E0	0064F600	exact
+64	0096AB80	xa_moreyokoku10.nbl	0064F5E0	0064F600	exact
+65	0096AB84	xa_moreyokoku11.nbl	0064F5E0	0064F600	exact
+66	0096AB88	xa_moreyokoku12.nbl	0064F5E0	0064F600	exact
+67	0096AB8C	ga_shader.nbl	006CBFC0	006CC170	exact

@@ -1,0 +1,336 @@
+{
+  "file": "baseline720.exe",
+  "sha256": "5d75f808f56ca6a50ed9cea3cc537a35cd9def0e08f5f1e79e8c50b3a439250b",
+  "image_base": "0x400000",
+  "image_size": "0xab0000",
+  "timestamp": "0x0",
+  "sections": [
+    {
+      "name": ".text",
+      "rva": "0x1000",
+      "virtual_size": "0x450000",
+      "file_size": "0x44f800",
+      "flags": "0xe0000020",
+      "sha256": "3356b4addfb55ebad4c371c1d68d41bd6980b61d3793ccaed7ad55159f642642"
+    },
+    {
+      "name": "",
+      "rva": "0x451000",
+      "virtual_size": "0x2000",
+      "file_size": "0x2000",
+      "flags": "0xe0000020",
+      "sha256": "8a89c26278f61f263ccfacceb94482df2e84599812a00576567fe180671614b7"
+    },
+    {
+      "name": ".data",
+      "rva": "0x453000",
+      "virtual_size": "0xdc000",
+      "file_size": "0xdbe00",
+      "flags": "0xe0000020",
+      "sha256": "ce55bc944120a5f83bfc8cd9549d6375dfc8f3e4fb1b03aca35407f1eaa95d3d"
+    },
+    {
+      "name": "",
+      "rva": "0x52f000",
+      "virtual_size": "0x568000",
+      "file_size": "0x81000",
+      "flags": "0xe0000020",
+      "sha256": "5e050ca9a40549621f4d21dad74a19da45cc3f58f07b76cc95250575408069c8"
+    },
+    {
+      "name": ".rsrc",
+      "rva": "0xa97000",
+      "virtual_size": "0x2000",
+      "file_size": "0x2000",
+      "flags": "0xe0000020",
+      "sha256": "cd4d27337635feaa7af42b48a1f8b2c7f01e81492ac469e8ba65e36ccc0fb201"
+    },
+    {
+      "name": ".data",
+      "rva": "0xa99000",
+      "virtual_size": "0x12000",
+      "file_size": "0x11e00",
+      "flags": "0xe0000020",
+      "sha256": "f7ca7ea2290438a2eebdaae8685c5e800644a787c636ae4220161a85c3dee4f5"
+    },
+    {
+      "name": ".adata",
+      "rva": "0xaab000",
+      "virtual_size": "0x1000",
+      "file_size": "0x0",
+      "flags": "0xe0000020",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": ".idata",
+      "rva": "0xaac000",
+      "virtual_size": "0x2000",
+      "file_size": "0x1a00",
+      "flags": "0xe0000020",
+      "sha256": "5c0bade40e6108e3e649fb9e6cb897457c0da914043f3aff9b9ac3a1d64c3cfe"
+    },
+    {
+      "name": ".",
+      "rva": "0xaae000",
+      "virtual_size": "0x2000",
+      "file_size": "0x1400",
+      "flags": "0xe0000020",
+      "sha256": "8c87bb10a39bba0f8864a847faa37d690cf6dfb0dd5aa94791da30b24f41cd1a"
+    }
+  ],
+  "reference": "97241f5e8a61e1a07da4d9269f393b98b06c22ffc5ca44297a3e34949e016f32",
+  "function_candidates": {
+    "SCREEN_SIZE_GETTER": {
+      "reference": "0x761150",
+      "pattern": "two absolute globals masked",
+      "matches": [
+        "0x761150"
+      ]
+    },
+    "SCREEN_SIZE_WRAPPER": {
+      "reference": "0x753bd0",
+      "pattern": "32 exact bytes",
+      "matches": [
+        "0x753bd0"
+      ]
+    },
+    "SAFE_AREA_OFFSET": {
+      "reference": "0x5645c0",
+      "pattern": "32 exact bytes",
+      "matches": [
+        "0x5645c0"
+      ]
+    },
+    "CSD_SET_CANVAS": {
+      "reference": "0x785580",
+      "pattern": "32 exact bytes",
+      "matches": [
+        "0x785580"
+      ]
+    },
+    "CSD_UPDATE": {
+      "reference": "0x493660",
+      "pattern": "32 exact bytes",
+      "matches": [
+        "0x493660"
+      ]
+    },
+    "CSD_DRAW_PROJECT": {
+      "reference": "0x784170",
+      "pattern": "32 exact bytes",
+      "matches": [
+        "0x784170"
+      ]
+    },
+    "DRAW_2D_VERTICES": {
+      "reference": "0x71d160",
+      "pattern": "32 exact bytes",
+      "matches": [
+        "0x71d160"
+      ]
+    },
+    "TEXT_WRAPPER": {
+      "reference": "0x5672a0",
+      "pattern": "32 exact bytes",
+      "matches": [
+        "0x5672a0"
+      ]
+    },
+    "TEXT_LAYOUT": {
+      "reference": "0x4b8090",
+      "pattern": "32 exact bytes",
+      "matches": [
+        "0x4b8090"
+      ]
+    },
+    "FONT_ENQUEUE": {
+      "reference": "0x4b6f10",
+      "pattern": "32 exact bytes",
+      "matches": [
+        "0x4b6f10"
+      ]
+    },
+    "ICON_ENQUEUE": {
+      "reference": "0x5c0b60",
+      "pattern": "32 exact bytes",
+      "matches": [
+        "0x5c0b60"
+      ]
+    },
+    "CSD_FIND_ELEMENT": {
+      "reference": "0x782420",
+      "pattern": "32 exact bytes",
+      "matches": [
+        "0x782420"
+      ]
+    },
+    "BUBBLE_DRAW_FUNCTION": {
+      "reference": "0x584d60",
+      "pattern": "32 exact bytes",
+      "matches": [
+        "0x584d60"
+      ]
+    }
+  },
+  "rtti_name_candidates": {
+    "TWindowCore": [
+      "0x9aade0"
+    ],
+    "TWindowCSD": [
+      "0x9ab014"
+    ],
+    "TWindowScreen": [
+      "0x9ab0cc"
+    ],
+    "TSaveWindow": [
+      "0x9ac29c"
+    ],
+    "TWindowTitle": [
+      "0x9ab554"
+    ],
+    "TFukidasiBase": [
+      "0x9ab5c4"
+    ],
+    "TFukidasiNormal": [
+      "0x9ab61c"
+    ],
+    "TQuestUnitTelop": [
+      "0x9ad8b4"
+    ],
+    "TRadarMap": [
+      "0x9abab4"
+    ],
+    "TRadarMapCompass": [
+      "0x9abaf0"
+    ],
+    "TRadarMapFrame": [
+      "0x9abb10"
+    ],
+    "TRadarMapMaskDisplayer": [
+      "0x9ac500"
+    ]
+  },
+  "rtti_vtable_candidates": {
+    "TWindowCore": [
+      {
+        "vtable": "0x8b5c54",
+        "complete_object_locator": "0x918800",
+        "first_method": "0x563ca0",
+        "subobject_offset": 0
+      }
+    ],
+    "TWindowCSD": [
+      {
+        "vtable": "0x8b5d38",
+        "complete_object_locator": "0x918830",
+        "first_method": "0x5643e0",
+        "subobject_offset": 0
+      }
+    ],
+    "TWindowScreen": [
+      {
+        "vtable": "0x8b5eec",
+        "complete_object_locator": "0x918a04",
+        "first_method": "0x5686e0",
+        "subobject_offset": 0
+      }
+    ],
+    "TSaveWindow": [
+      {
+        "vtable": "0x8bfda0",
+        "complete_object_locator": "0x91c028",
+        "first_method": "0x5c9620",
+        "subobject_offset": 136
+      },
+      {
+        "vtable": "0x8bfdac",
+        "complete_object_locator": "0x91c03c",
+        "first_method": "0x5c8df0",
+        "subobject_offset": 0
+      }
+    ],
+    "TWindowTitle": [
+      {
+        "vtable": "0x8b8be8",
+        "complete_object_locator": "0x919964",
+        "first_method": "0x582b80",
+        "subobject_offset": 136
+      },
+      {
+        "vtable": "0x8b8bf4",
+        "complete_object_locator": "0x919978",
+        "first_method": "0x581da0",
+        "subobject_offset": 0
+      }
+    ],
+    "TFukidasiBase": [
+      {
+        "vtable": "0x8b91e4",
+        "complete_object_locator": "0x919bb0",
+        "first_method": "0x583bd0",
+        "subobject_offset": 0
+      }
+    ],
+    "TFukidasiNormal": [
+      {
+        "vtable": "0x8b9384",
+        "complete_object_locator": "0x919c8c",
+        "first_method": "0x586f30",
+        "subobject_offset": 0
+      }
+    ],
+    "TQuestUnitTelop": [
+      {
+        "vtable": "0x8e8388",
+        "complete_object_locator": "0x91f21c",
+        "first_method": "0x648390",
+        "subobject_offset": 0
+      }
+    ],
+    "TRadarMap": [
+      {
+        "vtable": "0x8bb5ec",
+        "complete_object_locator": "0x91a874",
+        "first_method": "0x59d570",
+        "subobject_offset": 0
+      }
+    ],
+    "TRadarMapCompass": [
+      {
+        "vtable": "0x8bb7b4",
+        "complete_object_locator": "0x91a92c",
+        "first_method": "0x59de20",
+        "subobject_offset": 136
+      },
+      {
+        "vtable": "0x8bb7bc",
+        "complete_object_locator": "0x91a940",
+        "first_method": "0x59d7b0",
+        "subobject_offset": 0
+      }
+    ],
+    "TRadarMapFrame": [
+      {
+        "vtable": "0x8bb8f8",
+        "complete_object_locator": "0x91a994",
+        "first_method": "0x59e3c0",
+        "subobject_offset": 136
+      },
+      {
+        "vtable": "0x8bb904",
+        "complete_object_locator": "0x91a9a8",
+        "first_method": "0x59dff0",
+        "subobject_offset": 0
+      }
+    ],
+    "TRadarMapMaskDisplayer": [
+      {
+        "vtable": "0x8c2d94",
+        "complete_object_locator": "0x91c60c",
+        "first_method": "0x5d5fe0",
+        "subobject_offset": 0
+      }
+    ]
+  },
+  "warning": "Candidate addresses only. No compatibility claim; verify ABI, stack layouts, callers, vtables and object offsets independently."
+}

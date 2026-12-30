@@ -1,0 +1,10 @@
+owner	base_or_type	offset	type	meaning	evidence
+TShadowMap	[0xD5E8EC]	0x30	pointer	owned auxiliary object	0x5D04DA; 0x5D0588
+TShadowMap	[0xD5E8EC]	0x80	COM pointer	saved RT0	0x5D0988; 0x5D0FC5; 0x5D0FEC
+TShadowMap	[0xD5E8EC]	0x84	COM pointer	saved depth surface	0x5D0952; 0x5D0FFC; 0x5D1022
+TShadowMap	[0xD5E8EC]	0x88	DWORD	configured level	0x5D04EF; 0x5D061D
+TShadowMap	[0xD5E8EC]	0x8C	DWORD	SHADOW_OBJ copied value	0x5D04FB
+TShadowMap	[0xD5E8EC]	0x90	DWORD	SHADOW_TARGET copied value	0x5D0507
+TPartyClient	[0xD5DDB0]	0x38+0xC0*i	DWORD	membership comparison key for six records	0x504C4E
+TEnemyComponent	ECX	0x5C	embedded object	argument to level 4 rendering consumer	0x620A69
+world object	ECX	0x1A4	pointer	model gate in level 5 path	0x512BD3

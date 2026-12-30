@@ -1,0 +1,192 @@
+[
+  {
+    "index": 0,
+    "record": "0x895d30",
+    "name": "ShadowPlayerRigid",
+    "vs_version": "0xfffe0101",
+    "ps_version": "0xffff0200",
+    "flags": "0x18",
+    "vs_member": "0x8",
+    "ps_member": "0xc"
+  },
+  {
+    "index": 1,
+    "record": "0x895d40",
+    "name": "ShadowPlayerBone",
+    "vs_version": "0xfffe0101",
+    "ps_version": "0xffff0200",
+    "flags": "0x18",
+    "vs_member": "0x1c",
+    "ps_member": "0x20"
+  },
+  {
+    "index": 2,
+    "record": "0x895d50",
+    "name": "SceneC1T0",
+    "vs_version": "0xfffe0101",
+    "ps_version": "0xffff0200",
+    "flags": "0x18",
+    "vs_member": "0x30",
+    "ps_member": "0x34"
+  },
+  {
+    "index": 3,
+    "record": "0x895d60",
+    "name": "SceneC2T0",
+    "vs_version": "0xfffe0101",
+    "ps_version": "0xffff0200",
+    "flags": "0x18",
+    "vs_member": "0x44",
+    "ps_member": "0x48"
+  },
+  {
+    "index": 4,
+    "record": "0x895d70",
+    "name": "SceneC1T1",
+    "vs_version": "0xfffe0101",
+    "ps_version": "0xffff0200",
+    "flags": "0x18",
+    "vs_member": "0x58",
+    "ps_member": "0x5c"
+  },
+  {
+    "index": 5,
+    "record": "0x895d80",
+    "name": "SceneC2T1",
+    "vs_version": "0xfffe0101",
+    "ps_version": "0xffff0200",
+    "flags": "0x18",
+    "vs_member": "0x6c",
+    "ps_member": "0x70"
+  },
+  {
+    "index": 6,
+    "record": "0x895d90",
+    "name": "SceneC1T2",
+    "vs_version": "0xfffe0101",
+    "ps_version": "0xffff0200",
+    "flags": "0x18",
+    "vs_member": "0x80",
+    "ps_member": "0x84"
+  },
+  {
+    "index": 7,
+    "record": "0x895da0",
+    "name": "SceneC1T2_Desert",
+    "vs_version": "0xfffe0101",
+    "ps_version": "0xffff0200",
+    "flags": "0x18",
+    "vs_member": "0x94",
+    "ps_member": "0x98"
+  },
+  {
+    "index": 8,
+    "record": "0x895db0",
+    "name": "SceneC2T2",
+    "vs_version": "0xfffe0101",
+    "ps_version": "0xffff0200",
+    "flags": "0x18",
+    "vs_member": "0xa8",
+    "ps_member": "0xac"
+  },
+  {
+    "index": 9,
+    "record": "0x895dc0",
+    "name": "SceneN",
+    "vs_version": "0xfffe0101",
+    "ps_version": "0xffff0200",
+    "flags": "0x18",
+    "vs_member": "0xbc",
+    "ps_member": "0xc0"
+  },
+  {
+    "index": 10,
+    "record": "0x895dd0",
+    "name": "SceneT1N",
+    "vs_version": "0xfffe0101",
+    "ps_version": "0xffff0200",
+    "flags": "0x18",
+    "vs_member": "0xd0",
+    "ps_member": "0xd4"
+  },
+  {
+    "index": 11,
+    "record": "0x895de0",
+    "name": "SceneT1",
+    "vs_version": "0xfffe0101",
+    "ps_version": "0xffff0200",
+    "flags": "0x18",
+    "vs_member": "0xe4",
+    "ps_member": "0xe8"
+  },
+  {
+    "index": 12,
+    "record": "0x895df0",
+    "name": "SceneUserMatCallback",
+    "vs_version": "0xfffe0101",
+    "ps_version": "0xffff0200",
+    "flags": "0x18",
+    "vs_member": "0xf8",
+    "ps_member": "0xfc"
+  },
+  {
+    "index": 13,
+    "record": "0x895e00",
+    "name": "SceneC2T1Add",
+    "vs_version": "0xfffe0101",
+    "ps_version": "0xffff0200",
+    "flags": "0x18",
+    "vs_member": "0x10c",
+    "ps_member": "0x110"
+  },
+  {
+    "index": 14,
+    "record": "0x895e10",
+    "name": "VelocityPlayerRigid",
+    "vs_version": "0xfffe0101",
+    "ps_version": "0xffff0200",
+    "flags": "0x18",
+    "vs_member": "0x120",
+    "ps_member": "0x124"
+  },
+  {
+    "index": 15,
+    "record": "0x895e20",
+    "name": "VelocityPlayerBone",
+    "vs_version": "0xfffe0101",
+    "ps_version": "0xffff0200",
+    "flags": "0x18",
+    "vs_member": "0x134",
+    "ps_member": "0x138"
+  },
+  {
+    "index": 16,
+    "record": "0x895e30",
+    "name": "VelocityMap",
+    "vs_version": "0xfffe0101",
+    "ps_version": "0xffff0200",
+    "flags": "0x18",
+    "vs_member": "0x148",
+    "ps_member": "0x14c"
+  },
+  {
+    "index": 17,
+    "record": "0x895e40",
+    "name": "GlareFirstStage",
+    "vs_version": "0xfffe0101",
+    "ps_version": "0xffff0200",
+    "flags": "0x18",
+    "vs_member": "0x15c",
+    "ps_member": "0x160"
+  },
+  {
+    "index": 18,
+    "record": "0x895e50",
+    "name": "GlareSecondStage",
+    "vs_version": "0xfffe0101",
+    "ps_version": "0xffff0200",
+    "flags": "0x18",
+    "vs_member": "0x170",
+    "ps_member": "0x174"
+  }
+]

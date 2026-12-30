@@ -1,0 +1,31 @@
+kind,site,update,flags,origin,outer,primitive,format,samples,scaled,unscaled,small_visible_unscaled,transformed_offscreen,native_same_extent_candidates,native_scaled_extent_candidates,first_line,example_line,example_bounds,status
+raw vertices,0x004B60EA,,,,,1,1,3,3,0,0,0,0,0,239,239,"(280.0, 380.0, 282.0, 398.0)",transformed samples only
+font glyph,0x004B73DA,,,0x005672EF,0x0057BDA5,,,24,24,0,0,0,0,0,41,41,"(1801.5, 1073.0, 1814.5, 1090.0)",transformed samples only
+font glyph,0x004B75E5,,,0x004B7A94,0x005AB63A,,,6,6,0,0,6,0,0,212,212,"(39.5, 85.0, 52.5, 102.0)",transformed samples only; transformed off-screen sample
+font glyph,0x004B75E5,,,0x004B7A94,0x005AB8BE,,,6,6,0,0,6,0,0,216,216,"(208.0, 76.0, 222.0, 93.0)",transformed samples only; transformed off-screen sample
+font glyph,0x004B75E5,,,0x004B7A94,0x005A962E,,,6,6,0,0,6,0,0,224,224,"(26.5, 215.0, 37.5, 232.0)",transformed samples only; transformed off-screen sample
+font glyph,0x004B75E5,,,0x004C18C3,0x00000000,,,6,6,0,0,0,0,0,249,249,"(281.0, 381.0, 292.0, 398.0)",transformed samples only
+font glyph,0x004B75E5,,,0x004C1D49,0x00000000,,,6,6,0,0,0,0,0,241,241,"(263.0, 361.0, 270.0, 378.0)",transformed samples only
+font glyph,0x004B75E5,,,0x005672EF,0x0057BDA5,,,24,24,0,0,0,0,0,26,26,"(1790.5, 1072.0, 1803.5, 1089.0)",transformed samples only
+CSD vertices,0x005737B0,0x005736B6,0x00000000,,,,1,2,2,0,0,0,0,0,22,22,"(1785.5, 1065.0, 2034.5, 1095.0)",transformed samples only
+CSD vertices,0x005737B0,0x005736B6,0x00000000,,,,2,6,6,0,0,0,0,0,23,23,"(1785.5, 1065.0, 1801.5, 1095.0)",transformed samples only
+CSD vertices,0x005737B0,0x00573705,0x00000000,,,,1,1,1,0,0,0,0,0,86,86,"(1737.0, 1056.0, 2103.0, 1104.0)",transformed samples only
+CSD vertices,0x005737B0,0x00573705,0x00000000,,,,2,3,3,0,0,0,0,0,87,87,"(1737.0, 1056.0, 1753.0, 1104.0)",transformed samples only
+CSD vertices,0x005A8A36,0x005A89D5,0x00000018,,,,2,12,0,12,0,0,0,0,187,187,"(0.0, 0.0, 1996.8, 1228.8)",unscaled / may be intentional
+CSD vertices,0x005A8A36,0x005A89D5,0x00000018,,,,1,4,0,4,0,0,0,0,197,197,"(0.0, 0.0, 3840.0, 0.0)",unscaled / may be intentional
+CSD vertices,0x005ACADA,0x005ACAB4,0x00000018,,,,2,4,0,4,0,0,0,0,204,204,"(-3840.0, 1704.0, -2004.0, 1906.5)",unscaled / may be intentional
+CSD vertices,0x00649781,0x00649701,0x00000018,,,,2,20,0,20,0,0,0,0,100,100,"(0.0, 0.0, 1920.0, 1536.0)",unscaled / may be intentional
+CSD vertices,0x00649781,0x00649701,0x00000018,,,,1,4,0,4,0,0,0,0,116,116,"(0.0, 0.0, 3840.0, 2160.0)",unscaled / may be intentional
+CSD vertices,0x006497B0,0x00649714,0x00000018,,,,2,4,0,4,0,0,0,0,122,122,"(1152.0, 1593.0, 2688.0, 1737.0)",unscaled / may be intentional
+CSD vertices,0x0064A65A,0x0064A62A,0x00000018,,,,2,4,0,4,0,0,0,0,93,93,"(0.0, 0.0, 3840.0, 2160.0)",unscaled / may be intentional
+CSD vertices,0x0064DA4E,0x0064D187,0x00000018,,,,2,14,0,14,0,0,0,0,134,134,"(0.0, 0.0, 1920.0, 1536.0)",unscaled / may be intentional
+CSD vertices,0x0064DA4E,0x0064D187,0x00000018,,,,1,2,0,2,0,0,0,0,142,142,"(0.0, -39.0, 5760.0, -39.0)",unscaled / may be intentional
+CSD vertices,0x0064DA4E,0x0064D1DA,0x00000018,,,,2,10,0,10,0,0,0,0,162,162,"(0.0, 0.0, 1920.0, 1536.0)",unscaled / may be intentional
+CSD vertices,0x0064DA4E,0x0064D1DA,0x00000018,,,,1,2,0,2,0,0,0,0,166,166,"(0.0, -39.0, 5760.0, 249.0)",unscaled / may be intentional
+CSD vertices,0x0064DD20,0x0064DCF4,0x00000018,,,,2,4,0,4,0,0,0,0,151,151,"(984.0, 712.5, 2136.0, 793.5)",unscaled / may be intentional
+CSD vertices,0x0064DD20,0x0064DCB4,0x00000018,,,,1,3,0,3,0,0,0,0,156,156,"(1245.0, 847.5, 2595.0, 928.5)",unscaled / may be intentional
+CSD vertices,0x0064DD20,0x0064DCB4,0x00000018,,,,2,1,0,1,0,0,0,0,159,159,"(1344.0, 712.5, 2496.0, 793.5)",unscaled / may be intentional
+CSD vertices,0x0064DD20,0x00493BFA,0x80000014,,,,2,3,3,0,0,3,0,0,208,208,"(36.5, 84.0, 315.5, 84.0)",transformed samples only; transformed off-screen sample
+CSD vertices,0x0064DD20,0x00493BFA,0x80000014,,,,1,1,1,0,0,1,0,0,209,209,"(190.5, 84.0, 290.5, 84.0)",transformed samples only; transformed off-screen sample
+CSD vertices,0x0064DD20,0x005A93B8,0x80000014,,,,2,3,3,0,0,0,0,0,231,231,"(219.0, 378.0, 498.0, 378.0)",transformed samples only
+CSD vertices,0x0064DD20,0x005A93B8,0x80000014,,,,1,1,1,0,0,0,0,0,232,232,"(373.0, 378.0, 473.0, 378.0)",transformed samples only

@@ -1,0 +1,20 @@
+# E44 — Gameplay correctness and supplemental formatting
+
+Base E43 `694db58a0f04ea9fbcfdb02ba7961978e0e7f609`. Formatting candidate `9e70891959a01abb12212029047b155d0d4ddb79` tree `d661545c00233420ed2acb7fbf2354e84a6e477c`. Exact tested combined code tree `945dd8164227ac31111bf2cf4b1f4d5e1e6cc9a2`, commit `cd5c1042f32552099c25b3b18c487ff8160378d2`. Local Git tree matches including exact three topic documentation blob references. Final receipt adds only guidance/documentation.
+
+- #173: native anisotropic minification with max=1 now upgraded on eligible textures, preserving native mag/mip/LOD and stronger settings, skipping unchanged setters. Both indexed paths share existing hook owner.
+- #176: SDF setup and restore track attempted changes, skip equal sampler values, retry restoration once, refuse unsafe native fallback after persistent failure; no successful glyph redraw. Not proof of the cause of the original zero-draw report.
+- #165: validate ownership before frame/record reads, validate immediate descriptors and finite ordinary receipts before projection; malformed submissions remain native. Preserved #156 formatting with four reconciled blobs. No extra patch, profile, setting, scheduler or dependency.
+- #156–160: 67 supplemental C/C++ sources/tests, 60 exact blobs and seven verified include-path adaptations. Individual hosted comparison jobs already completed before this task; no new Actions run or CI invoked during this integration. Retrieved pre-existing source artifact from run 48924850475 (download only), verified both inner archive checksums and exact candidate Git tree. No paid hosted build/validation started here.
+
+## Local validation
+
+Actual supplied AOTI offline and online reference identities verified. Zig 0.15.2, clang-cl/lld-link locally. No native Windows game execution. Full tests/test_framework.py actual mapped offline pass: 65,536 mixed configurations, 1,152 HighFPS, 64 camera, 12,288 admission pairs, rollback/late signature failure. Both generated claim manifests byte-identical to E43 (80c66b74ac0d77d3b1bc67e1e13b7e94a6c3bfbe99ad0847512bbebb572a992b / 37a469ea73ee83d11ec62d3f0fa7c4d850f6be2152fe5402dca57e6762152651). Graphics gate 4,096 combinations, 2,854 guard mutations, 143 unique claims pass. AF 26,400 policy cases, 42 mocked draws, x86 RET 28 and both native signatures pass. SDF 11 transaction scenarios, 1,000 unrelated draws, lookup cache and 2,253,900 outline checks pass. Spatial ASan/UBSan 10 boundary forwards including four inaccessible frames, 90 online contexts, 16 native-shaped submissions/10,017 ticks/six updates; actual mapped default/opt-in audio plans pass 7/12 rollback cases and original guard mutations. 40 x86 trampoline checks, 36 component checks, nine hygiene unit tests and strict hygiene pass.
+
+All five x86 standard targets freshly built (lean, normal/developer ImGui, GUI/console Settings). Normal/developer PE imports/export and actual panel/relocation verification; Settings exact 46,980-byte schema. Existing Microsoft include warning. No separate full formatting-only object comparison in this combined functional batch; no Windows performance, shader admission, sound playback or 120Hz acceptance claimed.
+
+## Package
+
+`psu-shell-e44-combined.zip`, 3,082,815 bytes, SHA256 `801682695681382b2f13d05c09e36cafd9db98ead0927c8bf7c050ea3376f418`. Normal proxy SHA256 `2a2a1b3ec5022403ce815048c8903890bd60b9aadc694271f3123f9453a2eb54`; developer (not shipped) `e004610b066ad89d475f4c71bce908c95b25e27ea6d81e5bf89a76981fe73417`; Settings GUI `a86cf5de6bae2d7df9a1698403aa9624b532d6a1c0c92002271c850c4a553e2d`. Pinned SDL3 x86 archive/license and exact Settings package verified, ZIP CRC and eight members, one INI byte-identical to E43. No optional backend bundled.
+
+Next prioritize #154/#163 UI and #153/#178 Settings; independently integrate gated native-rate candidate with #172 numeric ramp safety repairs before broad runtime acceptance. #155 forward executor and #152 camera basis remain separate. No expanded executable admission.

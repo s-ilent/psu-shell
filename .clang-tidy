@@ -1,0 +1,19 @@
+# Diagnostic baseline only; no automatic fixes or warning-as-error gate.
+Checks: >-
+  -*,
+  clang-analyzer-core.*,
+  clang-analyzer-unix.*,
+  clang-analyzer-cplusplus.*,
+  clang-analyzer-deadcode.*,
+  bugprone-sizeof-expression,
+  bugprone-suspicious-semicolon,
+  bugprone-misplaced-widening-cast,
+  bugprone-use-after-move,
+  performance-move-const-arg,
+  performance-unnecessary-copy-initialization,
+  readability-misleading-indentation
+WarningsAsErrors: ''
+HeaderFilterRegex: '(^|/)(core|modules|features|graphics/modules|graphics/features|settings|debug)/'
+ExcludeHeaderFilterRegex: '(^|/)(third_party|settings/imgui)/|_source\.inc$'
+SystemHeaders: false
+FormatStyle: none

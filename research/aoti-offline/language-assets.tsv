@@ -1,0 +1,7 @@
+id	standard	standard_de	standard_fr	wide	wide_de	wide_fr
+0x2E	ga_title.nbl	ga_title_ger.nbl	ga_title_fre.nbl	ga_title_w.nbl	ga_title_w_ger.nbl	ga_title_w_fre.nbl
+0x2F	ga_screenshot.nbl	ga_screenshot.nbl	ga_screenshot.nbl	ga_screenshot_w.nbl	ga_screenshot_w.nbl	ga_screenshot_w.nbl
+0x31	ga_window_cm.nbl	ga_window_cm_ger.nbl	ga_window_cm_fre.nbl	ga_window_cm_w.nbl	ga_window_cm_w_ger.nbl	ga_window_cm_w_fre.nbl
+0x32	ga_gameover.nbl	ga_gameover.nbl	ga_gameover.nbl	ga_gameover_w.nbl	ga_gameover_w.nbl	ga_gameover_w.nbl
+0x37	de_loading.nbl	de_loading_ger.nbl	de_loading_fre.nbl	de_loading_w.nbl	de_loading_w_ger.nbl	de_loading_w_fre.nbl
+0x30	ga_window.nbl	ga_window.nbl	ga_window.nbl	ga_window_w.nbl	ga_window_w.nbl	ga_window_w.nbl

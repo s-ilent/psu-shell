@@ -1,0 +1,12 @@
+# Shared architecture baseline — 2026-12-15
+
+Integrated production commit [b5161eae](https://github.com/s-ilent/psu-shell-dev/commit/b5161eabe60d96e291911cb6e4cd109e77758335), tree `247b4cb533fafe6e75c599bee7ee744cd293d99f`, on E47. Includes #190, #192, #197, #199 and #201 with integration-boundary and stale-fixture fixes. The subsequent stewardship and research-only commits do not alter the validated runtime.
+
+- Lean and ImGui x86 proxy, Settings GUI and console self-test cross-builds passed with clang-cl/lld-link and Zig 0.15.2. One proxy export and one INI; checked startup transaction and profile admission retained.
+- Existing exhaustive mapped framework suite passed all 65,536 mixed configurations against the pinned offline image SHA256 `97241f5e8a61e1a07da4d9269f393b98b06c22ffc5ca44297a3e34949e016f32`. Rollback, late signature rejection, feature ownership, disabled behavior and native input ABI checks passed; full controller/settings runner and restored UI/audio/camera/status regressions passed. See [integration receipt in #5](https://github.com/s-ilent/psu-shell-dev/issues/5#issuecomment-7721005184) for exact scope and counts.
+- Verified internal five-file ImGui candidate package: proxy, INI, Settings, pinned SDL3 binary and license. Original SDL release archive bytes were unavailable; package member hashes and upstream release metadata verified. No public release, native Windows gameplay, Windows-native cmd execution or historical capture-dependent tests claimed. Local source was reconstructed from verified historical archives and published blobs, not a complete documentation checkout.
+- #203 and #206 are separate pending G changes; #130 fixed-120 prototype remains experimental/frozen per Track B ADR and [handoff](https://github.com/s-ilent/psu-shell-dev/pull/130). Do not merge its test implementation into production. Normal HighFPS behavior unchanged.
+
+## Research-only follow-up
+
+#200 and #204 preserve the particle/velocity/DoF record and shared stewardship rules. #193 adds stage, pair, component, constant, native upload and fixed-function contract ledgers. The exact two read-only shader verifiers (`a608ef4f` and `572d0700`) were rerun on the pinned offline executable: ten selected upload ranges, 41 direct slot-shaped calls, seven defaults, four setter edges and nineteen stock manager records PASS. This does not establish all indirect producers, runtime reaching values, GPU parity or shader activation. No runtime code changed in this follow-up.

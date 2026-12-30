@@ -1,0 +1,53 @@
+{
+  "sites": [
+    {
+      "name": "INIT",
+      "va": "0x75e926",
+      "length": 22,
+      "original_hex": "6800c6a600ff15703185006808c6a600ff156c318500",
+      "description": "QPF and initial QPC"
+    },
+    {
+      "name": "READ_INTERVAL",
+      "va": "0x75e9d4",
+      "length": 19,
+      "original_hex": "8b0d14c6a600518b1510c6a60052e869cd0800",
+      "description": "Read interval and multiply by frame rate"
+    },
+    {
+      "name": "READ_COUNTER",
+      "va": "0x75e9fe",
+      "length": 27,
+      "original_hex": "8b1508c6a6008955f0a10cc6a6008945f48d4dd851ff156c318500",
+      "description": "Load saved counter and call QPC"
+    },
+    {
+      "name": "UPDATE",
+      "va": "0x75eb55",
+      "length": 28,
+      "original_hex": "8d45b050ff156c3185008b4db0890d08c6a6008b55b489150cc6a600",
+      "description": "Refresh and store native counter"
+    },
+    {
+      "name": "INTERVAL_WRITE",
+      "va": "0x75e988",
+      "length": 22,
+      "original_hex": "6a006a3c5250e8fdcd0800a310c6a600891514c6a600",
+      "description": "Divide by 60 and store interval"
+    },
+    {
+      "name": "RATE",
+      "va": "0x75b4ca",
+      "length": 12,
+      "original_hex": "b83c00000099f779048be55d",
+      "description": "60 divided by native divisor"
+    },
+    {
+      "name": "DISPATCH",
+      "va": "0x769d77",
+      "length": 5,
+      "original_hex": "e8c4bd0000",
+      "description": "Task calls pacing wrapper"
+    }
+  ]
+}

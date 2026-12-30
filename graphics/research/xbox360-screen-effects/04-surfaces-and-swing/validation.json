@@ -1,0 +1,25 @@
+{
+  "source_sha256": "7734e7b159e4771e827fd6571aafa6c5096ff2ea2841937df53127f256482eb4",
+  "disassembly_word_checks": 8663,
+  "unique_disassembly_words": 8049,
+  "code_words_scanned": 1556621,
+  "direct_resolve_calls": 31,
+  "reviewed_resolve_flag_sites": {
+    "8219BA5C": 0,
+    "8219BC44": 0,
+    "8219BD78": 0,
+    "8219BE08": 0,
+    "8219C1C4": 256,
+    "8219C314": 256,
+    "8219C3A8": 256,
+    "821F3028": 4,
+    "8219D670": 0,
+    "8219D7F0": 0,
+    "821A1418": 0,
+    "821A1618": 0
+  },
+  "resolve_model_cases": 60,
+  "swing_analytic_cases": 10000,
+  "selective_ideal_model_cases": 40000,
+  "notes": "Arithmetic and byte provenance only; no independent GPU or full PPC execution."
+}

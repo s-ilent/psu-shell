@@ -1,0 +1,15 @@
+va	original_hex	role	evidence
+7733D0	837dfc047d6e837dfc027c02ebe98b4dfc51e8394c0000	joystick bridge	loops four indices but processes only 0 and 1; calls accessor 778020
+7733F8	6a018b4dfc518b4df4e81a7cfeff6a018b55fc528b4df4e83c7cfeff8b45f8508b4dfc518b4df4e82c000000	presence and dispatch	passes the unchanged slot index to 75B020, 75B050 and 773450
+75B027	8b450869c01c0100008a4d0c8888dcb3a600	input presence write	A6B3DC + index * 11C
+75B057	8b450869c01c0100008a4d0c8888ddb3a600	input enabled write	A6B3DD + index * 11C
+75A7AC	837dfc040f8d7c0100008b4dfc69c91c01000081c1dcb3a600894dec8b55fc69d28400000081c24cb8a6008955e48b45fc69c0c00000000560baa600	logical input iteration	four entries; source 11C, auxiliary 84, output C0 byte strides
+75A563	8b8264baa600	indexed button getter	A6BA64 + index * C0
+75A593	8b8268baa600	indexed button getter	A6BA68 + index * C0
+75A65F	8b8c11f4baa600	indexed analog getter	A6BAF4 + index * C0 + analog index * 10
+48A44D	8b46445ba3ac9e9600	selector assignment	object +44 written to 969EAC; runtime value not established
+48FB60	a1ac9e960050e8d5a92c00	selector use	969EAC selects logical button record in 75A540
+48FCF4	e827a92c00	analog consumer	calls 75A620
+465A92	a1c8d0d50033f6	selector use	D5D0C8 loaded in button query path
+46A697	6a00e8d2fe2e00	fixed primary consumer	calls 75A570 with literal index 0
+969EAC	01000000	file-backed initializer	initial value 1; not proof of runtime slot 1 use

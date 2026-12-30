@@ -1,0 +1,45 @@
+site	target	kind	context
+0x762E2F	0x761D70	call	mouse wrapper construction
+0x761DD5	0x7751E0	call	DirectInput mouse holder construction
+0x76201E	0x775290	call	mouse device state read
+0x76207E	0x762500	call	absolute cursor client conversion
+0x760BD3	0x762DF0	call	mouse allocation
+0x760D0A	0x762F00	call	mouse state update
+0x763257	0x763190	call	mouse availability
+0x763266	0x548A50	call	inside-client flag
+0x7632C2	0x763250	call	get client position
+0x7621B4	0x753BD0	call	client to game dimensions
+0x762273	0x753BD0	call	game to client dimensions
+0x762112	0x7632F0	call	update position before warp
+0x476F61	0x548470	call	pointing system allocation
+0x4776BA	0x5484C0	call	frame pointing update
+0x5484ED	0x5487D0	call	world ray update
+0x5484FA	0x548680	call	rectangle dispatch update
+0x548510	0x548950	call	optional pointing debug
+0x54880B	0x7632B0	call	world ray screen coordinates
+0x548830	0x548520	call	world projection helper
+0x548841	0x489140	call	camera vector helper A
+0x54887C	0x489200	call	camera vector helper B
+0x52DF33	0x5485B0	call	world vector A consumer
+0x52DF44	0x5485F0	call	world vector B consumer
+0x548689	0x548750	call	pointing event mask
+0x5486A6	0x7632B0	call	rectangle screen coordinates
+0x5486C3	0x548AA0	call	event rectangle list
+0x54870B	0x548AA0	call	continuous rectangle list
+0x5486D4	0x548BF0	call	event list cleanup
+0x54871C	0x548BF0	call	continuous list cleanup
+0x548B0A	0x548A70	call	copy callback rectangle
+0x548BFD	0x548BF0	call	recursive list cleanup
+0x556DCC	0x4934D0	call	subtitle project creation
+0x556E03	0x493720	call	sub_title resource setup
+0x5570F9	0x782420	call	font cast lookup
+0x557140	0x785690	call	font cast position
+0x557159	0x4B9FE0	call	subtitle text measurement
+0x55717A	0x4892E0	call	camera depth parameters
+0x557186	0x4B7B30	call	layout defaults
+0x557204	0x5672A0	call	subtitle text layout; return 0x557209
+0x557298	0x784170	call	subtitle project draw
+0x55703A	0x493660	call	subtitle CSD update
+0x55728D	0x7855F0	call	set project depth
+0x5572A2	0x7855F0	call	restore project depth
+0x785699	0x789190	call	cast position calculation

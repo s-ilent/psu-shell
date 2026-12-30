@@ -1,0 +1,16 @@
+PASS generated reference rgba=0.600000 0.400000 0.200000 0.750000 max_error=0
+PASS shared neutral rgba=0.600000 0.400000 0.200000 0.750000 max_error=0
+PASS generated reference rgba=0.600000 0.400000 0.200000 0.750000 max_error=0
+PASS shared neutral rgba=0.600000 0.400000 0.200000 0.750000 max_error=0
+PASS generated reference rgba=0.523200 0.348800 0.174400 0.750000 max_error=5.9604645e-08
+PASS shared neutral rgba=0.523200 0.348800 0.174400 0.750000 max_error=0
+PASS generated reference rgba=0.600000 0.400000 0.200000 0.750000 max_error=0
+PASS shared neutral rgba=0.600000 0.400000 0.200000 0.750000 max_error=0
+PASS geometry rgba=1.000000 1.000000 1.000000 0.750000 max_error=0
+PASS AO visibility rgba=0.210000 0.140000 0.070000 0.750000 max_error=0
+PASS AO visibility rgba=0.405765 0.270510 0.135255 0.750000 max_error=0
+PASS AO visibility rgba=0.600000 0.400000 0.200000 0.750000 max_error=0
+PASS alpha reject rgba=0.000000 0.000000 0.000000 0.000000 max_error=0
+PASS alpha admit rgba=0.600000 0.400000 0.200000 1.000000 max_error=0
+PASS geometry depth reject rgba=0.000000 0.000000 0.000000 0.000000 max_error=0
+PASS 61440 component comparisons (32x32 interior per draw)

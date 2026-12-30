@@ -1,0 +1,93 @@
+[
+  {
+    "name": "pal_skin_male00.bin",
+    "string_addresses": [
+      "0x907650"
+    ],
+    "code_reference_operands": [
+      "0x99ecf4"
+    ],
+    "data_reference_operands": []
+  },
+  {
+    "name": "pal_skin_male01.bin",
+    "string_addresses": [
+      "0x90763c"
+    ],
+    "code_reference_operands": [
+      "0x99ecf8",
+      "0xe99f0c"
+    ],
+    "data_reference_operands": []
+  },
+  {
+    "name": "pal_skin_male02.bin",
+    "string_addresses": [
+      "0x907628"
+    ],
+    "code_reference_operands": [
+      "0x99ecfc"
+    ],
+    "data_reference_operands": []
+  },
+  {
+    "name": "pal_skin_female00.bin",
+    "string_addresses": [
+      "0x907694"
+    ],
+    "code_reference_operands": [
+      "0x99ece8"
+    ],
+    "data_reference_operands": []
+  },
+  {
+    "name": "pal_skin_female01.bin",
+    "string_addresses": [
+      "0x90767c"
+    ],
+    "code_reference_operands": [
+      "0x99ecec"
+    ],
+    "data_reference_operands": []
+  },
+  {
+    "name": "pal_skin_female02.bin",
+    "string_addresses": [
+      "0x907664"
+    ],
+    "code_reference_operands": [
+      "0x99ecf0"
+    ],
+    "data_reference_operands": []
+  },
+  {
+    "name": "pal_skin_android00.bin",
+    "string_addresses": [
+      "0x9076dc"
+    ],
+    "code_reference_operands": [
+      "0x99ecdc"
+    ],
+    "data_reference_operands": []
+  },
+  {
+    "name": "pal_skin_android01.bin",
+    "string_addresses": [
+      "0x9076c4"
+    ],
+    "code_reference_operands": [
+      "0x99ece0"
+    ],
+    "data_reference_operands": []
+  },
+  {
+    "name": "pal_skin_android02.bin",
+    "string_addresses": [
+      "0x9076ac"
+    ],
+    "code_reference_operands": [
+      "0x99ece4"
+    ],
+    "data_reference_operands": []
+  }
+]

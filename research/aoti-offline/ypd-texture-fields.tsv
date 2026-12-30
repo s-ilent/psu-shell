@@ -1,0 +1,14 @@
+owner	base_or_vtable	offset	type	meaning	evidence
+YPD atlas object	0x00863CEC	0x08	pointer	Resource interface	0x007CB7D9
+YPD atlas object	0x00863CEC	0x0C	pointer	Resolved texture handle	0x007CB811
+YPD atlas object	0x00863CEC	0x10	pointer	Authored descriptor	0x007CB7DC
+YPD atlas object	0x00863CEC	0x14	pointer	Authored range array at descriptor+0x0C	0x007CB7DF
+YPD atlas object	0x00863CEC	0x18	i32	Mutable cached index; initialized -1	0x007CB814
+YPD atlas object	0x00863CEC	0x24	pointer	Evaluated 40-byte UV cell array	0x007CBB63;0x007CC0CD
+YPD texture handle	allocated	0x00	pointer	Native texture list	0x004AEB5C
+YPD texture handle	allocated	0x04	i32	Native texture index	0x004AEBDE
+Native texture list	list	0x00	i32	Record count	0x004AEC23
+Native texture list	list	0x04	pointer	96-byte record array	0x004AEC27;0x004AEC31
+Native texture record	96-byte stride	0x1C	u16	Width	0x004AEC9E
+Native texture record	96-byte stride	0x1E	u16	Height	0x004AECAB
+Native texture record	96-byte stride	0x20	pointer	D3D texture passed to bind owner	0x0071EBD8

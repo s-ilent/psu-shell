@@ -1,0 +1,5 @@
+# BL01a — Native playtest diagnostic follow-up
+
+User's new psu-graphics/psu-graphics-trace.log confirms optical bloom active: five levels, 22 passes, strength 35, 8x MSAA. 17 sampled bloom GPU times in latest session: median 677 us, range 21–2113 us (not all timings establish a completed bloom draw). No authored glow receipt in log. Existing glow_captures/uses were only in explicit detailed frame capture, not ordinary logs; cannot infer zero from their absence.
+
+The new log path is psu-graphics/psu-graphics-trace.log relative to game directory, not the historical root-level file. Tell testers this explicitly. Add candidate-only ordinary periodic optical bloom status every 600 frames while enabled, including native entry/arm/departure/attempt/capture/use counts, source dimensions/format/MSAA and last admission/copy outcome. Also log first successful capture and first successful consumption. No new render pass, shader arithmetic, ownership, hook or admission policy changes; use this receipt to decide the next actual glow correction. No claim of nonzero glow energy based only on a successful copy.

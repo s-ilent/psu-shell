@@ -1,0 +1,135 @@
+kind,site,update,flags,origin,outer,primitive,format,samples,scaled,unscaled,small_visible_unscaled,transformed_offscreen,native_same_extent_candidates,native_scaled_extent_candidates,first_line,example_line,example_bounds,status
+CSD vertices,0x005727F2,0x005727A7,0x00000000,,,,2,76,60,16,16,0,16,0,931,931,"(2082.0, 1103.0, 2092.0, 1110.0)",mixed outcomes; review: small unscaled geometry
+raw vertices,0x0059AF06,,,,,1,2,3,0,3,3,0,3,0,1404,1404,"(726.14, 1169.55, 770.15, 1213.56)",review: small unscaled geometry
+CSD vertices,0x00493707,0x0059E1FE,0x10000004,,,,1,12,0,12,12,0,0,0,2177,2177,"(3424.0, 162.0, 3552.0, 290.0)",review: small unscaled geometry
+CSD vertices,0x00493707,0x0059DA58,0x10000004,,,,1,9,0,9,6,0,0,0,2144,2223,"(3417.6, 219.07, 3558.4, 232.93)",review: small unscaled geometry
+font glyph,0x004B73DA,,,0x005672EF,0x0059F489,,,6,0,6,6,0,0,0,1580,1580,"(297.0, 170.0, 309.0, 187.0)",review: unscaled glyphs
+font glyph,0x004B73DA,,,0x005672EF,0x0059ED4A,,,6,0,6,6,0,0,0,1586,1586,"(3356.0, 170.0, 3372.0, 187.0)",review: unscaled glyphs
+font glyph,0x004B73DA,,,0x005672EF,0x0059EFEC,,,6,0,6,6,0,0,0,1592,1592,"(3535.0, 170.0, 3547.0, 187.0)",review: unscaled glyphs
+font glyph,0x004B73DA,,,0x005672EF,0x00557209,,,6,0,6,6,0,0,0,2197,2197,"(1918.0, 1166.0, 1925.0, 1183.0)",review: unscaled glyphs
+font glyph,0x004B73DA,,,0x005FC146,0x00000000,,,6,0,6,6,0,0,0,2165,2165,"(1326.0, 984.0, 1342.0, 1001.0)",review: unscaled glyphs
+font glyph,0x004B75E5,,,0x004B7A94,0x00000000,,,6,0,6,6,0,0,0,1114,1114,"(39.5, 85.0, 52.5, 102.0)",review: unscaled glyphs
+font glyph,0x004B75E5,,,0x005672EF,0x0059F489,,,6,0,6,6,0,0,0,1559,1559,"(296.0, 169.0, 308.0, 186.0)",review: unscaled glyphs
+font glyph,0x004B75E5,,,0x005672EF,0x0059ED4A,,,6,0,6,6,0,0,0,1565,1565,"(3355.0, 169.0, 3371.0, 186.0)",review: unscaled glyphs
+font glyph,0x004B75E5,,,0x005672EF,0x0059EFEC,,,6,0,6,6,0,0,0,1571,1571,"(3534.0, 169.0, 3546.0, 186.0)",review: unscaled glyphs
+font glyph,0x004B75E5,,,0x005672EF,0x00557209,,,6,0,6,6,0,0,0,2198,2198,"(1917.0, 1165.0, 1924.0, 1182.0)",review: unscaled glyphs
+font glyph,0x004B75E5,,,0x005FC146,0x00000000,,,6,0,6,6,0,0,0,2166,2166,"(1325.0, 983.0, 1341.0, 1000.0)",review: unscaled glyphs
+CSD vertices,0x0059EC2E,0x0059EBA4,0x10000004,,,,2,4,0,4,4,0,0,0,1556,1556,"(3347.0, 162.0, 3355.0, 192.0)",review: small unscaled geometry
+CSD vertices,0x0059F380,0x0059EBA4,0x80000004,,,,2,4,0,4,4,0,0,0,1552,1552,"(288.0, 162.0, 296.0, 192.0)",review: small unscaled geometry
+CSD vertices,0x00493707,0x0059DA58,0x10000004,,,,2,3,0,3,3,0,0,0,2183,2183,"(3522.0, 260.0, 3552.0, 290.0)",review: small unscaled geometry
+raw vertices,0x005D59C7,,,,,0,1,3,0,3,3,0,0,0,2182,2182,"(3765.98, 362.0, 3834.68, 422.01)",review: small unscaled geometry
+raw vertices,0x005D62F6,,,,,1,1,3,0,3,3,0,0,0,2142,2142,"(3426.0, 0.0, 3550.0, 164.0)",review: small unscaled geometry
+CSD vertices,0x00493707,0x006A9682,0x00000000,,,,2,4,4,0,0,0,0,0,1940,1940,"(3104.33, 208.0, 3284.33, 344.0)",transformed samples only
+CSD vertices,0x00493707,0x006A9682,0x00000000,,,,1,4,4,0,0,0,0,0,1941,1941,"(3104.33, 208.0, 3284.33, 344.0)",transformed samples only
+raw vertices,0x004A3762,,,,,1,2,3,0,3,0,0,0,0,2354,2354,"(886.54, 7481.77, 13376.62, 19971.85)",unscaled / may be intentional
+raw vertices,0x004B38B2,,,,,1,1,3,0,3,0,0,0,0,2232,2232,"(0.0, 2080.0, 3840.0, 2160.0)",unscaled / may be intentional
+font glyph,0x004B73DA,,,0x004B7A94,0x0050BA98,,,24,24,0,0,0,0,0,1435,1435,"(3128.77, 528.56, 3140.77, 545.56)",transformed samples only
+font glyph,0x004B73DA,,,0x004B7AE1,0x006485D8,,,6,6,0,0,0,0,0,1411,1411,"(445.3, 183.5, 458.3, 200.5)",transformed samples only
+font glyph,0x004B73DA,,,0x005672EF,0x0057BDA5,,,24,24,0,0,0,0,0,791,791,"(1801.5, 1073.0, 1814.5, 1090.0)",transformed samples only
+font glyph,0x004B73DA,,,0x005672EF,0x005C90F7,,,6,6,0,0,0,0,0,996,996,"(391.5, 256.0, 404.5, 273.0)",transformed samples only
+font glyph,0x004B73DA,,,0x005672EF,0x005C8FE2,,,6,6,0,0,0,0,0,1002,1002,"(322.0, 466.0, 334.0, 483.0)",transformed samples only
+font glyph,0x004B73DA,,,0x005672EF,0x005C9014,,,6,6,0,0,0,0,0,1007,1007,"(564.0, 466.0, 575.0, 483.0)",transformed samples only
+font glyph,0x004B73DA,,,0x005672EF,0x005C908E,,,6,6,0,0,0,0,0,1010,1010,"(506.0, 502.0, 518.0, 519.0)",transformed samples only
+font glyph,0x004B73DA,,,0x005672EF,0x0057668F,,,12,12,0,0,0,0,0,1206,1206,"(2039.0, 1113.0, 2050.0, 1130.0)",transformed samples only
+font glyph,0x004B73DA,,,0x005672EF,0x00593789,,,6,6,0,0,6,0,0,1285,1285,"(52.0, 1939.0, 61.25, 1952.0)",transformed samples only; transformed off-screen sample
+font glyph,0x004B73DA,,,0x005672EF,0x0056F0E2,,,6,6,0,0,0,0,0,1316,1316,"(3374.75, 1940.0, 3383.25, 1953.0)",transformed samples only
+font glyph,0x004B73DA,,,0x005672EF,0x0058209E,,,12,12,0,0,0,0,0,1678,1678,"(298.0, 171.0, 310.0, 188.0)",transformed samples only
+font glyph,0x004B73DA,,,0x005672EF,0x00587B48,,,24,24,0,0,0,0,0,1833,1833,"(1814.01, 961.23, 1814.89, 962.23)",transformed samples only
+font glyph,0x004B73DA,,,0x005672EF,0x005B0315,,,6,6,0,0,0,0,0,1923,1923,"(3088.0, 388.0, 3101.0, 405.0)",transformed samples only
+font glyph,0x004B73DA,,,0x005672EF,0x005B033E,,,6,6,0,0,0,0,0,1929,1929,"(3088.0, 442.0, 3102.0, 459.0)",transformed samples only
+font glyph,0x004B73DA,,,0x005672EF,0x005B8692,,,6,6,0,0,0,0,0,2034,2034,"(3088.0, 394.0, 3099.0, 411.0)",transformed samples only
+font glyph,0x004B73DA,,,0x005672EF,0x005B86BB,,,6,6,0,0,0,0,0,2040,2040,"(3088.0, 412.0, 3104.0, 429.0)",transformed samples only
+font glyph,0x004B73DA,,,0x005672EF,0x005B86E4,,,6,6,0,0,0,0,0,2046,2046,"(3088.0, 430.0, 3101.0, 447.0)",transformed samples only
+font glyph,0x004B73DA,,,0x005672EF,0x005B8793,,,6,6,0,0,0,0,0,2052,2052,"(3106.0, 538.0, 3118.0, 555.0)",transformed samples only
+font glyph,0x004B73DA,,,0x005672EF,0x005B87C8,,,6,6,0,0,0,0,0,2057,2057,"(3192.0, 538.0, 3209.0, 555.0)",transformed samples only
+font glyph,0x004B73DA,,,0x005672EF,0x005B87F1,,,6,6,0,0,0,0,0,2059,2059,"(3204.0, 538.0, 3216.0, 555.0)",transformed samples only
+font glyph,0x004B75E5,,,0x004B7A94,0x0050BA98,,,24,24,0,0,0,0,0,1436,1436,"(3127.77, 527.56, 3139.77, 544.56)",transformed samples only
+font glyph,0x004B75E5,,,0x004B7AE1,0x006485D8,,,6,6,0,0,0,0,0,1412,1412,"(444.3, 182.5, 457.3, 199.5)",transformed samples only
+font glyph,0x004B75E5,,,0x004B8468,0x00584E35,,,6,6,0,0,0,0,0,1864,1864,"(1787.0, 550.0, 1799.0, 567.0)",transformed samples only
+font glyph,0x004B75E5,,,0x005672EF,0x0057BDA5,,,24,24,0,0,0,0,0,776,776,"(1790.5, 1072.0, 1803.5, 1089.0)",transformed samples only
+font glyph,0x004B75E5,,,0x005672EF,0x005C90F7,,,6,6,0,0,0,0,0,972,972,"(390.5, 255.0, 403.5, 272.0)",transformed samples only
+font glyph,0x004B75E5,,,0x005672EF,0x005C8FE2,,,6,6,0,0,0,0,0,978,978,"(316.0, 465.0, 328.0, 482.0)",transformed samples only
+font glyph,0x004B75E5,,,0x005672EF,0x005C9014,,,6,6,0,0,0,0,0,983,983,"(568.0, 465.0, 579.0, 482.0)",transformed samples only
+font glyph,0x004B75E5,,,0x005672EF,0x005C908E,,,6,6,0,0,0,0,0,986,986,"(510.0, 501.0, 522.0, 518.0)",transformed samples only
+font glyph,0x004B75E5,,,0x005672EF,0x0057668F,,,12,12,0,0,0,0,0,1199,1199,"(2033.0, 1112.0, 2044.0, 1129.0)",transformed samples only
+font glyph,0x004B75E5,,,0x005672EF,0x00593789,,,6,6,0,0,6,0,0,1286,1286,"(51.0, 1938.0, 60.25, 1951.0)",transformed samples only; transformed off-screen sample
+font glyph,0x004B75E5,,,0x005672EF,0x0056F0E2,,,6,6,0,0,0,0,0,1317,1317,"(3373.75, 1939.0, 3382.25, 1952.0)",transformed samples only
+font glyph,0x004B75E5,,,0x005672EF,0x00584E35,,,24,24,0,0,0,0,0,1392,1392,"(1995.1, 896.09, 2001.1, 913.09)",transformed samples only
+font glyph,0x004B75E5,,,0x005672EF,0x0058209E,,,12,12,0,0,0,0,0,1666,1666,"(297.0, 170.0, 309.0, 187.0)",transformed samples only
+font glyph,0x004B75E5,,,0x005672EF,0x00587B48,,,24,24,0,0,0,0,0,1834,1834,"(1813.01, 960.23, 1813.89, 961.23)",transformed samples only
+font glyph,0x004B75E5,,,0x005672EF,0x005B0315,,,6,6,0,0,0,0,0,1910,1910,"(3082.0, 387.0, 3095.0, 404.0)",transformed samples only
+font glyph,0x004B75E5,,,0x005672EF,0x005B033E,,,6,6,0,0,0,0,0,1916,1916,"(3082.0, 441.0, 3096.0, 458.0)",transformed samples only
+font glyph,0x004B75E5,,,0x005672EF,0x005B8692,,,6,6,0,0,0,0,0,2000,2000,"(3087.0, 393.0, 3098.0, 410.0)",transformed samples only
+font glyph,0x004B75E5,,,0x005672EF,0x005B86BB,,,6,6,0,0,0,0,0,2006,2006,"(3087.0, 411.0, 3103.0, 428.0)",transformed samples only
+font glyph,0x004B75E5,,,0x005672EF,0x005B86E4,,,6,6,0,0,0,0,0,2012,2012,"(3087.0, 429.0, 3100.0, 446.0)",transformed samples only
+font glyph,0x004B75E5,,,0x005672EF,0x005B8793,,,6,6,0,0,0,0,0,2018,2018,"(3105.0, 537.0, 3117.0, 554.0)",transformed samples only
+font glyph,0x004B75E5,,,0x005672EF,0x005B87C8,,,6,6,0,0,0,0,0,2023,2023,"(3191.0, 537.0, 3208.0, 554.0)",transformed samples only
+font glyph,0x004B75E5,,,0x005672EF,0x005B87F1,,,6,6,0,0,0,0,0,2024,2024,"(3203.0, 537.0, 3215.0, 554.0)",transformed samples only
+raw vertices,0x004B767B,,,,,1,2,3,0,3,0,0,0,0,1424,1424,"(0.0, 0.0, 0.0, 0.0)",unscaled / may be intentional
+raw vertices,0x0050BCAD,,,,,1,1,3,3,0,0,0,0,0,1431,1431,"(3125.77, 526.56, 3404.77, 545.56)",transformed samples only
+raw vertices,0x0050BCC3,,,,,1,1,3,3,0,0,0,0,0,1432,1432,"(3124.87, 525.36, 3405.67, 546.76)",transformed samples only
+raw vertices,0x0050BCD9,,,,,1,1,3,3,0,0,0,0,0,1433,1433,"(3260.27, 546.56, 3270.27, 566.56)",transformed samples only
+raw vertices,0x0050BCEF,,,,,1,1,3,3,0,0,0,0,0,1434,1434,"(3124.87, 523.56, 3405.67, 548.56)",transformed samples only
+CSD vertices,0x00557298,0x0055703F,0x00000018,,,,1,1,0,1,0,0,0,0,2193,2193,"(0.0, 0.0, 3840.0, 2160.0)",unscaled / may be intentional
+CSD vertices,0x00557298,0x0055703F,0x00000018,,,,2,3,0,3,0,0,0,0,2194,2194,"(1125.0, 468.0, 1257.0, 660.0)",unscaled / may be intentional
+CSD vertices,0x0056C5E4,0x0056C464,0x00100004,,,,2,21,21,0,0,0,0,0,1303,1303,"(3473.0, 1932.0, 3524.0, 1958.0)",transformed samples only
+CSD vertices,0x0056C5E4,0x0056C464,0x00100004,,,,1,3,3,0,0,0,0,0,2147,2147,"(3514.0, 1986.0, 3598.0, 1990.0)",transformed samples only
+CSD vertices,0x0056F186,0x0056EFDE,0x00100005,,,,2,43,43,0,0,0,0,0,1306,1306,"(3471.0, 1935.0, 3471.0, 1955.0)",transformed samples only
+CSD vertices,0x005737B0,0x005736B6,0x00000000,,,,1,32,32,0,0,0,0,0,772,772,"(1785.5, 1065.0, 2034.5, 1095.0)",transformed samples only
+CSD vertices,0x005737B0,0x005736B6,0x00000000,,,,2,96,96,0,0,0,0,0,773,773,"(1785.5, 1065.0, 1801.5, 1095.0)",transformed samples only
+CSD vertices,0x005737B0,0x00573705,0x00000000,,,,1,30,30,0,0,0,0,0,836,836,"(1737.0, 1056.0, 2103.0, 1104.0)",transformed samples only
+CSD vertices,0x005737B0,0x00573705,0x00000000,,,,2,90,90,0,0,0,0,0,837,837,"(1737.0, 1056.0, 1753.0, 1104.0)",transformed samples only
+CSD vertices,0x005737B0,0x00573736,0x00000000,,,,1,18,18,0,0,0,0,0,1047,1047,"(316.0, 230.0, 604.0, 296.0)",transformed samples only
+CSD vertices,0x005737B0,0x00573736,0x00000000,,,,2,54,54,0,0,0,0,0,1048,1048,"(316.0, 230.0, 332.0, 296.0)",transformed samples only
+CSD vertices,0x005737B0,0x00573D1B,0x00000000,,,,1,2,2,0,0,0,0,0,1961,1961,"(288.0, 199.0, 488.0, 245.0)",transformed samples only
+CSD vertices,0x005737B0,0x00573D1B,0x00000000,,,,2,6,6,0,0,0,0,0,1962,1962,"(288.0, 199.0, 304.0, 245.0)",transformed samples only
+raw vertices,0x005738E8,,,,,1,1,3,3,0,0,0,0,0,1999,1999,"(3084.0, 427.0, 3304.0, 535.0)",transformed samples only
+CSD vertices,0x00574F79,0x00574F13,0x00000000,,,,2,32,32,0,0,0,0,0,1223,1223,"(2033.0, 1129.0, 2049.0, 1147.0)",transformed samples only
+CSD vertices,0x00581F65,0x00581F09,0x80000004,,,,2,12,12,0,0,0,0,0,1648,1648,"(289.0, 163.0, 297.0, 193.0)",transformed samples only
+raw vertices,0x0058403F,,,,,1,2,3,3,0,0,0,0,0,1339,1339,"(1992.61, 975.38, 1992.61, 975.38)",transformed samples only
+raw vertices,0x00584057,,,,,1,2,3,3,0,0,0,0,0,1341,1341,"(1992.61, 975.38, 1992.61, 975.38)",transformed samples only
+raw vertices,0x0058406C,,,,,1,2,3,3,0,0,0,0,0,1343,1343,"(1992.61, 975.38, 1992.61, 975.38)",transformed samples only
+raw vertices,0x00584098,,,,,1,2,3,3,0,0,0,0,0,1828,1828,"(1812.89, 960.23, 1812.89, 960.23)",transformed samples only
+raw vertices,0x005840B8,,,,,1,2,3,3,0,0,0,0,0,1829,1829,"(1812.89, 960.23, 1812.89, 960.23)",transformed samples only
+raw vertices,0x005840DF,,,,,1,2,3,3,0,0,0,0,0,1345,1345,"(1992.61, 975.38, 1992.61, 975.38)",transformed samples only
+raw vertices,0x00584100,,,,,1,2,3,3,0,0,0,0,0,1346,1346,"(1989.61, 973.38, 1995.61, 975.38)",transformed samples only
+raw vertices,0x00584120,,,,,1,2,3,3,0,0,0,0,0,1347,1347,"(1989.61, 975.38, 1995.61, 975.38)",transformed samples only
+raw vertices,0x00584140,,,,,1,2,3,3,0,0,0,0,0,1348,1348,"(1989.61, 975.38, 1995.61, 977.38)",transformed samples only
+raw vertices,0x0058416B,,,,,1,2,3,3,0,0,0,0,0,1830,1830,"(1809.89, 958.23, 1815.89, 960.23)",transformed samples only
+raw vertices,0x0058418B,,,,,1,2,3,3,0,0,0,0,0,1831,1831,"(1809.89, 960.23, 1815.89, 962.23)",transformed samples only
+raw vertices,0x005841B2,,,,,1,2,3,3,0,0,0,0,0,1349,1349,"(1992.61, 975.38, 1992.61, 975.38)",transformed samples only
+raw vertices,0x005841D3,,,,,1,2,3,3,0,0,0,0,0,1832,1832,"(1812.89, 960.23, 1812.89, 960.23)",transformed samples only
+raw vertices,0x0059400E,,,,,1,2,3,3,0,0,3,0,0,1280,1280,"(50.0, 1951.0, 181.0, 1998.0)",transformed samples only; transformed off-screen sample
+raw vertices,0x0059407F,,,,,1,1,3,3,0,0,3,0,0,1283,1283,"(72.0, 1983.0, 165.0, 1985.0)",transformed samples only; transformed off-screen sample
+CSD vertices,0x005A8A36,0x005A89D5,0x00000018,,,,2,12,0,12,0,0,0,4,1089,1089,"(0.0, 0.0, 1996.8, 1228.8)",unscaled / may be intentional
+CSD vertices,0x005A8A36,0x005A89D5,0x00000018,,,,1,4,0,4,0,0,0,0,1099,1099,"(0.0, 0.0, 3840.0, 0.0)",unscaled / may be intentional
+CSD vertices,0x005ACADA,0x005ACAB4,0x00000018,,,,2,4,0,4,0,0,0,4,1106,1106,"(-3840.0, 1704.0, -2004.0, 1906.5)",unscaled / may be intentional
+CSD vertices,0x005AE875,0x005AE775,0x00000000,,,,1,3,3,0,0,0,0,0,1898,1898,"(3077.0, 380.0, 3301.0, 571.0)",transformed samples only
+CSD vertices,0x005AE875,0x005AE775,0x00000000,,,,2,9,9,0,0,0,0,0,1899,1899,"(3077.0, 380.0, 3093.0, 571.0)",transformed samples only
+CSD vertices,0x005AEBA5,0x005AEA8A,0x00000000,,,,1,1,1,0,0,0,0,0,1980,1980,"(3077.0, 386.0, 3301.0, 577.0)",transformed samples only
+CSD vertices,0x005AEBA5,0x005AEA8A,0x00000000,,,,2,3,3,0,0,0,0,0,1981,1981,"(3077.0, 386.0, 3093.0, 577.0)",transformed samples only
+raw vertices,0x005C19C5,,,,,1,2,3,3,0,0,0,0,0,1296,1296,"(427.0, 1968.0, 460.0, 1997.0)",transformed samples only
+CSD vertices,0x005C206A,0x006A1B0E,0x00000018,,,,1,2,0,2,0,0,0,0,1878,1878,"(0.0, -360.0, 3840.0, 2520.0)",unscaled / may be intentional
+CSD vertices,0x005C206A,0x006A1B0E,0x00000018,,,,2,2,0,2,0,0,0,0,1879,1879,"(480.0, -360.0, 3360.0, 2520.0)",unscaled / may be intentional
+CSD vertices,0x005D1738,0x005D1719,0x00000018,,,,1,1,0,1,0,0,0,1,1256,1256,"(0.0, 0.0, 3838.5, 2160.0)",unscaled / may be intentional
+CSD vertices,0x005D1738,0x005D1719,0x00000018,,,,2,3,0,3,0,0,0,3,1257,1257,"(1971.0, 1818.0, 2250.0, 2394.0)",unscaled / may be intentional
+raw vertices,0x005D209C,,,,,1,1,3,0,3,0,0,0,3,1309,1309,"(0.0, 0.0, 3840.0, 2160.0)",unscaled / may be intentional
+raw vertices,0x005D62CA,,,,,1,1,3,0,3,0,0,0,0,2140,2140,"(0.0, 0.0, 3426.0, 2160.0)",unscaled / may be intentional
+raw vertices,0x005D62E0,,,,,1,1,3,0,3,0,0,0,0,2141,2141,"(3550.0, 0.0, 3840.0, 2160.0)",unscaled / may be intentional
+raw vertices,0x005D630F,,,,,1,1,3,0,3,0,0,0,0,2143,2143,"(3426.0, 288.0, 3550.0, 2160.0)",unscaled / may be intentional
+raw vertices,0x0064866E,,,,,1,1,3,3,0,0,0,0,0,1409,1409,"(835.5, 210.0, 835.5, 212.0)",transformed samples only
+CSD vertices,0x00649781,0x00649701,0x00000018,,,,2,20,0,20,0,0,0,10,850,850,"(0.0, 0.0, 1920.0, 1536.0)",unscaled / may be intentional
+CSD vertices,0x00649781,0x00649701,0x00000018,,,,1,4,0,4,0,0,0,0,866,866,"(0.0, 0.0, 3840.0, 2160.0)",unscaled / may be intentional
+CSD vertices,0x006497B0,0x00649714,0x00000018,,,,2,4,0,4,0,0,0,4,872,872,"(1152.0, 1593.0, 2688.0, 1737.0)",unscaled / may be intentional
+CSD vertices,0x0064A65A,0x0064A62A,0x00000018,,,,2,4,0,4,0,0,0,4,843,843,"(0.0, 0.0, 3840.0, 2160.0)",unscaled / may be intentional
+CSD vertices,0x0064DA4E,0x0064D187,0x00000018,,,,2,20,0,20,0,0,0,4,886,886,"(0.0, 0.0, 1920.0, 1536.0)",unscaled / may be intentional
+CSD vertices,0x0064DA4E,0x0064D187,0x00000018,,,,1,4,0,4,0,0,0,0,894,894,"(0.0, -39.0, 5760.0, -39.0)",unscaled / may be intentional
+CSD vertices,0x0064DA4E,0x0064D1DA,0x00000018,,,,2,10,0,10,0,0,0,4,1069,1069,"(0.0, 0.0, 1920.0, 1536.0)",unscaled / may be intentional
+CSD vertices,0x0064DA4E,0x0064D1DA,0x00000018,,,,1,2,0,2,0,0,0,0,1073,1073,"(0.0, -39.0, 5760.0, 249.0)",unscaled / may be intentional
+CSD vertices,0x0064DD20,0x0064DCF4,0x00000018,,,,2,8,0,8,0,0,0,8,903,903,"(984.0, 712.5, 2136.0, 793.5)",unscaled / may be intentional
+CSD vertices,0x0064DD20,0x0064DCB4,0x00000018,,,,1,6,0,6,0,0,0,6,908,908,"(1245.0, 847.5, 2595.0, 928.5)",unscaled / may be intentional
+CSD vertices,0x0064DD20,0x0064DCB4,0x00000018,,,,2,2,0,2,0,0,0,2,911,911,"(1344.0, 712.5, 2496.0, 793.5)",unscaled / may be intentional
+CSD vertices,0x0064DD20,0x00493BFA,0x80000014,,,,2,3,0,3,0,0,0,0,1110,1110,"(36.5, 84.0, 315.5, 84.0)",unscaled / may be intentional
+CSD vertices,0x0064DD20,0x00493BFA,0x80000014,,,,1,1,0,1,0,0,0,0,1111,1111,"(190.5, 84.0, 290.5, 84.0)",unscaled / may be intentional
+CSD vertices,0x0064DD20,0x005A93B8,0x80000014,,,,2,3,0,3,0,0,0,0,1121,1121,"(219.0, 378.0, 498.0, 378.0)",unscaled / may be intentional
+CSD vertices,0x0064DD20,0x005A93B8,0x80000014,,,,1,1,0,1,0,0,0,0,1122,1122,"(373.0, 378.0, 473.0, 378.0)",unscaled / may be intentional

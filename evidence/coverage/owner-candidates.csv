@@ -1,0 +1,816 @@
+family,call,return_address,decoded_call,listed_in_patch,meaning,owner_probe,candidate_function,ownership,candidate_class_count,candidate_classes
+screen,0x00477738,0x0047773D,True,True,"instrumentation inventory, not a fix",0x477738,0x4776f0,unresolved,0,
+screen,0x004B7995,0x004B799A,True,True,"instrumentation inventory, not a fix",0x4b7995,0x4b78a0,unresolved,0,
+screen,0x004B9A74,0x004B9A79,True,True,"instrumentation inventory, not a fix",0x4b9a74,0x4b9a20,candidate: 2 caller edges,1,TMyRoomMenuClock
+screen,0x004B9C87,0x004B9C8C,True,True,"instrumentation inventory, not a fix",0x4b9c87,0x4b9c60,candidate: 2 caller edges,2,TTransWindow; TWindowResultCommon
+screen,0x004BEDFB,0x004BEE00,True,True,"instrumentation inventory, not a fix",0x4bedfb,0x4bedf0,unresolved,0,
+screen,0x004C1240,0x004C1245,True,True,"instrumentation inventory, not a fix",0x4c1240,0x4c11d0,unresolved,0,
+screen,0x004C272B,0x004C2730,True,True,"instrumentation inventory, not a fix",0x4c272b,0x4c2720,candidate: 2 caller edges,1,TWindowTextInput
+screen,0x004F52D7,0x004F52DC,True,True,"instrumentation inventory, not a fix",0x4f52d7,0x4f52d0,unresolved,0,
+screen,0x005E4350,0x005E4355,True,True,"instrumentation inventory, not a fix",0x5e4350,0x5e4330,unresolved,0,
+screen,0x005FB255,0x005FB25A,True,True,"instrumentation inventory, not a fix",0x5fb255,0x5fb220,unresolved,0,
+screen,0x006A115A,0x006A115F,True,True,"instrumentation inventory, not a fix",0x6a115a,0x6a10f0,candidate: 0 caller edges,1,TMapAreaInvation
+screen,0x006A12AB,0x006A12B0,True,True,"instrumentation inventory, not a fix",0x6a12ab,0x6a12a0,candidate: 0 caller edges,1,TMapAreaInvation
+screen,0x006A1820,0x006A1825,True,True,"instrumentation inventory, not a fix",0x6a1820,0x6a17c0,candidate: 0 caller edges,1,TMapIconPoint
+screen,0x006A18B2,0x006A18B7,True,True,"instrumentation inventory, not a fix",0x6a18b2,0x6a18a0,candidate: 0 caller edges,1,TMapIconPoint
+screen,0x006A845A,0x006A845F,True,True,"instrumentation inventory, not a fix",0x6a845a,0x6a83e0,candidate: 2 caller edges,1,TWindowDataCallback
+screen,0x006A86EA,0x006A86EF,True,True,"instrumentation inventory, not a fix",0x6a86ea,0x6a8670,candidate: 2 caller edges,1,TWindowDataCallback
+screen,0x006AA232,0x006AA237,True,True,"instrumentation inventory, not a fix",0x6aa232,0x6aa210,candidate: 0 caller edges,1,TMapDisplayer
+screen,0x00753BEC,0x00753BF1,True,True,"instrumentation inventory, not a fix",0x753bec,0x753bd0,candidate: 1 caller edges,15,TAssertWindow; TFukidasiBase; TFukidasiNormal; TFukidasiObject; TFukidasiQuestion; TFukidasiSurprise; TItemExchangeWindowMessage; TOnlineLoadWindow; TQuestUnitTelop; TWindowDialog; TWindowFortuneSlip; TWindowMessage; TWindowMessage2; TWindowMessageNI; TWindowYesNo
+secondary,0x004015A5,0x004015AA,True,True,"instrumentation inventory, not a fix",0x4015a5,0x401590,unresolved,0,
+secondary,0x00464E85,0x00464E8A,True,True,"instrumentation inventory, not a fix",0x464e85,0x464be0,candidate: 0 caller edges,1,TOnlineLoadWindow
+secondary,0x0046843C,0x00468441,True,True,"instrumentation inventory, not a fix",0x46843c,0x4683d0,unresolved,0,
+secondary,0x0046A598,0x0046A59D,True,True,"instrumentation inventory, not a fix",0x46a598,0x46a480,unresolved,0,
+secondary,0x004728CC,0x004728D1,True,True,"instrumentation inventory, not a fix",0x4728cc,0x472850,unresolved,0,
+secondary,0x0047312A,0x0047312F,True,True,"instrumentation inventory, not a fix",0x47312a,0x473070,unresolved,0,
+secondary,0x0048936D,0x00489372,True,True,"instrumentation inventory, not a fix",0x48936d,0x489350,candidate: 1 caller edges,1,TWindowNumber
+secondary,0x0048941D,0x00489422,True,True,"instrumentation inventory, not a fix",0x48941d,0x489400,unresolved,0,
+secondary,0x004899A9,0x004899AE,True,True,"instrumentation inventory, not a fix",0x4899a9,0x4898b0,unresolved,0,
+secondary,0x00489BAC,0x00489BB1,True,True,"instrumentation inventory, not a fix",0x489bac,0x489b50,candidate: 1 caller edges,1,TRadarMapManager
+secondary,0x00489C69,0x00489C6E,True,True,"instrumentation inventory, not a fix",0x489c69,0x489c00,candidate: 1 caller edges,1,TRadarMapManager
+secondary,0x00493699,0x0049369E,True,True,"instrumentation inventory, not a fix",0x493699,0x493660,candidate: 1 caller edges,66,TAssertWindow; TFukidasiWindow; TGuildCardWindow; TItemExchangeWindowMessage; TLobbyActionMenu; TLogWindow; TMainMenu; TMapAnimeMonitor; TMapAreaInvation; TMapIcon; TMapIconPoint; TMapIconSelect; TMessageDisp; TNextPage; TRadarMapCompass; TRadarMapCompassLarge; TRadarMapFrame; TRateDispWindow; TSaveWindow; TSaveWindowCtrl; TSlotMenu; TStatusDispMainMenuRight; TWindowAP; TWindowAPHelp; TWindowAPSmallHelp; TWindowActionPalette; TWindowCP; TWindowCharaMakeBack; TWindowCharaMakeEdit; TWindowCharaMakeRace; TWindowCommon; TWindowCommonActive; TWindowCompareItem; TWindowDialog; TWindowFPS; TWindowFortuneSlip; TWindowKey; TWindowLevelUp; TWindowList; TWindowLockOnInfo; TWindowMessage; TWindowMessage2; TWindowMessageNI; TWindowOneShotCSD; TWindowPage; TWindowPossessionParam; TWindowResultCommon; TWindowResultRanking; TWindowResultSection; TWindowResultTotal; TWindowSelect; TWindowSelectClock; TWindowSelectNumber; TWindowSelectNumberCoin; TWindowSelectSirent; TWindowSelectStar; TWindowServerName; TWindowShopName; TWindowSort; TWindowStatusBase; TWindowStatusItem; TWindowStatusPlayer; TWindowStatusProduct; TWindowTextInput; TWindowTitle; TWindowYesNo
+secondary,0x00493D2D,0x00493D32,True,True,"instrumentation inventory, not a fix",0x493d2d,0x493d20,unresolved,0,
+secondary,0x004964B5,0x004964BA,True,True,"instrumentation inventory, not a fix",0x4964b5,0x496490,unresolved,0,
+secondary,0x0049B81D,0x0049B822,True,True,"instrumentation inventory, not a fix",0x49b81d,0x49b800,unresolved,0,
+secondary,0x0049F712,0x0049F717,True,True,"instrumentation inventory, not a fix",0x49f712,0x49f610,unresolved,0,
+secondary,0x004B37A7,0x004B37AC,True,True,"instrumentation inventory, not a fix",0x4b37a7,0x4b3740,unresolved,0,
+secondary,0x004B3905,0x004B390A,True,True,"instrumentation inventory, not a fix",0x4b3905,0x4b38e0,unresolved,0,
+secondary,0x004B39C0,0x004B39C5,True,True,"instrumentation inventory, not a fix",0x4b39c0,0x4b39a0,unresolved,0,
+secondary,0x004B7196,0x004B719B,True,True,"instrumentation inventory, not a fix",0x4b7196,0x4b7180,candidate: 1 caller edges,1,TFontDispManager
+secondary,0x004B7C53,0x004B7C58,True,True,"instrumentation inventory, not a fix",0x4b7c53,0x4b7c30,unresolved,0,
+secondary,0x004C85BA,0x004C85BF,True,True,"instrumentation inventory, not a fix",0x4c85ba,0x4c8480,unresolved,0,
+secondary,0x004F387B,0x004F3880,True,True,"instrumentation inventory, not a fix",0x4f387b,0x4f37a0,unresolved,0,
+secondary,0x0050BC2F,0x0050BC34,True,True,"instrumentation inventory, not a fix",0x50bc2f,0x50b990,unresolved,0,
+secondary,0x0051709A,0x0051709F,True,True,"instrumentation inventory, not a fix",0x51709a,0x517040,unresolved,0,
+secondary,0x00550AE0,0x00550AE5,True,True,"instrumentation inventory, not a fix",0x550ae0,0x550ad0,unresolved,0,
+secondary,0x0056448D,0x00564492,True,True,"instrumentation inventory, not a fix",0x56448d,0x564480,candidate: 1 caller edges,5,TFukidasiBase; TFukidasiNormal; TFukidasiObject; TFukidasiQuestion; TFukidasiSurprise
+secondary,0x00564522,0x00564527,True,True,"instrumentation inventory, not a fix",0x564522,0x564510,candidate: 2 caller edges,80,TAssertWindow; TCasinoLineWindow; TFukidasi; TFukidasiBase; TFukidasiNormal; TFukidasiObject; TFukidasiQuestion; TFukidasiSurprise; TFukidasiWindow; TGuildCardWindow; TItemExchangeWindowMessage; TLineWindow; TLineWindowCore; TLobbyActionMenu; TLogWindow; TLogWindowSelect; TMainMenu; TMainMenuSub; TMessageDisp; TMyRoomMenuGachaGacha; TMyRoomMenuSetObjectEx; TNextPage; TRadarMap; TRadarMapCompass; TRadarMapCompassLarge; TRadarMapFrame; TRateDispWindow; TSaveWindow; TSaveWindowCtrl; TServerLineWindow; TSlotMenu; TStatusDispMainMenuRight; TWindowAP; TWindowAPHelp; TWindowAPSmallHelp; TWindowActionPalette; TWindowCP; TWindowCasinoCoin; TWindowCasinoMeseta; TWindowCommon; TWindowCommonActive; TWindowCompareItem; TWindowCore; TWindowCursor; TWindowDialog; TWindowFPS; TWindowFortuneSlip; TWindowKey; TWindowKeyCtrl; TWindowLevelUp; TWindowList; TWindowLockOnInfo; TWindowMailMessage; TWindowMessage; TWindowMessage2; TWindowMessageNI; TWindowNumber; TWindowOneShotCSD; TWindowPage; TWindowPossessionParam; TWindowResultCommon; TWindowResultRanking; TWindowResultSection; TWindowResultTotal; TWindowSelect; TWindowSelectClock; TWindowSelectNumber; TWindowSelectNumberCoin; TWindowSelectSirent; TWindowSelectStar; TWindowServerName; TWindowShopName; TWindowSort; TWindowStatusBase; TWindowStatusItem; TWindowStatusPlayer; TWindowStatusProduct; TWindowTextInput; TWindowTitle; TWindowYesNo
+secondary,0x005687DD,0x005687E2,True,True,"instrumentation inventory, not a fix",0x5687dd,0x5687d0,candidate: 1 caller edges,5,TFukidasiBase; TFukidasiNormal; TFukidasiObject; TFukidasiQuestion; TFukidasiSurprise
+secondary,0x00568BEC,0x00568BF1,True,True,"instrumentation inventory, not a fix",0x568bec,0x568910,unresolved,0,
+secondary,0x0056AD57,0x0056AD5C,True,True,"instrumentation inventory, not a fix",0x56ad57,0x56abc0,unresolved,0,
+secondary,0x0056F6B2,0x0056F6B7,True,True,"instrumentation inventory, not a fix",0x56f6b2,0x56f4e0,unresolved,0,
+secondary,0x00571ADA,0x00571ADF,True,True,"instrumentation inventory, not a fix",0x571ada,0x571ac0,unresolved,0,
+secondary,0x00571B67,0x00571B6C,True,True,"instrumentation inventory, not a fix",0x571b67,0x571b50,unresolved,0,
+secondary,0x005734A4,0x005734A9,True,True,"instrumentation inventory, not a fix",0x5734a4,0x5733c0,unresolved,0,
+secondary,0x0057477B,0x00574780,True,True,"instrumentation inventory, not a fix",0x57477b,0x5746e0,unresolved,0,
+secondary,0x00575F3B,0x00575F40,True,True,"instrumentation inventory, not a fix",0x575f3b,0x575f10,candidate: 1 caller edges,7,TLobbyActionMenu; TWindowDataCallback; TWindowList; TWindowSelect; TWindowSelectSirent; TWindowSort; TWindowYesNo
+secondary,0x0057BE5C,0x0057BE61,True,True,"instrumentation inventory, not a fix",0x57be5c,0x57bdb0,candidate: 0 caller edges,7,TAssertWindow; TItemExchangeWindowMessage; TWindowDialog; TWindowMessage; TWindowMessage2; TWindowMessageNI; TWindowYesNo
+secondary,0x005812ED,0x005812F2,True,True,"instrumentation inventory, not a fix",0x5812ed,0x5812d0,candidate: 2 caller edges,1,TWindowStopWatch
+secondary,0x005823EB,0x005823F0,True,True,"instrumentation inventory, not a fix",0x5823eb,0x582380,unresolved,0,
+secondary,0x005824A8,0x005824AD,True,True,"instrumentation inventory, not a fix",0x5824a8,0x582380,unresolved,0,
+secondary,0x005828C3,0x005828C8,True,True,"instrumentation inventory, not a fix",0x5828c3,0x582860,unresolved,0,
+secondary,0x00583892,0x00583897,True,True,"instrumentation inventory, not a fix",0x583892,0x583880,candidate: 0 caller edges,5,TFukidasiBase; TFukidasiNormal; TFukidasiObject; TFukidasiQuestion; TFukidasiSurprise
+secondary,0x00586086,0x0058608B,True,True,"instrumentation inventory, not a fix",0x586086,0x586070,candidate: 1 caller edges,5,TFukidasiBase; TFukidasiNormal; TFukidasiObject; TFukidasiQuestion; TFukidasiSurprise
+secondary,0x0058621D,0x00586222,True,True,"instrumentation inventory, not a fix",0x58621d,0x586200,candidate: 1 caller edges,5,TFukidasiBase; TFukidasiNormal; TFukidasiObject; TFukidasiQuestion; TFukidasiSurprise
+secondary,0x0058A04B,0x0058A050,True,True,"instrumentation inventory, not a fix",0x58a04b,0x589f70,unresolved,0,
+secondary,0x0058C2A5,0x0058C2AA,True,True,"instrumentation inventory, not a fix",0x58c2a5,0x58c130,unresolved,0,
+secondary,0x0058EB98,0x0058EB9D,True,True,"instrumentation inventory, not a fix",0x58eb98,0x58eb40,unresolved,0,
+secondary,0x00593280,0x00593285,True,True,"instrumentation inventory, not a fix",0x593280,0x593210,unresolved,0,
+secondary,0x00594A8C,0x00594A91,True,True,"instrumentation inventory, not a fix",0x594a8c,0x594a30,unresolved,0,
+secondary,0x005963A8,0x005963AD,True,True,"instrumentation inventory, not a fix",0x5963a8,0x5960c0,candidate: 2 caller edges,1,TWindowNumber
+secondary,0x0059AD39,0x0059AD3E,True,True,"instrumentation inventory, not a fix",0x59ad39,0x59aca0,unresolved,0,
+secondary,0x005A0959,0x005A095E,True,True,"instrumentation inventory, not a fix",0x5a0959,0x5a08b0,unresolved,0,
+secondary,0x005A177B,0x005A1780,True,True,"instrumentation inventory, not a fix",0x5a177b,0x5a16c0,unresolved,0,
+secondary,0x005A72D2,0x005A72D7,True,True,"instrumentation inventory, not a fix",0x5a72d2,0x5a7280,unresolved,0,
+secondary,0x005A77A5,0x005A77AA,True,True,"instrumentation inventory, not a fix",0x5a77a5,0x5a7600,unresolved,0,
+secondary,0x005AA641,0x005AA646,True,True,"instrumentation inventory, not a fix",0x5aa641,0x5aa3e0,candidate: 1 caller edges,1,TWindowCharaMakeEdit
+secondary,0x005AD036,0x005AD03B,True,True,"instrumentation inventory, not a fix",0x5ad036,0x5ace80,unresolved,0,
+secondary,0x005B015D,0x005B0162,True,True,"instrumentation inventory, not a fix",0x5b015d,0x5b00f0,unresolved,0,
+secondary,0x005B0441,0x005B0446,True,True,"instrumentation inventory, not a fix",0x5b0441,0x5b03d0,unresolved,0,
+secondary,0x005B8281,0x005B8286,True,True,"instrumentation inventory, not a fix",0x5b8281,0x5b81f0,unresolved,0,
+secondary,0x005B8EC6,0x005B8ECB,True,True,"instrumentation inventory, not a fix",0x5b8ec6,0x5b8e50,unresolved,0,
+secondary,0x005BA2D6,0x005BA2DB,True,True,"instrumentation inventory, not a fix",0x5ba2d6,0x5ba260,unresolved,0,
+secondary,0x005C1749,0x005C174E,True,True,"instrumentation inventory, not a fix",0x5c1749,0x5c1730,unresolved,0,
+secondary,0x005C4AB0,0x005C4AB5,True,True,"instrumentation inventory, not a fix",0x5c4ab0,0x5c4aa0,unresolved,0,
+secondary,0x005C4D11,0x005C4D16,True,True,"instrumentation inventory, not a fix",0x5c4d11,0x5c4c40,unresolved,0,
+secondary,0x005D0F76,0x005D0F7B,True,True,"instrumentation inventory, not a fix",0x5d0f76,0x5d0a30,unresolved,0,
+secondary,0x005D1A67,0x005D1A6C,True,True,"instrumentation inventory, not a fix",0x5d1a67,0x5d19d0,candidate: 2 caller edges,1,TSuccessionWindowCtrl
+secondary,0x005D1F66,0x005D1F6B,True,True,"instrumentation inventory, not a fix",0x5d1f66,0x5d1f40,unresolved,0,
+secondary,0x005D240B,0x005D2410,True,True,"instrumentation inventory, not a fix",0x5d240b,0x5d23f0,unresolved,0,
+secondary,0x005D5362,0x005D5367,True,True,"instrumentation inventory, not a fix",0x5d5362,0x5d52c0,candidate: 1 caller edges,1,TRadarMapManager
+secondary,0x005D6144,0x005D6149,True,True,"instrumentation inventory, not a fix",0x5d6144,0x5d6100,unresolved,0,
+secondary,0x005E3B9F,0x005E3BA4,True,True,"instrumentation inventory, not a fix",0x5e3b9f,0x5e3b70,unresolved,0,
+secondary,0x005E3C4F,0x005E3C54,True,True,"instrumentation inventory, not a fix",0x5e3c4f,0x5e3c20,unresolved,0,
+secondary,0x005E3D1F,0x005E3D24,True,True,"instrumentation inventory, not a fix",0x5e3d1f,0x5e3c20,unresolved,0,
+secondary,0x005E3DD7,0x005E3DDC,True,True,"instrumentation inventory, not a fix",0x5e3dd7,0x5e3da0,unresolved,0,
+secondary,0x005E3E97,0x005E3E9C,True,True,"instrumentation inventory, not a fix",0x5e3e97,0x5e3e60,unresolved,0,
+secondary,0x005E3F77,0x005E3F7C,True,True,"instrumentation inventory, not a fix",0x5e3f77,0x5e3f40,unresolved,0,
+secondary,0x005E4069,0x005E406E,True,True,"instrumentation inventory, not a fix",0x5e4069,0x5e4000,unresolved,0,
+secondary,0x005E474A,0x005E474F,True,True,"instrumentation inventory, not a fix",0x5e474a,0x5e46e0,unresolved,0,
+secondary,0x005E4933,0x005E4938,True,True,"instrumentation inventory, not a fix",0x5e4933,0x5e4910,unresolved,0,
+secondary,0x005E4AA3,0x005E4AA8,True,True,"instrumentation inventory, not a fix",0x5e4aa3,0x5e4a80,unresolved,0,
+secondary,0x005E4BFA,0x005E4BFF,True,True,"instrumentation inventory, not a fix",0x5e4bfa,0x5e4bb0,unresolved,0,
+secondary,0x005E4DE7,0x005E4DEC,True,True,"instrumentation inventory, not a fix",0x5e4de7,0x5e4da0,unresolved,0,
+secondary,0x005E4F9F,0x005E4FA4,True,True,"instrumentation inventory, not a fix",0x5e4f9f,0x5e4f60,unresolved,0,
+secondary,0x005E5143,0x005E5148,True,True,"instrumentation inventory, not a fix",0x5e5143,0x5e5120,unresolved,0,
+secondary,0x005E52B3,0x005E52B8,True,True,"instrumentation inventory, not a fix",0x5e52b3,0x5e5290,unresolved,0,
+secondary,0x005E540A,0x005E540F,True,True,"instrumentation inventory, not a fix",0x5e540a,0x5e53c0,unresolved,0,
+secondary,0x005E55D7,0x005E55DC,True,True,"instrumentation inventory, not a fix",0x5e55d7,0x5e5590,unresolved,0,
+secondary,0x005E58FD,0x005E5902,True,True,"instrumentation inventory, not a fix",0x5e58fd,0x5e58f0,unresolved,0,
+secondary,0x005F9C99,0x005F9C9E,True,True,"instrumentation inventory, not a fix",0x5f9c99,0x5f9bb0,unresolved,0,
+secondary,0x005FA5C5,0x005FA5CA,True,True,"instrumentation inventory, not a fix",0x5fa5c5,0x5fa4c0,unresolved,0,
+secondary,0x005FAACE,0x005FAAD3,True,True,"instrumentation inventory, not a fix",0x5faace,0x5faa20,unresolved,0,
+secondary,0x005FEDFE,0x005FEE03,True,True,"instrumentation inventory, not a fix",0x5fedfe,0x5fed20,unresolved,0,
+secondary,0x00648476,0x0064847B,True,True,"instrumentation inventory, not a fix",0x648476,0x648410,candidate: 0 caller edges,1,TQuestUnitTelop
+secondary,0x0064AD6C,0x0064AD71,True,True,"instrumentation inventory, not a fix",0x64ad6c,0x64a950,unresolved,0,
+secondary,0x0064B19E,0x0064B1A3,True,True,"instrumentation inventory, not a fix",0x64b19e,0x64a950,unresolved,0,
+secondary,0x0064BFAE,0x0064BFB3,True,True,"instrumentation inventory, not a fix",0x64bfae,0x64bf60,unresolved,0,
+secondary,0x0064C7FF,0x0064C804,True,True,"instrumentation inventory, not a fix",0x64c7ff,0x64c7d0,unresolved,0,
+secondary,0x0064D42C,0x0064D431,True,True,"instrumentation inventory, not a fix",0x64d42c,0x64d000,unresolved,0,
+secondary,0x006A610F,0x006A6114,True,True,"instrumentation inventory, not a fix",0x6a610f,0x6a5e40,unresolved,0,
+secondary,0x006A6D2D,0x006A6D32,True,True,"instrumentation inventory, not a fix",0x6a6d2d,0x6a6b30,unresolved,0,
+secondary,0x006B3198,0x006B319D,True,True,"instrumentation inventory, not a fix",0x6b3198,0x6b3130,unresolved,0,
+secondary,0x006B67B8,0x006B67BD,True,True,"instrumentation inventory, not a fix",0x6b67b8,0x6b6740,unresolved,0,
+secondary,0x006B6A58,0x006B6A5D,True,True,"instrumentation inventory, not a fix",0x6b6a58,0x6b69e0,unresolved,0,
+secondary,0x006B7060,0x006B7065,True,True,"instrumentation inventory, not a fix",0x6b7060,0x6b6f20,unresolved,0,
+secondary,0x006BFD08,0x006BFD0D,True,True,"instrumentation inventory, not a fix",0x6bfd08,0x6bfc50,candidate: 0 caller edges,1,TWindowFortuneSlip
+secondary,0x00761B0E,0x00761B13,True,True,"instrumentation inventory, not a fix",0x761b0e,0x761b00,unresolved,0,
+secondary,0x007621B4,0x007621B9,True,True,"instrumentation inventory, not a fix",0x7621b4,0x762150,unresolved,0,
+secondary,0x00762273,0x00762278,True,True,"instrumentation inventory, not a fix",0x762273,0x762240,unresolved,0,
+offset,0x00493C3B,0x00493C40,True,True,"instrumentation inventory, not a fix",0x493c3b,0x493b60,candidate: 2 caller edges,60,TAssertWindow; TFukidasiWindow; TGuildCardWindow; TItemExchangeWindowMessage; TLobbyActionMenu; TLogWindow; TMainMenu; TMapAnimeMonitor; TMessageDisp; TRadarMapCompass; TRadarMapCompassLarge; TRadarMapFrame; TRateDispWindow; TSaveWindow; TSaveWindowCtrl; TSlotMenu; TStatusDispMainMenuRight; TWindowAPHelp; TWindowAPSmallHelp; TWindowCP; TWindowCasinoCoin; TWindowCasinoMeseta; TWindowCharaMakeBack; TWindowCharaMakeEdit; TWindowCharaMakeRace; TWindowCommon; TWindowCommonActive; TWindowCompareItem; TWindowCursor; TWindowDialog; TWindowFPS; TWindowFortuneSlip; TWindowKey; TWindowList; TWindowLockOnInfo; TWindowMessage; TWindowMessage2; TWindowMessageNI; TWindowPage; TWindowPossessionParam; TWindowResultCommon; TWindowResultRanking; TWindowResultSection; TWindowResultTotal; TWindowSelect; TWindowSelectClock; TWindowSelectNumber; TWindowSelectNumberCoin; TWindowSelectSirent; TWindowSelectStar; TWindowServerName; TWindowShopName; TWindowSort; TWindowStatusBase; TWindowStatusItem; TWindowStatusPlayer; TWindowStatusProduct; TWindowTextInput; TWindowTitle; TWindowYesNo
+offset,0x004BEE07,0x004BEE0C,True,True,"instrumentation inventory, not a fix",0x4bee07,0x4bedf0,unresolved,0,
+offset,0x00563B37,0x00563B3C,True,True,"instrumentation inventory, not a fix",0x563b37,0x563b10,candidate: 0 caller edges,71,TAssertWindow; TCasinoLineWindow; TFukidasi; TFukidasiBase; TFukidasiNormal; TFukidasiObject; TFukidasiQuestion; TFukidasiSurprise; TFukidasiWindow; TGuildCardWindow; TItemExchangeWindowMessage; TLineWindow; TLineWindowCore; TLogWindow; TLogWindowSelect; TMainMenuSub; TMessageDisp; TNextPage; TRadarMap; TRadarMapCompass; TRadarMapCompassLarge; TRadarMapFrame; TRateDispWindow; TSaveWindow; TSaveWindowCtrl; TServerLineWindow; TSlotMenu; TStatusDispMainMenuRight; TWindowAP; TWindowAPHelp; TWindowAPSmallHelp; TWindowActionPalette; TWindowCP; TWindowCasinoCoin; TWindowCasinoMeseta; TWindowCommon; TWindowCommonActive; TWindowCompareItem; TWindowCore; TWindowCursor; TWindowDialog; TWindowFPS; TWindowFortuneSlip; TWindowKey; TWindowKeyCtrl; TWindowLevelUp; TWindowLockOnInfo; TWindowMessage; TWindowMessage2; TWindowMessageNI; TWindowNumber; TWindowOneShotCSD; TWindowPage; TWindowPossessionParam; TWindowResultCommon; TWindowResultRanking; TWindowResultSection; TWindowResultTotal; TWindowSelectClock; TWindowSelectNumber; TWindowSelectNumberCoin; TWindowSelectStar; TWindowServerName; TWindowShopName; TWindowStatusBase; TWindowStatusItem; TWindowStatusPlayer; TWindowStatusProduct; TWindowTextInput; TWindowTitle; TWindowYesNo
+offset,0x00563B85,0x00563B8A,True,True,"instrumentation inventory, not a fix",0x563b85,0x563b60,candidate: 0 caller edges,77,TAssertWindow; TCasinoLineWindow; TFukidasi; TFukidasiBase; TFukidasiNormal; TFukidasiObject; TFukidasiQuestion; TFukidasiSurprise; TFukidasiWindow; TGuildCardWindow; TItemExchangeWindowMessage; TLineWindow; TLineWindowCore; TLobbyActionMenu; TLogWindow; TLogWindowSelect; TMainMenu; TMainMenuSub; TMessageDisp; TNextPage; TRadarMap; TRadarMapCompass; TRadarMapCompassLarge; TRadarMapFrame; TRateDispWindow; TSaveWindow; TSaveWindowCtrl; TServerLineWindow; TSlotMenu; TStatusDispMainMenuRight; TWindowAP; TWindowAPHelp; TWindowAPSmallHelp; TWindowActionPalette; TWindowCP; TWindowCasinoCoin; TWindowCasinoMeseta; TWindowCommon; TWindowCommonActive; TWindowCompareItem; TWindowCore; TWindowCursor; TWindowDialog; TWindowFPS; TWindowFortuneSlip; TWindowKey; TWindowKeyCtrl; TWindowLevelUp; TWindowList; TWindowLockOnInfo; TWindowMessage; TWindowMessage2; TWindowMessageNI; TWindowNumber; TWindowOneShotCSD; TWindowPage; TWindowPossessionParam; TWindowResultCommon; TWindowResultRanking; TWindowResultSection; TWindowResultTotal; TWindowSelect; TWindowSelectClock; TWindowSelectNumber; TWindowSelectNumberCoin; TWindowSelectSirent; TWindowSelectStar; TWindowServerName; TWindowShopName; TWindowSort; TWindowStatusBase; TWindowStatusItem; TWindowStatusPlayer; TWindowStatusProduct; TWindowTextInput; TWindowTitle; TWindowYesNo
+offset,0x00568C27,0x00568C2C,True,True,"instrumentation inventory, not a fix",0x568c27,0x568910,unresolved,0,
+offset,0x0056F6ED,0x0056F6F2,True,True,"instrumentation inventory, not a fix",0x56f6ed,0x56f4e0,unresolved,0,
+offset,0x00572B5F,0x00572B64,True,True,"instrumentation inventory, not a fix",0x572b5f,0x572b20,candidate: 0 caller edges,23,TAssertWindow; TFukidasiWindow; TItemExchangeWindowMessage; TLogWindow; TMessageDisp; TSaveWindow; TSlotMenu; TWindowCommon; TWindowCommonActive; TWindowCompareItem; TWindowFortuneSlip; TWindowLockOnInfo; TWindowMessage; TWindowMessage2; TWindowMessageNI; TWindowResultCommon; TWindowResultRanking; TWindowResultSection; TWindowResultTotal; TWindowSelectClock; TWindowSelectNumber; TWindowSelectNumberCoin; TWindowSelectStar
+offset,0x0057516B,0x00575170,True,True,"instrumentation inventory, not a fix",0x57516b,0x5750c0,candidate: 0 caller edges,2,TWindowDialog; TWindowYesNo
+offset,0x005754C1,0x005754C6,True,True,"instrumentation inventory, not a fix",0x5754c1,0x575420,candidate: 0 caller edges,2,TWindowDialog; TWindowYesNo
+offset,0x00578884,0x00578889,True,True,"instrumentation inventory, not a fix",0x578884,0x578860,candidate: 0 caller edges,2,TLobbyActionMenu; TWindowList
+offset,0x0057D818,0x0057D81D,True,True,"instrumentation inventory, not a fix",0x57d818,0x57d7e0,candidate: 0 caller edges,3,TWindowSelect; TWindowSelectSirent; TWindowSort
+offset,0x00581347,0x0058134C,True,True,"instrumentation inventory, not a fix",0x581347,0x5812d0,candidate: 2 caller edges,1,TWindowStopWatch
+offset,0x0058243F,0x00582444,True,True,"instrumentation inventory, not a fix",0x58243f,0x582380,unresolved,0,
+offset,0x005824FC,0x00582501,True,True,"instrumentation inventory, not a fix",0x5824fc,0x582380,unresolved,0,
+offset,0x00582917,0x0058291C,True,True,"instrumentation inventory, not a fix",0x582917,0x582860,unresolved,0,
+offset,0x0058B020,0x0058B025,True,True,"instrumentation inventory, not a fix",0x58b020,0x58ae20,candidate: 0 caller edges,1,TWindowKey
+offset,0x0058C2F9,0x0058C2FE,True,True,"instrumentation inventory, not a fix",0x58c2f9,0x58c130,unresolved,0,
+offset,0x00593298,0x0059329D,True,True,"instrumentation inventory, not a fix",0x593298,0x593210,unresolved,0,
+offset,0x00594EE0,0x00594EE5,True,True,"instrumentation inventory, not a fix",0x594ee0,0x594ea0,unresolved,0,
+offset,0x00594FC0,0x00594FC5,True,True,"instrumentation inventory, not a fix",0x594fc0,0x594f50,unresolved,0,
+offset,0x0059DBDF,0x0059DBE4,True,True,"instrumentation inventory, not a fix",0x59dbdf,0x59dac0,unresolved,0,
+offset,0x0059E306,0x0059E30B,True,True,"instrumentation inventory, not a fix",0x59e306,0x59e190,candidate: 0 caller edges,1,TRadarMapFrame
+offset,0x0059FDBA,0x0059FDBF,True,True,"instrumentation inventory, not a fix",0x59fdba,0x59fd00,candidate: 2 caller edges,1,TWindowPlayerCtrl
+offset,0x005A09AD,0x005A09B2,True,True,"instrumentation inventory, not a fix",0x5a09ad,0x5a08b0,unresolved,0,
+offset,0x005A17B7,0x005A17BC,True,True,"instrumentation inventory, not a fix",0x5a17b7,0x5a16c0,unresolved,0,
+offset,0x005A26C8,0x005A26CD,True,True,"instrumentation inventory, not a fix",0x5a26c8,0x5a2650,unresolved,0,
+offset,0x005A26F3,0x005A26F8,True,True,"instrumentation inventory, not a fix",0x5a26f3,0x5a2650,unresolved,0,
+offset,0x005D395E,0x005D3963,True,True,"instrumentation inventory, not a fix",0x5d395e,0x5d3890,unresolved,0,
+offset,0x0061BFD1,0x0061BFD6,True,True,"instrumentation inventory, not a fix",0x61bfd1,0x61bf20,unresolved,0,
+offset,0x0061C217,0x0061C21C,True,True,"instrumentation inventory, not a fix",0x61c217,0x61c150,unresolved,0,
+offset,0x0061D4FA,0x0061D4FF,True,True,"instrumentation inventory, not a fix",0x61d4fa,0x61d4d0,candidate: 0 caller edges,1,TWindowMailMessage
+offset,0x00648EA5,0x00648EAA,True,True,"instrumentation inventory, not a fix",0x648ea5,0x648dd0,unresolved,0,
+offset,0x0064C2CC,0x0064C2D1,True,True,"instrumentation inventory, not a fix",0x64c2cc,0x64bf60,unresolved,0,
+offset,0x00678390,0x00678395,True,True,"instrumentation inventory, not a fix",0x678390,0x678210,unresolved,0,
+offset,0x006885D8,0x006885DD,True,True,"instrumentation inventory, not a fix",0x6885d8,0x6884d0,candidate: 1 caller edges,1,TMyRoomMenuSetObjectEx
+offset,0x0068979D,0x006897A2,True,True,"instrumentation inventory, not a fix",0x68979d,0x689670,unresolved,0,
+offset,0x00695613,0x00695618,True,True,"instrumentation inventory, not a fix",0x695613,0x695430,candidate: 1 caller edges,1,TMyRoomMenuTermSearchShop
+offset,0x00695943,0x00695948,True,True,"instrumentation inventory, not a fix",0x695943,0x695760,candidate: 2 caller edges,1,TMyRoomMenuTermSearchShop
+offset,0x006A84AE,0x006A84B3,True,True,"instrumentation inventory, not a fix",0x6a84ae,0x6a83e0,candidate: 2 caller edges,1,TWindowDataCallback
+offset,0x006A8500,0x006A8505,True,True,"instrumentation inventory, not a fix",0x6a8500,0x6a83e0,candidate: 2 caller edges,1,TWindowDataCallback
+offset,0x006A873E,0x006A8743,True,True,"instrumentation inventory, not a fix",0x6a873e,0x6a8670,candidate: 2 caller edges,1,TWindowDataCallback
+offset,0x006A8790,0x006A8795,True,True,"instrumentation inventory, not a fix",0x6a8790,0x6a8670,candidate: 2 caller edges,1,TWindowDataCallback
+root,0x00493707,0x0049370C,True,True,"instrumentation inventory, not a fix",0x493707,0x4936f0,candidate: 1 caller edges,5,TRadarMapCompass; TRadarMapCompassLarge; TRadarMapFrame; TWindowActionPalette; TWindowCP
+root,0x00495659,0x0049565E,True,True,"instrumentation inventory, not a fix",0x495659,0x495640,unresolved,0,
+root,0x00557298,0x0055729D,True,True,"instrumentation inventory, not a fix",0x557298,0x557240,unresolved,0,
+root,0x0056775A,0x0056775F,True,True,"instrumentation inventory, not a fix",0x56775a,0x567720,candidate: 0 caller edges,1,TWindowOneShotCSD
+root,0x00569266,0x0056926B,True,True,"instrumentation inventory, not a fix",0x569266,0x569240,unresolved,0,
+root,0x0056A2A5,0x0056A2AA,True,True,"instrumentation inventory, not a fix",0x56a2a5,0x56a280,unresolved,0,
+root,0x0056C5E4,0x0056C5E9,True,True,"instrumentation inventory, not a fix",0x56c5e4,0x56c5b0,candidate: 0 caller edges,1,TWindowAP
+root,0x0056F186,0x0056F18B,True,True,"instrumentation inventory, not a fix",0x56f186,0x56f120,candidate: 0 caller edges,1,TWindowAPHelp
+root,0x0056F4A6,0x0056F4AB,True,True,"instrumentation inventory, not a fix",0x56f4a6,0x56f470,candidate: 0 caller edges,1,TWindowAPSmallHelp
+root,0x00570261,0x00570266,True,True,"instrumentation inventory, not a fix",0x570261,0x570220,candidate: 0 caller edges,1,TWindowCP
+root,0x005727F2,0x005727F7,True,True,"instrumentation inventory, not a fix",0x5727f2,0x5727b0,candidate: 0 caller edges,1,TNextPage
+root,0x005737B0,0x005737B5,True,True,"instrumentation inventory, not a fix",0x5737b0,0x573780,candidate: 0 caller edges,14,TAssertWindow; TItemExchangeWindowMessage; TSaveWindow; TSlotMenu; TWindowCommon; TWindowCommonActive; TWindowCompareItem; TWindowDialog; TWindowFortuneSlip; TWindowMessage; TWindowMessage2; TWindowMessageNI; TWindowPage; TWindowYesNo
+root,0x00574F79,0x00574F7E,True,True,"instrumentation inventory, not a fix",0x574f79,0x574f50,candidate: 0 caller edges,1,TWindowCursor
+root,0x00581F65,0x00581F6A,True,True,"instrumentation inventory, not a fix",0x581f65,0x581f30,candidate: 0 caller edges,4,TWindowCasinoCoin; TWindowCasinoMeseta; TWindowServerName; TWindowTitle
+root,0x0058B2E2,0x0058B2E7,True,True,"instrumentation inventory, not a fix",0x58b2e2,0x58b2a0,candidate: 0 caller edges,1,TWindowKey
+root,0x0058D51B,0x0058D520,True,True,"instrumentation inventory, not a fix",0x58d51b,0x58d4a0,unresolved,0,
+root,0x00590AF5,0x00590AFA,True,True,"instrumentation inventory, not a fix",0x590af5,0x590ab0,candidate: 0 caller edges,1,TMainMenu
+root,0x005959BE,0x005959C3,True,True,"instrumentation inventory, not a fix",0x5959be,0x595950,candidate: 0 caller edges,1,TWindowLevelUp
+root,0x005969A5,0x005969AA,True,True,"instrumentation inventory, not a fix",0x5969a5,0x596980,candidate: 0 caller edges,4,TWindowStatusBase; TWindowStatusItem; TWindowStatusPlayer; TWindowStatusProduct
+root,0x0059B4F6,0x0059B4FB,True,True,"instrumentation inventory, not a fix",0x59b4f6,0x59b4a0,candidate: 0 caller edges,1,TWindowFPS
+root,0x0059EC2E,0x0059EC33,True,True,"instrumentation inventory, not a fix",0x59ec2e,0x59ebf0,candidate: 0 caller edges,1,TWindowPossessionParam
+root,0x0059F380,0x0059F385,True,True,"instrumentation inventory, not a fix",0x59f380,0x59f360,candidate: 0 caller edges,1,TWindowShopName
+root,0x005A8A36,0x005A8A3B,True,True,"instrumentation inventory, not a fix",0x5a8a36,0x5a89f0,candidate: 0 caller edges,1,TWindowCharaMakeBack
+root,0x005ACADA,0x005ACADF,True,True,"instrumentation inventory, not a fix",0x5acada,0x5acac0,candidate: 0 caller edges,1,TWindowCharaMakeRace
+root,0x005AD416,0x005AD41B,True,True,"instrumentation inventory, not a fix",0x5ad416,0x5ad3d0,unresolved,0,
+root,0x005AE35A,0x005AE35F,True,True,"instrumentation inventory, not a fix",0x5ae35a,0x5ae330,unresolved,0,
+root,0x005AE875,0x005AE87A,True,True,"instrumentation inventory, not a fix",0x5ae875,0x5ae850,candidate: 0 caller edges,1,TMessageDisp
+root,0x005AEBA5,0x005AEBAA,True,True,"instrumentation inventory, not a fix",0x5aeba5,0x5aeb80,candidate: 0 caller edges,2,TRateDispWindow; TStatusDispMainMenuRight
+root,0x005C206A,0x005C206F,True,True,"instrumentation inventory, not a fix",0x5c206a,0x5c2050,unresolved,0,
+root,0x005C7345,0x005C734A,True,True,"instrumentation inventory, not a fix",0x5c7345,0x5c7320,candidate: 0 caller edges,1,TWindowResultRanking
+root,0x005CA4E5,0x005CA4EA,True,True,"instrumentation inventory, not a fix",0x5ca4e5,0x5ca4c0,candidate: 0 caller edges,1,TSaveWindowCtrl
+root,0x005CA518,0x005CA51D,True,True,"instrumentation inventory, not a fix",0x5ca518,0x5ca4c0,candidate: 0 caller edges,1,TSaveWindowCtrl
+root,0x005D1738,0x005D173D,True,True,"instrumentation inventory, not a fix",0x5d1738,0x5d1700,unresolved,0,
+root,0x0061AEE0,0x0061AEE5,True,True,"instrumentation inventory, not a fix",0x61aee0,0x61aec0,candidate: 0 caller edges,1,TGuildCardWindow
+root,0x00649781,0x00649786,True,True,"instrumentation inventory, not a fix",0x649781,0x649750,unresolved,0,
+root,0x006497B0,0x006497B5,True,True,"instrumentation inventory, not a fix",0x6497b0,0x649750,unresolved,0,
+root,0x006497F3,0x006497F8,True,True,"instrumentation inventory, not a fix",0x6497f3,0x649750,unresolved,0,
+root,0x0064981F,0x00649824,True,True,"instrumentation inventory, not a fix",0x64981f,0x649750,unresolved,0,
+root,0x0064A458,0x0064A45D,True,True,"instrumentation inventory, not a fix",0x64a458,0x64a430,unresolved,0,
+root,0x0064A65A,0x0064A65F,True,True,"instrumentation inventory, not a fix",0x64a65a,0x64a640,unresolved,0,
+root,0x0064DA4E,0x0064DA53,True,True,"instrumentation inventory, not a fix",0x64da4e,0x64d000,unresolved,0,
+root,0x0064DD20,0x0064DD25,True,True,"instrumentation inventory, not a fix",0x64dd20,0x64dd00,candidate: 0 caller edges,1,TWindowCharaMakeEdit
+root,0x006A1B2A,0x006A1B2F,True,True,"instrumentation inventory, not a fix",0x6a1b2a,0x6a1b10,candidate: 0 caller edges,3,TMapAnimeMonitor; TMapIcon; TMapIconSelect
+raw,0x00472C1C,0x00472C21,True,True,"instrumentation inventory, not a fix",0x472c1c,0x472bd0,unresolved,0,
+raw,0x00495FAE,0x00495FB3,True,True,"instrumentation inventory, not a fix",0x495fae,0x495ee0,unresolved,0,
+raw,0x004960C2,0x004960C7,True,True,"instrumentation inventory, not a fix",0x4960c2,0x495ee0,unresolved,0,
+raw,0x004960E6,0x004960EB,True,True,"instrumentation inventory, not a fix",0x4960e6,0x495ee0,unresolved,0,
+raw,0x00496137,0x0049613C,True,True,"instrumentation inventory, not a fix",0x496137,0x495ee0,unresolved,0,
+raw,0x0049F57A,0x0049F57F,True,True,"instrumentation inventory, not a fix",0x49f57a,0x49f470,unresolved,0,
+raw,0x0049F5A3,0x0049F5A8,True,True,"instrumentation inventory, not a fix",0x49f5a3,0x49f590,unresolved,0,
+raw,0x004A0ED2,0x004A0ED7,True,True,"instrumentation inventory, not a fix",0x4a0ed2,0x49f610,unresolved,0,
+raw,0x004A3552,0x004A3557,True,True,"instrumentation inventory, not a fix",0x4a3552,0x4a3400,unresolved,0,
+raw,0x004A3762,0x004A3767,True,True,"instrumentation inventory, not a fix",0x4a3762,0x4a3750,unresolved,0,
+raw,0x004B384A,0x004B384F,True,True,"instrumentation inventory, not a fix",0x4b384a,0x4b3740,unresolved,0,
+raw,0x004B38B2,0x004B38B7,True,True,"instrumentation inventory, not a fix",0x4b38b2,0x4b3740,unresolved,0,
+raw,0x004B60EA,0x004B60EF,True,True,"instrumentation inventory, not a fix",0x4b60ea,0x4b6070,unresolved,0,
+raw,0x004B73DA,0x004B73DF,True,True,"instrumentation inventory, not a fix",0x4b73da,0x4b7180,candidate: 1 caller edges,1,TFontDispManager
+raw,0x004B75E5,0x004B75EA,True,True,"instrumentation inventory, not a fix",0x4b75e5,0x4b7180,candidate: 1 caller edges,1,TFontDispManager
+raw,0x004B767B,0x004B7680,True,True,"instrumentation inventory, not a fix",0x4b767b,0x4b7630,candidate: 1 caller edges,1,TQuestUnitTelop
+raw,0x004F3790,0x004F3795,True,True,"instrumentation inventory, not a fix",0x4f3790,0x4f3710,unresolved,0,
+raw,0x0050BCAD,0x0050BCB2,True,True,"instrumentation inventory, not a fix",0x50bcad,0x50b990,unresolved,0,
+raw,0x0050BCC3,0x0050BCC8,True,True,"instrumentation inventory, not a fix",0x50bcc3,0x50b990,unresolved,0,
+raw,0x0050BCD9,0x0050BCDE,True,True,"instrumentation inventory, not a fix",0x50bcd9,0x50b990,unresolved,0,
+raw,0x0050BCEF,0x0050BCF4,True,True,"instrumentation inventory, not a fix",0x50bcef,0x50b990,unresolved,0,
+raw,0x00550C6C,0x00550C71,True,True,"instrumentation inventory, not a fix",0x550c6c,0x550ad0,unresolved,0,
+raw,0x0056C8DE,0x0056C8E3,True,True,"instrumentation inventory, not a fix",0x56c8de,0x56c610,candidate: 1 caller edges,1,TWindowAP
+raw,0x005738E8,0x005738ED,True,True,"instrumentation inventory, not a fix",0x5738e8,0x573870,candidate: 1 caller edges,2,TWindowResultSection; TWindowResultTotal
+raw,0x005759E3,0x005759E8,True,True,"instrumentation inventory, not a fix",0x5759e3,0x575960,unresolved,0,
+raw,0x00575A86,0x00575A8B,True,True,"instrumentation inventory, not a fix",0x575a86,0x575960,unresolved,0,
+raw,0x00575B26,0x00575B2B,True,True,"instrumentation inventory, not a fix",0x575b26,0x575960,unresolved,0,
+raw,0x00576FF3,0x00576FF8,True,True,"instrumentation inventory, not a fix",0x576ff3,0x576c30,candidate: 1 caller edges,5,TLobbyActionMenu; TWindowList; TWindowSelect; TWindowSelectSirent; TWindowSort
+raw,0x00577170,0x00577175,True,True,"instrumentation inventory, not a fix",0x577170,0x576c30,candidate: 1 caller edges,5,TLobbyActionMenu; TWindowList; TWindowSelect; TWindowSelectSirent; TWindowSort
+raw,0x00577249,0x0057724E,True,True,"instrumentation inventory, not a fix",0x577249,0x576c30,candidate: 1 caller edges,5,TLobbyActionMenu; TWindowList; TWindowSelect; TWindowSelectSirent; TWindowSort
+raw,0x0057F0C8,0x0057F0CD,True,True,"instrumentation inventory, not a fix",0x57f0c8,0x57efa0,candidate: 0 caller edges,3,TWindowSelectClock; TWindowSelectNumber; TWindowSelectNumberCoin
+raw,0x00580B66,0x00580B6B,True,True,"instrumentation inventory, not a fix",0x580b66,0x5809a0,candidate: 0 caller edges,1,TWindowTextInput
+raw,0x0058403F,0x00584044,True,True,"instrumentation inventory, not a fix",0x58403f,0x583f70,candidate: 0 caller edges,3,TFukidasiBase; TFukidasiNormal; TFukidasiObject
+raw,0x00584057,0x0058405C,True,True,"instrumentation inventory, not a fix",0x584057,0x583f70,candidate: 0 caller edges,3,TFukidasiBase; TFukidasiNormal; TFukidasiObject
+raw,0x0058406C,0x00584071,True,True,"instrumentation inventory, not a fix",0x58406c,0x583f70,candidate: 0 caller edges,3,TFukidasiBase; TFukidasiNormal; TFukidasiObject
+raw,0x00584098,0x0058409D,True,True,"instrumentation inventory, not a fix",0x584098,0x583f70,candidate: 0 caller edges,3,TFukidasiBase; TFukidasiNormal; TFukidasiObject
+raw,0x005840B8,0x005840BD,True,True,"instrumentation inventory, not a fix",0x5840b8,0x583f70,candidate: 0 caller edges,3,TFukidasiBase; TFukidasiNormal; TFukidasiObject
+raw,0x005840DF,0x005840E4,True,True,"instrumentation inventory, not a fix",0x5840df,0x583f70,candidate: 0 caller edges,3,TFukidasiBase; TFukidasiNormal; TFukidasiObject
+raw,0x00584100,0x00584105,True,True,"instrumentation inventory, not a fix",0x584100,0x583f70,candidate: 0 caller edges,3,TFukidasiBase; TFukidasiNormal; TFukidasiObject
+raw,0x00584120,0x00584125,True,True,"instrumentation inventory, not a fix",0x584120,0x583f70,candidate: 0 caller edges,3,TFukidasiBase; TFukidasiNormal; TFukidasiObject
+raw,0x00584140,0x00584145,True,True,"instrumentation inventory, not a fix",0x584140,0x583f70,candidate: 0 caller edges,3,TFukidasiBase; TFukidasiNormal; TFukidasiObject
+raw,0x0058416B,0x00584170,True,True,"instrumentation inventory, not a fix",0x58416b,0x583f70,candidate: 0 caller edges,3,TFukidasiBase; TFukidasiNormal; TFukidasiObject
+raw,0x0058418B,0x00584190,True,True,"instrumentation inventory, not a fix",0x58418b,0x583f70,candidate: 0 caller edges,3,TFukidasiBase; TFukidasiNormal; TFukidasiObject
+raw,0x005841B2,0x005841B7,True,True,"instrumentation inventory, not a fix",0x5841b2,0x583f70,candidate: 0 caller edges,3,TFukidasiBase; TFukidasiNormal; TFukidasiObject
+raw,0x005841D3,0x005841D8,True,True,"instrumentation inventory, not a fix",0x5841d3,0x583f70,candidate: 0 caller edges,3,TFukidasiBase; TFukidasiNormal; TFukidasiObject
+raw,0x00586ACD,0x00586AD2,True,True,"instrumentation inventory, not a fix",0x586acd,0x586a00,candidate: 0 caller edges,1,TFukidasiCtrl
+raw,0x00588B89,0x00588B8E,True,True,"instrumentation inventory, not a fix",0x588b89,0x588a70,candidate: 0 caller edges,1,TFukidasiQuestion
+raw,0x00588BB4,0x00588BB9,True,True,"instrumentation inventory, not a fix",0x588bb4,0x588a70,candidate: 0 caller edges,1,TFukidasiQuestion
+raw,0x00588BD4,0x00588BD9,True,True,"instrumentation inventory, not a fix",0x588bd4,0x588a70,candidate: 0 caller edges,1,TFukidasiQuestion
+raw,0x00588C10,0x00588C15,True,True,"instrumentation inventory, not a fix",0x588c10,0x588a70,candidate: 0 caller edges,1,TFukidasiQuestion
+raw,0x00588C49,0x00588C4E,True,True,"instrumentation inventory, not a fix",0x588c49,0x588a70,candidate: 0 caller edges,1,TFukidasiQuestion
+raw,0x00588C71,0x00588C76,True,True,"instrumentation inventory, not a fix",0x588c71,0x588a70,candidate: 0 caller edges,1,TFukidasiQuestion
+raw,0x00588C91,0x00588C96,True,True,"instrumentation inventory, not a fix",0x588c91,0x588a70,candidate: 0 caller edges,1,TFukidasiQuestion
+raw,0x00588CC2,0x00588CC7,True,True,"instrumentation inventory, not a fix",0x588cc2,0x588a70,candidate: 0 caller edges,1,TFukidasiQuestion
+raw,0x00588CEE,0x00588CF3,True,True,"instrumentation inventory, not a fix",0x588cee,0x588a70,candidate: 0 caller edges,1,TFukidasiQuestion
+raw,0x00588D03,0x00588D08,True,True,"instrumentation inventory, not a fix",0x588d03,0x588a70,candidate: 0 caller edges,1,TFukidasiQuestion
+raw,0x00589855,0x0058985A,True,True,"instrumentation inventory, not a fix",0x589855,0x589740,candidate: 0 caller edges,1,TFukidasiSurprise
+raw,0x00589881,0x00589886,True,True,"instrumentation inventory, not a fix",0x589881,0x589740,candidate: 0 caller edges,1,TFukidasiSurprise
+raw,0x005898A1,0x005898A6,True,True,"instrumentation inventory, not a fix",0x5898a1,0x589740,candidate: 0 caller edges,1,TFukidasiSurprise
+raw,0x005898C8,0x005898CD,True,True,"instrumentation inventory, not a fix",0x5898c8,0x589740,candidate: 0 caller edges,1,TFukidasiSurprise
+raw,0x005898F1,0x005898F6,True,True,"instrumentation inventory, not a fix",0x5898f1,0x589740,candidate: 0 caller edges,1,TFukidasiSurprise
+raw,0x0058991C,0x00589921,True,True,"instrumentation inventory, not a fix",0x58991c,0x589740,candidate: 0 caller edges,1,TFukidasiSurprise
+raw,0x0058993C,0x00589941,True,True,"instrumentation inventory, not a fix",0x58993c,0x589740,candidate: 0 caller edges,1,TFukidasiSurprise
+raw,0x00589963,0x00589968,True,True,"instrumentation inventory, not a fix",0x589963,0x589740,candidate: 0 caller edges,1,TFukidasiSurprise
+raw,0x00589983,0x00589988,True,True,"instrumentation inventory, not a fix",0x589983,0x589740,candidate: 0 caller edges,1,TFukidasiSurprise
+raw,0x00589997,0x0058999C,True,True,"instrumentation inventory, not a fix",0x589997,0x589740,candidate: 0 caller edges,1,TFukidasiSurprise
+raw,0x0058A5D1,0x0058A5D6,True,True,"instrumentation inventory, not a fix",0x58a5d1,0x58a4c0,candidate: 0 caller edges,1,TFukidasiWindow
+raw,0x0058EF2D,0x0058EF32,True,True,"instrumentation inventory, not a fix",0x58ef2d,0x58ed90,unresolved,0,
+raw,0x0058F04F,0x0058F054,True,True,"instrumentation inventory, not a fix",0x58f04f,0x58ed90,unresolved,0,
+raw,0x0058F171,0x0058F176,True,True,"instrumentation inventory, not a fix",0x58f171,0x58ed90,unresolved,0,
+raw,0x0059400E,0x00594013,True,True,"instrumentation inventory, not a fix",0x59400e,0x593f10,unresolved,0,
+raw,0x0059407F,0x00594084,True,True,"instrumentation inventory, not a fix",0x59407f,0x594020,unresolved,0,
+raw,0x00596538,0x0059653D,True,True,"instrumentation inventory, not a fix",0x596538,0x5960c0,candidate: 2 caller edges,1,TWindowNumber
+raw,0x00597F45,0x00597F4A,True,True,"instrumentation inventory, not a fix",0x597f45,0x597d20,candidate: 1 caller edges,1,TWindowStatusItem
+raw,0x00597F57,0x00597F5C,True,True,"instrumentation inventory, not a fix",0x597f57,0x597d20,candidate: 1 caller edges,1,TWindowStatusItem
+raw,0x00597F66,0x00597F6B,True,True,"instrumentation inventory, not a fix",0x597f66,0x597d20,candidate: 1 caller edges,1,TWindowStatusItem
+raw,0x0059AF06,0x0059AF0B,True,True,"instrumentation inventory, not a fix",0x59af06,0x59aca0,unresolved,0,
+raw,0x005A2121,0x005A2126,True,True,"instrumentation inventory, not a fix",0x5a2121,0x5a1e80,candidate: 0 caller edges,1,TLogWindow
+raw,0x005A47B1,0x005A47B6,True,True,"instrumentation inventory, not a fix",0x5a47b1,0x5a4640,unresolved,0,
+raw,0x005A6147,0x005A614C,True,True,"instrumentation inventory, not a fix",0x5a6147,0x5a6090,unresolved,0,
+raw,0x005A6307,0x005A630C,True,True,"instrumentation inventory, not a fix",0x5a6307,0x5a6220,unresolved,0,
+raw,0x005A6464,0x005A6469,True,True,"instrumentation inventory, not a fix",0x5a6464,0x5a6220,unresolved,0,
+raw,0x005A65DA,0x005A65DF,True,True,"instrumentation inventory, not a fix",0x5a65da,0x5a6220,unresolved,0,
+raw,0x005A65ED,0x005A65F2,True,True,"instrumentation inventory, not a fix",0x5a65ed,0x5a6220,unresolved,0,
+raw,0x005A6A2A,0x005A6A2F,True,True,"instrumentation inventory, not a fix",0x5a6a2a,0x5a6930,unresolved,0,
+raw,0x005C1855,0x005C185A,True,True,"instrumentation inventory, not a fix",0x5c1855,0x5c1730,unresolved,0,
+raw,0x005C190B,0x005C1910,True,True,"instrumentation inventory, not a fix",0x5c190b,0x5c1730,unresolved,0,
+raw,0x005C19C5,0x005C19CA,True,True,"instrumentation inventory, not a fix",0x5c19c5,0x5c1730,unresolved,0,
+raw,0x005C4C1F,0x005C4C24,True,True,"instrumentation inventory, not a fix",0x5c4c1f,0x5c4ba0,unresolved,0,
+raw,0x005D1CBD,0x005D1CC2,True,True,"instrumentation inventory, not a fix",0x5d1cbd,0x5d1c10,unresolved,0,
+raw,0x005D209C,0x005D20A1,True,True,"instrumentation inventory, not a fix",0x5d209c,0x5d1f40,unresolved,0,
+raw,0x005D24CA,0x005D24CF,True,True,"instrumentation inventory, not a fix",0x5d24ca,0x5d23f0,unresolved,0,
+raw,0x005D3D51,0x005D3D56,True,True,"instrumentation inventory, not a fix",0x5d3d51,0x5d3ca0,candidate: 0 caller edges,1,TRadarMapMainMenu
+raw,0x005D59C7,0x005D59CC,True,True,"instrumentation inventory, not a fix",0x5d59c7,0x5d5680,candidate: 1 caller edges,1,TRadarMapObject
+raw,0x005D62CA,0x005D62CF,True,True,"instrumentation inventory, not a fix",0x5d62ca,0x5d6100,unresolved,0,
+raw,0x005D62E0,0x005D62E5,True,True,"instrumentation inventory, not a fix",0x5d62e0,0x5d6100,unresolved,0,
+raw,0x005D62F6,0x005D62FB,True,True,"instrumentation inventory, not a fix",0x5d62f6,0x5d6100,unresolved,0,
+raw,0x005D630F,0x005D6314,True,True,"instrumentation inventory, not a fix",0x5d630f,0x5d6100,unresolved,0,
+raw,0x0064866E,0x00648673,True,True,"instrumentation inventory, not a fix",0x64866e,0x648410,candidate: 0 caller edges,1,TQuestUnitTelop
+raw,0x006AA497,0x006AA49C,True,True,"instrumentation inventory, not a fix",0x6aa497,0x6aa210,candidate: 0 caller edges,1,TMapDisplayer
+raw,0x00785662,0x00785667,True,True,"instrumentation inventory, not a fix",0x785662,0x785650,unresolved,0,
+glyph,0x004B874E,0x004B8753,True,True,"instrumentation inventory, not a fix",0x4b874e,0x4b8090,candidate: 1 caller edges,2,TTransWindow; TWindowResultCommon
+glyph,0x004B8B78,0x004B8B7D,True,True,"instrumentation inventory, not a fix",0x4b8b78,0x4b87c0,unresolved,0,
+glyph,0x004B8D82,0x004B8D87,True,True,"instrumentation inventory, not a fix",0x4b8d82,0x4b8bc0,candidate: 1 caller edges,1,TWindowMailMessage
+wrapper,0x00557204,0x00557209,True,True,provenance only,0x557204,0x557050,unresolved,0,
+wrapper,0x0056732E,0x00567333,True,True,provenance only,0x56732e,0x567300,candidate: 1 caller edges,4,TSaveWindow; TWindowCasinoMeseta; TWindowServerName; TWindowTitle
+wrapper,0x00567386,0x0056738B,True,True,provenance only,0x567386,0x567340,candidate: 1 caller edges,8,TCasinoLineWindow; TLineWindow; TLineWindowCore; TSaveWindow; TServerLineWindow; TWindowCasinoMeseta; TWindowServerName; TWindowTitle
+wrapper,0x005673E3,0x005673E8,True,True,provenance only,0x5673e3,0x567390,candidate: 1 caller edges,1,TRateDispWindow
+wrapper,0x00569E8A,0x00569E8F,True,True,provenance only,0x569e8a,0x569d60,unresolved,0,
+wrapper,0x00569F39,0x00569F3E,True,True,provenance only,0x569f39,0x569d60,unresolved,0,
+wrapper,0x00569FC2,0x00569FC7,True,True,provenance only,0x569fc2,0x569d60,unresolved,0,
+wrapper,0x0056F0DD,0x0056F0E2,True,True,provenance only,0x56f0dd,0x56f000,candidate: 0 caller edges,1,TWindowAPHelp
+wrapper,0x0057093C,0x00570941,True,True,provenance only,0x57093c,0x570820,unresolved,0,
+wrapper,0x00570A0C,0x00570A11,True,True,provenance only,0x570a0c,0x570820,unresolved,0,
+wrapper,0x00570A90,0x00570A95,True,True,provenance only,0x570a90,0x570820,unresolved,0,
+wrapper,0x005764F7,0x005764FC,True,True,provenance only,0x5764f7,0x5763a0,candidate: 1 caller edges,3,TWindowSelect; TWindowSelectSirent; TWindowSort
+wrapper,0x0057668A,0x0057668F,True,True,provenance only,0x57668a,0x5763a0,candidate: 1 caller edges,3,TWindowSelect; TWindowSelectSirent; TWindowSort
+wrapper,0x00576994,0x00576999,True,True,provenance only,0x576994,0x5763a0,candidate: 1 caller edges,3,TWindowSelect; TWindowSelectSirent; TWindowSort
+wrapper,0x00576A7E,0x00576A83,True,True,provenance only,0x576a7e,0x5763a0,candidate: 1 caller edges,3,TWindowSelect; TWindowSelectSirent; TWindowSort
+wrapper,0x00576C03,0x00576C08,True,True,provenance only,0x576c03,0x5763a0,candidate: 1 caller edges,3,TWindowSelect; TWindowSelectSirent; TWindowSort
+wrapper,0x00578E65,0x00578E6A,True,True,provenance only,0x578e65,0x578d00,candidate: 0 caller edges,2,TLobbyActionMenu; TWindowList
+wrapper,0x0057BDA0,0x0057BDA5,True,True,provenance only,0x57bda0,0x57bc40,candidate: 0 caller edges,7,TAssertWindow; TItemExchangeWindowMessage; TWindowDialog; TWindowMessage; TWindowMessage2; TWindowMessageNI; TWindowYesNo
+wrapper,0x0057EECF,0x0057EED4,True,True,provenance only,0x57eecf,0x57ed80,candidate: 0 caller edges,1,TWindowSelectNumber
+wrapper,0x00580990,0x00580995,True,True,provenance only,0x580990,0x580840,candidate: 0 caller edges,1,TWindowTextInput
+wrapper,0x00582099,0x0058209E,True,True,provenance only,0x582099,0x581fb0,candidate: 0 caller edges,3,TWindowCasinoMeseta; TWindowServerName; TWindowTitle
+wrapper,0x00584E30,0x00584E35,True,True,provenance only,0x584e30,0x584d60,candidate: 0 caller edges,5,TFukidasiBase; TFukidasiNormal; TFukidasiObject; TFukidasiQuestion; TFukidasiSurprise
+wrapper,0x00584F57,0x00584F5C,True,True,provenance only,0x584f57,0x584ea0,candidate: 0 caller edges,3,TFukidasiBase; TFukidasiQuestion; TFukidasiSurprise
+wrapper,0x00587B43,0x00587B48,True,True,provenance only,0x587b43,0x587a90,candidate: 0 caller edges,2,TFukidasiNormal; TFukidasiObject
+wrapper,0x0058A473,0x0058A478,True,True,provenance only,0x58a473,0x58a2b0,candidate: 0 caller edges,1,TFukidasiWindow
+wrapper,0x0058A4AA,0x0058A4AF,True,True,provenance only,0x58a4aa,0x58a2b0,candidate: 0 caller edges,1,TFukidasiWindow
+wrapper,0x0058B282,0x0058B287,True,True,provenance only,0x58b282,0x58b0f0,candidate: 0 caller edges,1,TWindowKey
+wrapper,0x0058CACB,0x0058CAD0,True,True,provenance only,0x58cacb,0x58c990,unresolved,0,
+wrapper,0x005910DA,0x005910DF,True,True,provenance only,0x5910da,0x590dc0,unresolved,0,
+wrapper,0x00593784,0x00593789,True,True,provenance only,0x593784,0x5934f0,unresolved,0,
+wrapper,0x00596E58,0x00596E5D,True,True,provenance only,0x596e58,0x596d60,candidate: 1 caller edges,1,TWindowStatusItem
+wrapper,0x00596F16,0x00596F1B,True,True,provenance only,0x596f16,0x596d60,candidate: 1 caller edges,1,TWindowStatusItem
+wrapper,0x00596FC9,0x00596FCE,True,True,provenance only,0x596fc9,0x596d60,candidate: 1 caller edges,1,TWindowStatusItem
+wrapper,0x00597009,0x0059700E,True,True,provenance only,0x597009,0x596d60,candidate: 1 caller edges,1,TWindowStatusItem
+wrapper,0x005970BB,0x005970C0,True,True,provenance only,0x5970bb,0x596d60,candidate: 1 caller edges,1,TWindowStatusItem
+wrapper,0x00597229,0x0059722E,True,True,provenance only,0x597229,0x596d60,candidate: 1 caller edges,1,TWindowStatusItem
+wrapper,0x005972E6,0x005972EB,True,True,provenance only,0x5972e6,0x596d60,candidate: 1 caller edges,1,TWindowStatusItem
+wrapper,0x0059739B,0x005973A0,True,True,provenance only,0x59739b,0x596d60,candidate: 1 caller edges,1,TWindowStatusItem
+wrapper,0x0059744F,0x00597454,True,True,provenance only,0x59744f,0x596d60,candidate: 1 caller edges,1,TWindowStatusItem
+wrapper,0x0059751D,0x00597522,True,True,provenance only,0x59751d,0x596d60,candidate: 1 caller edges,1,TWindowStatusItem
+wrapper,0x005975CC,0x005975D1,True,True,provenance only,0x5975cc,0x596d60,candidate: 1 caller edges,1,TWindowStatusItem
+wrapper,0x0059768B,0x00597690,True,True,provenance only,0x59768b,0x596d60,candidate: 1 caller edges,1,TWindowStatusItem
+wrapper,0x00597782,0x00597787,True,True,provenance only,0x597782,0x596d60,candidate: 1 caller edges,1,TWindowStatusItem
+wrapper,0x00597874,0x00597879,True,True,provenance only,0x597874,0x596d60,candidate: 1 caller edges,1,TWindowStatusItem
+wrapper,0x0059798F,0x00597994,True,True,provenance only,0x59798f,0x596d60,candidate: 1 caller edges,1,TWindowStatusItem
+wrapper,0x00597A9E,0x00597AA3,True,True,provenance only,0x597a9e,0x596d60,candidate: 1 caller edges,1,TWindowStatusItem
+wrapper,0x00597ADE,0x00597AE3,True,True,provenance only,0x597ade,0x596d60,candidate: 1 caller edges,1,TWindowStatusItem
+wrapper,0x00597B21,0x00597B26,True,True,provenance only,0x597b21,0x596d60,candidate: 1 caller edges,1,TWindowStatusItem
+wrapper,0x00598350,0x00598355,True,True,provenance only,0x598350,0x598210,candidate: 0 caller edges,1,TWindowStatusPlayer
+wrapper,0x005983EE,0x005983F3,True,True,provenance only,0x5983ee,0x598210,candidate: 0 caller edges,1,TWindowStatusPlayer
+wrapper,0x0059843C,0x00598441,True,True,provenance only,0x59843c,0x598210,candidate: 0 caller edges,1,TWindowStatusPlayer
+wrapper,0x005984DD,0x005984E2,True,True,provenance only,0x5984dd,0x598210,candidate: 0 caller edges,1,TWindowStatusPlayer
+wrapper,0x00598585,0x0059858A,True,True,provenance only,0x598585,0x598210,candidate: 0 caller edges,1,TWindowStatusPlayer
+wrapper,0x00598626,0x0059862B,True,True,provenance only,0x598626,0x598210,candidate: 0 caller edges,1,TWindowStatusPlayer
+wrapper,0x0059869F,0x005986A4,True,True,provenance only,0x59869f,0x598210,candidate: 0 caller edges,1,TWindowStatusPlayer
+wrapper,0x00598737,0x0059873C,True,True,provenance only,0x598737,0x598210,candidate: 0 caller edges,1,TWindowStatusPlayer
+wrapper,0x005987CD,0x005987D2,True,True,provenance only,0x5987cd,0x598210,candidate: 0 caller edges,1,TWindowStatusPlayer
+wrapper,0x00598864,0x00598869,True,True,provenance only,0x598864,0x598210,candidate: 0 caller edges,1,TWindowStatusPlayer
+wrapper,0x005988C2,0x005988C7,True,True,provenance only,0x5988c2,0x598210,candidate: 0 caller edges,1,TWindowStatusPlayer
+wrapper,0x005995C0,0x005995C5,True,True,provenance only,0x5995c0,0x5994c0,candidate: 1 caller edges,1,TWindowStatusProduct
+wrapper,0x00599FAB,0x00599FB0,True,True,provenance only,0x599fab,0x599ec0,candidate: 1 caller edges,1,TWindowStatusProduct
+wrapper,0x00599FE7,0x00599FEC,True,True,provenance only,0x599fe7,0x599ec0,candidate: 1 caller edges,1,TWindowStatusProduct
+wrapper,0x0059A0F4,0x0059A0F9,True,True,provenance only,0x59a0f4,0x59a010,candidate: 1 caller edges,1,TWindowStatusProduct
+wrapper,0x0059A130,0x0059A135,True,True,provenance only,0x59a130,0x59a010,candidate: 1 caller edges,1,TWindowStatusProduct
+wrapper,0x0059C198,0x0059C19D,True,True,provenance only,0x59c198,0x59c090,candidate: 0 caller edges,1,TWindowLockOnInfo
+wrapper,0x0059ED45,0x0059ED4A,True,True,provenance only,0x59ed45,0x59ec50,candidate: 1 caller edges,1,TWindowPossessionParam
+wrapper,0x0059EFE7,0x0059EFEC,True,True,provenance only,0x59efe7,0x59ed60,candidate: 1 caller edges,1,TWindowPossessionParam
+wrapper,0x0059F484,0x0059F489,True,True,provenance only,0x59f484,0x59f3a0,unresolved,0,
+wrapper,0x005A0022,0x005A0027,True,True,provenance only,0x5a0022,0x59ff30,unresolved,0,
+wrapper,0x005A1D86,0x005A1D8B,True,True,provenance only,0x5a1d86,0x5a1a50,candidate: 0 caller edges,1,TLogWindow
+wrapper,0x005A1E2A,0x005A1E2F,True,True,provenance only,0x5a1e2a,0x5a1a50,candidate: 0 caller edges,1,TLogWindow
+wrapper,0x005A299F,0x005A29A4,True,True,provenance only,0x5a299f,0x5a27c0,candidate: 0 caller edges,1,TLogWindowSelect
+wrapper,0x005A2A08,0x005A2A0D,True,True,provenance only,0x5a2a08,0x5a27c0,candidate: 0 caller edges,1,TLogWindowSelect
+wrapper,0x005A2A41,0x005A2A46,True,True,provenance only,0x5a2a41,0x5a27c0,candidate: 0 caller edges,1,TLogWindowSelect
+wrapper,0x005A3FB8,0x005A3FBD,True,True,provenance only,0x5a3fb8,0x5a3ed0,unresolved,0,
+wrapper,0x005A7C38,0x005A7C3D,True,True,provenance only,0x5a7c38,0x5a7ab0,unresolved,0,
+wrapper,0x005AFCCA,0x005AFCCF,True,True,provenance only,0x5afcca,0x5afc10,unresolved,0,
+wrapper,0x005AFD01,0x005AFD06,True,True,provenance only,0x5afd01,0x5afc10,unresolved,0,
+wrapper,0x005AFD32,0x005AFD37,True,True,provenance only,0x5afd32,0x5afc10,unresolved,0,
+wrapper,0x005AFD5F,0x005AFD64,True,True,provenance only,0x5afd5f,0x5afc10,unresolved,0,
+wrapper,0x005AFDE9,0x005AFDEE,True,True,provenance only,0x5afde9,0x5afc10,unresolved,0,
+wrapper,0x005AFE1A,0x005AFE1F,True,True,provenance only,0x5afe1a,0x5afc10,unresolved,0,
+wrapper,0x005AFE64,0x005AFE69,True,True,provenance only,0x5afe64,0x5afc10,unresolved,0,
+wrapper,0x005AFE8D,0x005AFE92,True,True,provenance only,0x5afe8d,0x5afc10,unresolved,0,
+wrapper,0x005B0310,0x005B0315,True,True,provenance only,0x5b0310,0x5b0260,unresolved,0,
+wrapper,0x005B0339,0x005B033E,True,True,provenance only,0x5b0339,0x5b0260,unresolved,0,
+wrapper,0x005B1824,0x005B1829,True,True,provenance only,0x5b1824,0x5b1700,unresolved,0,
+wrapper,0x005B1895,0x005B189A,True,True,provenance only,0x5b1895,0x5b1700,unresolved,0,
+wrapper,0x005B18FF,0x005B1904,True,True,provenance only,0x5b18ff,0x5b1700,unresolved,0,
+wrapper,0x005B19CB,0x005B19D0,True,True,provenance only,0x5b19cb,0x5b1920,unresolved,0,
+wrapper,0x005B1A34,0x005B1A39,True,True,provenance only,0x5b1a34,0x5b1920,unresolved,0,
+wrapper,0x005B201B,0x005B2020,True,True,provenance only,0x5b201b,0x5b1fc0,unresolved,0,
+wrapper,0x005B215A,0x005B215F,True,True,provenance only,0x5b215a,0x5b1fc0,unresolved,0,
+wrapper,0x005B420C,0x005B4211,True,True,provenance only,0x5b420c,0x5b41b0,unresolved,0,
+wrapper,0x005B4244,0x005B4249,True,True,provenance only,0x5b4244,0x5b41b0,unresolved,0,
+wrapper,0x005B4271,0x005B4276,True,True,provenance only,0x5b4271,0x5b41b0,unresolved,0,
+wrapper,0x005B429D,0x005B42A2,True,True,provenance only,0x5b429d,0x5b41b0,unresolved,0,
+wrapper,0x005B42F7,0x005B42FC,True,True,provenance only,0x5b42f7,0x5b41b0,unresolved,0,
+wrapper,0x005B4343,0x005B4348,True,True,provenance only,0x5b4343,0x5b41b0,unresolved,0,
+wrapper,0x005B4816,0x005B481B,True,True,provenance only,0x5b4816,0x5b47e0,unresolved,0,
+wrapper,0x005B484E,0x005B4853,True,True,provenance only,0x5b484e,0x5b47e0,unresolved,0,
+wrapper,0x005B489B,0x005B48A0,True,True,provenance only,0x5b489b,0x5b47e0,unresolved,0,
+wrapper,0x005B498D,0x005B4992,True,True,provenance only,0x5b498d,0x5b4900,unresolved,0,
+wrapper,0x005B4E5D,0x005B4E62,True,True,provenance only,0x5b4e5d,0x5b4e20,candidate: 2 caller edges,1,TStatusDispMainMenuRight
+wrapper,0x005B4E91,0x005B4E96,True,True,provenance only,0x5b4e91,0x5b4e20,candidate: 2 caller edges,1,TStatusDispMainMenuRight
+wrapper,0x005B4EBF,0x005B4EC4,True,True,provenance only,0x5b4ebf,0x5b4e20,candidate: 2 caller edges,1,TStatusDispMainMenuRight
+wrapper,0x005B4EF1,0x005B4EF6,True,True,provenance only,0x5b4ef1,0x5b4e20,candidate: 2 caller edges,1,TStatusDispMainMenuRight
+wrapper,0x005B4F51,0x005B4F56,True,True,provenance only,0x5b4f51,0x5b4e20,candidate: 2 caller edges,1,TStatusDispMainMenuRight
+wrapper,0x005B5081,0x005B5086,True,True,provenance only,0x5b5081,0x5b4fa0,candidate: 2 caller edges,1,TStatusDispMainMenuRight
+wrapper,0x005B511E,0x005B5123,True,True,provenance only,0x5b511e,0x5b4fa0,candidate: 2 caller edges,1,TStatusDispMainMenuRight
+wrapper,0x005B5134,0x005B5139,True,True,provenance only,0x5b5134,0x5b4fa0,candidate: 2 caller edges,1,TStatusDispMainMenuRight
+wrapper,0x005B55CB,0x005B55D0,True,True,provenance only,0x5b55cb,0x5b55a0,unresolved,0,
+wrapper,0x005B5689,0x005B568E,True,True,provenance only,0x5b5689,0x5b55a0,unresolved,0,
+wrapper,0x005B56AE,0x005B56B3,True,True,provenance only,0x5b56ae,0x5b55a0,unresolved,0,
+wrapper,0x005B5942,0x005B5947,True,True,provenance only,0x5b5942,0x5b58f0,unresolved,0,
+wrapper,0x005B59D6,0x005B59DB,True,True,provenance only,0x5b59d6,0x5b58f0,unresolved,0,
+wrapper,0x005B5A21,0x005B5A26,True,True,provenance only,0x5b5a21,0x5b5a00,candidate: 1 caller edges,1,TStatusDispMainMenuRight
+wrapper,0x005B5AC8,0x005B5ACD,True,True,provenance only,0x5b5ac8,0x5b5a80,unresolved,0,
+wrapper,0x005B5B55,0x005B5B5A,True,True,provenance only,0x5b5b55,0x5b5a80,unresolved,0,
+wrapper,0x005B5BD2,0x005B5BD7,True,True,provenance only,0x5b5bd2,0x5b5a80,unresolved,0,
+wrapper,0x005B5C38,0x005B5C3D,True,True,provenance only,0x5b5c38,0x5b5bf0,unresolved,0,
+wrapper,0x005B62C4,0x005B62C9,True,True,provenance only,0x5b62c4,0x5b6100,candidate: 0 caller edges,1,TWindowCompareItem
+wrapper,0x005B6FBF,0x005B6FC4,True,True,provenance only,0x5b6fbf,0x5b6df0,unresolved,0,
+wrapper,0x005B7060,0x005B7065,True,True,provenance only,0x5b7060,0x5b6df0,unresolved,0,
+wrapper,0x005B70A2,0x005B70A7,True,True,provenance only,0x5b70a2,0x5b6df0,unresolved,0,
+wrapper,0x005B7142,0x005B7147,True,True,provenance only,0x5b7142,0x5b6df0,unresolved,0,
+wrapper,0x005B73FC,0x005B7401,True,True,provenance only,0x5b73fc,0x5b71d0,unresolved,0,
+wrapper,0x005B7501,0x005B7506,True,True,provenance only,0x5b7501,0x5b71d0,unresolved,0,
+wrapper,0x005B868D,0x005B8692,True,True,provenance only,0x5b868d,0x5b85e0,unresolved,0,
+wrapper,0x005B86B6,0x005B86BB,True,True,provenance only,0x5b86b6,0x5b85e0,unresolved,0,
+wrapper,0x005B86DF,0x005B86E4,True,True,provenance only,0x5b86df,0x5b85e0,unresolved,0,
+wrapper,0x005B878E,0x005B8793,True,True,provenance only,0x5b878e,0x5b85e0,unresolved,0,
+wrapper,0x005B87C3,0x005B87C8,True,True,provenance only,0x5b87c3,0x5b85e0,unresolved,0,
+wrapper,0x005B87EC,0x005B87F1,True,True,provenance only,0x5b87ec,0x5b85e0,unresolved,0,
+wrapper,0x005B8A1A,0x005B8A1F,True,True,provenance only,0x5b8a1a,0x5b85e0,unresolved,0,
+wrapper,0x005B8B75,0x005B8B7A,True,True,provenance only,0x5b8b75,0x5b8ad0,unresolved,0,
+wrapper,0x005B90A9,0x005B90AE,True,True,provenance only,0x5b90a9,0x5b8f80,unresolved,0,
+wrapper,0x005B92D3,0x005B92D8,True,True,provenance only,0x5b92d3,0x5b8f80,unresolved,0,
+wrapper,0x005B9376,0x005B937B,True,True,provenance only,0x5b9376,0x5b8f80,unresolved,0,
+wrapper,0x005B959F,0x005B95A4,True,True,provenance only,0x5b959f,0x5b8f80,unresolved,0,
+wrapper,0x005B98CC,0x005B98D1,True,True,provenance only,0x5b98cc,0x5b9820,unresolved,0,
+wrapper,0x005B9ABF,0x005B9AC4,True,True,provenance only,0x5b9abf,0x5b9820,unresolved,0,
+wrapper,0x005BA17E,0x005BA183,True,True,provenance only,0x5ba17e,0x5ba0c0,unresolved,0,
+wrapper,0x005BA1A7,0x005BA1AC,True,True,provenance only,0x5ba1a7,0x5ba0c0,unresolved,0,
+wrapper,0x005BA1D0,0x005BA1D5,True,True,provenance only,0x5ba1d0,0x5ba0c0,unresolved,0,
+wrapper,0x005BA646,0x005BA64B,True,True,provenance only,0x5ba646,0x5ba570,unresolved,0,
+wrapper,0x005BA679,0x005BA67E,True,True,provenance only,0x5ba679,0x5ba570,unresolved,0,
+wrapper,0x005BA71D,0x005BA722,True,True,provenance only,0x5ba71d,0x5ba570,unresolved,0,
+wrapper,0x005BA750,0x005BA755,True,True,provenance only,0x5ba750,0x5ba570,unresolved,0,
+wrapper,0x005BA7A3,0x005BA7A8,True,True,provenance only,0x5ba7a3,0x5ba570,unresolved,0,
+wrapper,0x005BB4BF,0x005BB4C4,True,True,provenance only,0x5bb4bf,0x5bb1f0,unresolved,0,
+wrapper,0x005BB578,0x005BB57D,True,True,provenance only,0x5bb578,0x5bb1f0,unresolved,0,
+wrapper,0x005BB619,0x005BB61E,True,True,provenance only,0x5bb619,0x5bb1f0,unresolved,0,
+wrapper,0x005BB6C1,0x005BB6C6,True,True,provenance only,0x5bb6c1,0x5bb1f0,unresolved,0,
+wrapper,0x005BB77D,0x005BB782,True,True,provenance only,0x5bb77d,0x5bb1f0,unresolved,0,
+wrapper,0x005BB7A6,0x005BB7AB,True,True,provenance only,0x5bb7a6,0x5bb1f0,unresolved,0,
+wrapper,0x005BB7CF,0x005BB7D4,True,True,provenance only,0x5bb7cf,0x5bb1f0,unresolved,0,
+wrapper,0x005BC1CC,0x005BC1D1,True,True,provenance only,0x5bc1cc,0x5bc020,unresolved,0,
+wrapper,0x005BC21E,0x005BC223,True,True,provenance only,0x5bc21e,0x5bc020,unresolved,0,
+wrapper,0x005BC2CA,0x005BC2CF,True,True,provenance only,0x5bc2ca,0x5bc020,unresolved,0,
+wrapper,0x005BC3A6,0x005BC3AB,True,True,provenance only,0x5bc3a6,0x5bc020,unresolved,0,
+wrapper,0x005BC452,0x005BC457,True,True,provenance only,0x5bc452,0x5bc020,unresolved,0,
+wrapper,0x005BC4E9,0x005BC4EE,True,True,provenance only,0x5bc4e9,0x5bc020,unresolved,0,
+wrapper,0x005BC590,0x005BC595,True,True,provenance only,0x5bc590,0x5bc020,unresolved,0,
+wrapper,0x005BC633,0x005BC638,True,True,provenance only,0x5bc633,0x5bc020,unresolved,0,
+wrapper,0x005BC6D6,0x005BC6DB,True,True,provenance only,0x5bc6d6,0x5bc020,unresolved,0,
+wrapper,0x005BC779,0x005BC77E,True,True,provenance only,0x5bc779,0x5bc020,unresolved,0,
+wrapper,0x005BC81C,0x005BC821,True,True,provenance only,0x5bc81c,0x5bc020,unresolved,0,
+wrapper,0x005BC8BF,0x005BC8C4,True,True,provenance only,0x5bc8bf,0x5bc020,unresolved,0,
+wrapper,0x005BC962,0x005BC967,True,True,provenance only,0x5bc962,0x5bc020,unresolved,0,
+wrapper,0x005BCA05,0x005BCA0A,True,True,provenance only,0x5bca05,0x5bc020,unresolved,0,
+wrapper,0x005BCAA5,0x005BCAAA,True,True,provenance only,0x5bcaa5,0x5bc020,unresolved,0,
+wrapper,0x005BCB48,0x005BCB4D,True,True,provenance only,0x5bcb48,0x5bc020,unresolved,0,
+wrapper,0x005BCBEB,0x005BCBF0,True,True,provenance only,0x5bcbeb,0x5bc020,unresolved,0,
+wrapper,0x005BE6BC,0x005BE6C1,True,True,provenance only,0x5be6bc,0x5be530,unresolved,0,
+wrapper,0x005BE6DE,0x005BE6E3,True,True,provenance only,0x5be6de,0x5be530,unresolved,0,
+wrapper,0x005BE6E7,0x005BE6EC,True,True,provenance only,0x5be6e7,0x5be530,unresolved,0,
+wrapper,0x005BE71B,0x005BE720,True,True,provenance only,0x5be71b,0x5be530,unresolved,0,
+wrapper,0x005BE762,0x005BE767,True,True,provenance only,0x5be762,0x5be530,unresolved,0,
+wrapper,0x005BE796,0x005BE79B,True,True,provenance only,0x5be796,0x5be530,unresolved,0,
+wrapper,0x005BE7E7,0x005BE7EC,True,True,provenance only,0x5be7e7,0x5be530,unresolved,0,
+wrapper,0x005BE816,0x005BE81B,True,True,provenance only,0x5be816,0x5be530,unresolved,0,
+wrapper,0x005BE867,0x005BE86C,True,True,provenance only,0x5be867,0x5be530,unresolved,0,
+wrapper,0x005BE896,0x005BE89B,True,True,provenance only,0x5be896,0x5be530,unresolved,0,
+wrapper,0x005BE8E7,0x005BE8EC,True,True,provenance only,0x5be8e7,0x5be530,unresolved,0,
+wrapper,0x005BE916,0x005BE91B,True,True,provenance only,0x5be916,0x5be530,unresolved,0,
+wrapper,0x005BE967,0x005BE96C,True,True,provenance only,0x5be967,0x5be530,unresolved,0,
+wrapper,0x005BE9EB,0x005BE9F0,True,True,provenance only,0x5be9eb,0x5be530,unresolved,0,
+wrapper,0x005BEA0D,0x005BEA12,True,True,provenance only,0x5bea0d,0x5be530,unresolved,0,
+wrapper,0x005BEB67,0x005BEB6C,True,True,provenance only,0x5beb67,0x5bea30,unresolved,0,
+wrapper,0x005BEB95,0x005BEB9A,True,True,provenance only,0x5beb95,0x5bea30,unresolved,0,
+wrapper,0x005BEBE6,0x005BEBEB,True,True,provenance only,0x5bebe6,0x5bea30,unresolved,0,
+wrapper,0x005BF342,0x005BF347,True,True,provenance only,0x5bf342,0x5bf1f0,unresolved,0,
+wrapper,0x005BF367,0x005BF36C,True,True,provenance only,0x5bf367,0x5bf1f0,unresolved,0,
+wrapper,0x005BF3C9,0x005BF3CE,True,True,provenance only,0x5bf3c9,0x5bf1f0,unresolved,0,
+wrapper,0x005BF40F,0x005BF414,True,True,provenance only,0x5bf40f,0x5bf1f0,unresolved,0,
+wrapper,0x005BF474,0x005BF479,True,True,provenance only,0x5bf474,0x5bf1f0,unresolved,0,
+wrapper,0x005BF4BA,0x005BF4BF,True,True,provenance only,0x5bf4ba,0x5bf1f0,unresolved,0,
+wrapper,0x005BF51F,0x005BF524,True,True,provenance only,0x5bf51f,0x5bf1f0,unresolved,0,
+wrapper,0x005BF584,0x005BF589,True,True,provenance only,0x5bf584,0x5bf1f0,unresolved,0,
+wrapper,0x005BF5E9,0x005BF5EE,True,True,provenance only,0x5bf5e9,0x5bf1f0,unresolved,0,
+wrapper,0x005BF7AF,0x005BF7B4,True,True,provenance only,0x5bf7af,0x5bf1f0,unresolved,0,
+wrapper,0x005BF815,0x005BF81A,True,True,provenance only,0x5bf815,0x5bf1f0,unresolved,0,
+wrapper,0x005BF98E,0x005BF993,True,True,provenance only,0x5bf98e,0x5bf1f0,unresolved,0,
+wrapper,0x005C0260,0x005C0265,True,True,provenance only,0x5c0260,0x5c0180,unresolved,0,
+wrapper,0x005C030C,0x005C0311,True,True,provenance only,0x5c030c,0x5c0180,unresolved,0,
+wrapper,0x005C03BD,0x005C03C2,True,True,provenance only,0x5c03bd,0x5c0180,unresolved,0,
+wrapper,0x005C03EC,0x005C03F1,True,True,provenance only,0x5c03ec,0x5c0180,unresolved,0,
+wrapper,0x005C046A,0x005C046F,True,True,provenance only,0x5c046a,0x5c0180,unresolved,0,
+wrapper,0x005C04AF,0x005C04B4,True,True,provenance only,0x5c04af,0x5c0180,unresolved,0,
+wrapper,0x005C05EF,0x005C05F4,True,True,provenance only,0x5c05ef,0x5c0520,unresolved,0,
+wrapper,0x005C0618,0x005C061D,True,True,provenance only,0x5c0618,0x5c0520,unresolved,0,
+wrapper,0x005C0760,0x005C0765,True,True,provenance only,0x5c0760,0x5c0630,unresolved,0,
+wrapper,0x005C07B3,0x005C07B8,True,True,provenance only,0x5c07b3,0x5c0630,unresolved,0,
+wrapper,0x005C07DC,0x005C07E1,True,True,provenance only,0x5c07dc,0x5c0630,unresolved,0,
+wrapper,0x005C0949,0x005C094E,True,True,provenance only,0x5c0949,0x5c0870,unresolved,0,
+wrapper,0x005C0991,0x005C0996,True,True,provenance only,0x5c0991,0x5c0870,unresolved,0,
+wrapper,0x005C09B9,0x005C09BE,True,True,provenance only,0x5c09b9,0x5c0870,unresolved,0,
+wrapper,0x005C09E9,0x005C09EE,True,True,provenance only,0x5c09e9,0x5c0870,unresolved,0,
+wrapper,0x005C6FAA,0x005C6FAF,True,True,provenance only,0x5c6faa,0x5c6690,candidate: 1 caller edges,1,TWindowResultRanking
+wrapper,0x005C6FCB,0x005C6FD0,True,True,provenance only,0x5c6fcb,0x5c6690,candidate: 1 caller edges,1,TWindowResultRanking
+wrapper,0x005C7018,0x005C701D,True,True,provenance only,0x5c7018,0x5c6690,candidate: 1 caller edges,1,TWindowResultRanking
+wrapper,0x005C709C,0x005C70A1,True,True,provenance only,0x5c709c,0x5c6690,candidate: 1 caller edges,1,TWindowResultRanking
+wrapper,0x005C70E9,0x005C70EE,True,True,provenance only,0x5c70e9,0x5c6690,candidate: 1 caller edges,1,TWindowResultRanking
+wrapper,0x005C710A,0x005C710F,True,True,provenance only,0x5c710a,0x5c6690,candidate: 1 caller edges,1,TWindowResultRanking
+wrapper,0x005C7143,0x005C7148,True,True,provenance only,0x5c7143,0x5c6690,candidate: 1 caller edges,1,TWindowResultRanking
+wrapper,0x005C7164,0x005C7169,True,True,provenance only,0x5c7164,0x5c6690,candidate: 1 caller edges,1,TWindowResultRanking
+wrapper,0x005C786C,0x005C7871,True,True,provenance only,0x5c786c,0x5c76e0,unresolved,0,
+wrapper,0x005C78B9,0x005C78BE,True,True,provenance only,0x5c78b9,0x5c76e0,unresolved,0,
+wrapper,0x005C7996,0x005C799B,True,True,provenance only,0x5c7996,0x5c76e0,unresolved,0,
+wrapper,0x005C79E3,0x005C79E8,True,True,provenance only,0x5c79e3,0x5c76e0,unresolved,0,
+wrapper,0x005C7AC0,0x005C7AC5,True,True,provenance only,0x5c7ac0,0x5c76e0,unresolved,0,
+wrapper,0x005C7B0D,0x005C7B12,True,True,provenance only,0x5c7b0d,0x5c76e0,unresolved,0,
+wrapper,0x005C7BEA,0x005C7BEF,True,True,provenance only,0x5c7bea,0x5c76e0,unresolved,0,
+wrapper,0x005C7C23,0x005C7C28,True,True,provenance only,0x5c7c23,0x5c76e0,unresolved,0,
+wrapper,0x005C7E6C,0x005C7E71,True,True,provenance only,0x5c7e6c,0x5c7ce0,unresolved,0,
+wrapper,0x005C7EB9,0x005C7EBE,True,True,provenance only,0x5c7eb9,0x5c7ce0,unresolved,0,
+wrapper,0x005C7F96,0x005C7F9B,True,True,provenance only,0x5c7f96,0x5c7ce0,unresolved,0,
+wrapper,0x005C7FCF,0x005C7FD4,True,True,provenance only,0x5c7fcf,0x5c7ce0,unresolved,0,
+wrapper,0x005C8635,0x005C863A,True,True,provenance only,0x5c8635,0x5c84b0,candidate: 0 caller edges,1,TWindowResultTotal
+wrapper,0x005C8682,0x005C8687,True,True,provenance only,0x5c8682,0x5c84b0,candidate: 0 caller edges,1,TWindowResultTotal
+wrapper,0x005C875F,0x005C8764,True,True,provenance only,0x5c875f,0x5c84b0,candidate: 0 caller edges,1,TWindowResultTotal
+wrapper,0x005C8786,0x005C878B,True,True,provenance only,0x5c8786,0x5c84b0,candidate: 0 caller edges,1,TWindowResultTotal
+wrapper,0x005C88A8,0x005C88AD,True,True,provenance only,0x5c88a8,0x5c84b0,candidate: 0 caller edges,1,TWindowResultTotal
+wrapper,0x005C8FDD,0x005C8FE2,True,True,provenance only,0x5c8fdd,0x5c8e40,candidate: 0 caller edges,1,TSaveWindow
+wrapper,0x005C9046,0x005C904B,True,True,provenance only,0x5c9046,0x5c8e40,candidate: 0 caller edges,1,TSaveWindow
+wrapper,0x005D36A3,0x005D36A8,True,True,provenance only,0x5d36a3,0x5d3510,candidate: 1 caller edges,1,TRadarMapMainMenu
+wrapper,0x005D3744,0x005D3749,True,True,provenance only,0x5d3744,0x5d3510,candidate: 1 caller edges,1,TRadarMapMainMenu
+wrapper,0x005D37E6,0x005D37EB,True,True,provenance only,0x5d37e6,0x5d3510,candidate: 1 caller edges,1,TRadarMapMainMenu
+wrapper,0x0061AFC9,0x0061AFCE,True,True,provenance only,0x61afc9,0x61af00,candidate: 1 caller edges,1,TGuildCardWindow
+wrapper,0x0061B0AF,0x0061B0B4,True,True,provenance only,0x61b0af,0x61afe0,candidate: 1 caller edges,1,TGuildCardWindow
+wrapper,0x0061B191,0x0061B196,True,True,provenance only,0x61b191,0x61b0c0,candidate: 1 caller edges,1,TGuildCardWindow
+wrapper,0x0061B246,0x0061B24B,True,True,provenance only,0x61b246,0x61b1a0,candidate: 1 caller edges,1,TGuildCardWindow
+wrapper,0x0061B32E,0x0061B333,True,True,provenance only,0x61b32e,0x61b260,candidate: 1 caller edges,1,TGuildCardWindow
+wrapper,0x0061B40E,0x0061B413,True,True,provenance only,0x61b40e,0x61b340,candidate: 1 caller edges,1,TGuildCardWindow
+wrapper,0x0061B4F8,0x0061B4FD,True,True,provenance only,0x61b4f8,0x61b420,candidate: 1 caller edges,1,TGuildCardWindow
+wrapper,0x0061B5FA,0x0061B5FF,True,True,provenance only,0x61b5fa,0x61b510,candidate: 1 caller edges,1,TGuildCardWindow
+wrapper,0x0061B75F,0x0061B764,True,True,provenance only,0x61b75f,0x61b620,candidate: 1 caller edges,1,TGuildCardWindow
+wrapper,0x00647F9F,0x00647FA4,True,True,provenance only,0x647f9f,0x647e10,unresolved,0,
+wrapper,0x00649937,0x0064993C,True,True,provenance only,0x649937,0x649840,unresolved,0,
+wrapper,0x006694F7,0x006694FC,True,True,provenance only,0x6694f7,0x6692e0,candidate: 0 caller edges,1,TWindowSelectClock
+wrapper,0x0069CBBA,0x0069CBBF,True,True,provenance only,0x69cbba,0x69c860,unresolved,0,
+wrapper,0x0069CC56,0x0069CC5B,True,True,provenance only,0x69cc56,0x69c860,unresolved,0,
+wrapper,0x0069CC8B,0x0069CC90,True,True,provenance only,0x69cc8b,0x69c860,unresolved,0,
+wrapper,0x0069CD40,0x0069CD45,True,True,provenance only,0x69cd40,0x69c860,unresolved,0,
+wrapper,0x0069CDCA,0x0069CDCF,True,True,provenance only,0x69cdca,0x69c860,unresolved,0,
+wrapper,0x006B3421,0x006B3426,True,True,provenance only,0x6b3421,0x6b32d0,candidate: 0 caller edges,1,TRateDispWindow
+wrapper,0x006B34BB,0x006B34C0,True,True,provenance only,0x6b34bb,0x6b32d0,candidate: 0 caller edges,1,TRateDispWindow
+wrapper,0x006B35B6,0x006B35BB,True,True,provenance only,0x6b35b6,0x6b32d0,candidate: 0 caller edges,1,TRateDispWindow
+wrapper,0x006B3646,0x006B364B,True,True,provenance only,0x6b3646,0x6b32d0,candidate: 0 caller edges,1,TRateDispWindow
+wrapper,0x006B63B7,0x006B63BC,True,True,provenance only,0x6b63b7,0x6b6180,unresolved,0,
+wrapper,0x006B7D09,0x006B7D0E,True,True,provenance only,0x6b7d09,0x6b7a60,candidate: 0 caller edges,1,TSlotMenu
+wrapper,0x006B7DF8,0x006B7DFD,True,True,provenance only,0x6b7df8,0x6b7a60,candidate: 0 caller edges,1,TSlotMenu
+wrapper,0x006B7EE3,0x006B7EE8,True,True,provenance only,0x6b7ee3,0x6b7a60,candidate: 0 caller edges,1,TSlotMenu
+wrapper,0x006BFC0B,0x006BFC10,True,True,provenance only,0x6bfc0b,0x6bfa10,candidate: 1 caller edges,1,TWindowFortuneSlip
+wrapper,0x006BFC3A,0x006BFC3F,True,True,provenance only,0x6bfc3a,0x6bfa10,candidate: 1 caller edges,1,TWindowFortuneSlip
+layout,0x004B7A49,0x004B7A4E,True,False,"instrumentation inventory, not a fix",0x4b7a49,0x4b78a0,unresolved,0,
+layout,0x004B7A8F,0x004B7A94,True,False,"instrumentation inventory, not a fix",0x4b7a8f,0x4b7a60,candidate: 1 caller edges,1,TWindowCharaMakeEdit
+layout,0x004B7ADC,0x004B7AE1,True,False,"instrumentation inventory, not a fix",0x4b7adc,0x4b7aa0,candidate: 1 caller edges,1,TQuestUnitTelop
+layout,0x004B8463,0x004B8468,True,False,"instrumentation inventory, not a fix",0x4b8463,0x4b8090,candidate: 1 caller edges,2,TTransWindow; TWindowResultCommon
+layout,0x005672EA,0x005672EF,True,False,"instrumentation inventory, not a fix",0x5672ea,0x5672a0,candidate: 1 caller edges,32,TAssertWindow; TFukidasiBase; TFukidasiNormal; TFukidasiObject; TFukidasiQuestion; TFukidasiSurprise; TFukidasiWindow; TItemExchangeWindowMessage; TLobbyActionMenu; TLogWindow; TLogWindowSelect; TRateDispWindow; TSaveWindow; TSlotMenu; TWindowAPHelp; TWindowCasinoMeseta; TWindowCompareItem; TWindowDialog; TWindowKey; TWindowList; TWindowLockOnInfo; TWindowMessage; TWindowMessage2; TWindowMessageNI; TWindowResultTotal; TWindowSelectClock; TWindowSelectNumber; TWindowServerName; TWindowStatusPlayer; TWindowTextInput; TWindowTitle; TWindowYesNo
+layout,0x005996F0,0x005996F5,True,False,"instrumentation inventory, not a fix",0x5996f0,0x5994c0,candidate: 1 caller edges,1,TWindowStatusProduct
+layout,0x0059979D,0x005997A2,True,False,"instrumentation inventory, not a fix",0x59979d,0x5994c0,candidate: 1 caller edges,1,TWindowStatusProduct
+layout,0x0059989B,0x005998A0,True,False,"instrumentation inventory, not a fix",0x59989b,0x5994c0,candidate: 1 caller edges,1,TWindowStatusProduct
+layout,0x0059990D,0x00599912,True,False,"instrumentation inventory, not a fix",0x59990d,0x5994c0,candidate: 1 caller edges,1,TWindowStatusProduct
+layout,0x005999F0,0x005999F5,True,False,"instrumentation inventory, not a fix",0x5999f0,0x5994c0,candidate: 1 caller edges,1,TWindowStatusProduct
+layout,0x00599AC0,0x00599AC5,True,False,"instrumentation inventory, not a fix",0x599ac0,0x5994c0,candidate: 1 caller edges,1,TWindowStatusProduct
+layout,0x00599CC7,0x00599CCC,True,False,"instrumentation inventory, not a fix",0x599cc7,0x5994c0,candidate: 1 caller edges,1,TWindowStatusProduct
+layout,0x00599D86,0x00599D8B,True,False,"instrumentation inventory, not a fix",0x599d86,0x5994c0,candidate: 1 caller edges,1,TWindowStatusProduct
+layout,0x00599EA1,0x00599EA6,True,False,"instrumentation inventory, not a fix",0x599ea1,0x5994c0,candidate: 1 caller edges,1,TWindowStatusProduct
+layout,0x005AF1E4,0x005AF1E9,True,False,"instrumentation inventory, not a fix",0x5af1e4,0x5af0e0,unresolved,0,
+layout,0x005AF2B1,0x005AF2B6,True,False,"instrumentation inventory, not a fix",0x5af2b1,0x5af230,unresolved,0,
+layout,0x005AF403,0x005AF408,True,False,"instrumentation inventory, not a fix",0x5af403,0x5af2d0,unresolved,0,
+layout,0x005B51BF,0x005B51C4,True,False,"instrumentation inventory, not a fix",0x5b51bf,0x5b4fa0,candidate: 2 caller edges,1,TStatusDispMainMenuRight
+layout,0x005B7640,0x005B7645,True,False,"instrumentation inventory, not a fix",0x5b7640,0x5b71d0,unresolved,0,
+layout,0x005B77CD,0x005B77D2,True,False,"instrumentation inventory, not a fix",0x5b77cd,0x5b71d0,unresolved,0,
+layout,0x005BCCF9,0x005BCCFE,True,False,"instrumentation inventory, not a fix",0x5bccf9,0x5bc020,unresolved,0,
+layout,0x005BCE31,0x005BCE36,True,False,"instrumentation inventory, not a fix",0x5bce31,0x5bc020,unresolved,0,
+layout,0x005BCF09,0x005BCF0E,True,False,"instrumentation inventory, not a fix",0x5bcf09,0x5bc020,unresolved,0,
+layout,0x005BCFA8,0x005BCFAD,True,False,"instrumentation inventory, not a fix",0x5bcfa8,0x5bc020,unresolved,0,
+layout,0x005BD083,0x005BD088,True,False,"instrumentation inventory, not a fix",0x5bd083,0x5bc020,unresolved,0,
+layout,0x005BD14A,0x005BD14F,True,False,"instrumentation inventory, not a fix",0x5bd14a,0x5bc020,unresolved,0,
+layout,0x005BD211,0x005BD216,True,False,"instrumentation inventory, not a fix",0x5bd211,0x5bc020,unresolved,0,
+layout,0x005BD2D8,0x005BD2DD,True,False,"instrumentation inventory, not a fix",0x5bd2d8,0x5bc020,unresolved,0,
+layout,0x005BD39F,0x005BD3A4,True,False,"instrumentation inventory, not a fix",0x5bd39f,0x5bc020,unresolved,0,
+layout,0x005BD466,0x005BD46B,True,False,"instrumentation inventory, not a fix",0x5bd466,0x5bc020,unresolved,0,
+layout,0x005BD52D,0x005BD532,True,False,"instrumentation inventory, not a fix",0x5bd52d,0x5bc020,unresolved,0,
+layout,0x005BD603,0x005BD608,True,False,"instrumentation inventory, not a fix",0x5bd603,0x5bc020,unresolved,0,
+layout,0x005BD707,0x005BD70C,True,False,"instrumentation inventory, not a fix",0x5bd707,0x5bc020,unresolved,0,
+layout,0x005BD7D0,0x005BD7D5,True,False,"instrumentation inventory, not a fix",0x5bd7d0,0x5bc020,unresolved,0,
+layout,0x005C1404,0x005C1409,True,False,"instrumentation inventory, not a fix",0x5c1404,0x5c0fc0,candidate: 1 caller edges,3,TSlotMenu; TWindowCasinoCoin; TWindowSelectNumberCoin
+layout,0x005C1491,0x005C1496,True,False,"instrumentation inventory, not a fix",0x5c1491,0x5c0fc0,candidate: 1 caller edges,3,TSlotMenu; TWindowCasinoCoin; TWindowSelectNumberCoin
+layout,0x005C151A,0x005C151F,True,False,"instrumentation inventory, not a fix",0x5c151a,0x5c0fc0,candidate: 1 caller edges,3,TSlotMenu; TWindowCasinoCoin; TWindowSelectNumberCoin
+layout,0x005C502A,0x005C502F,True,False,"instrumentation inventory, not a fix",0x5c502a,0x5c4ed0,candidate: 0 caller edges,1,TWindowResultCommon
+layout,0x005C50F3,0x005C50F8,True,False,"instrumentation inventory, not a fix",0x5c50f3,0x5c4ed0,candidate: 0 caller edges,1,TWindowResultCommon
+layout,0x005C51E6,0x005C51EB,True,False,"instrumentation inventory, not a fix",0x5c51e6,0x5c4ed0,candidate: 0 caller edges,1,TWindowResultCommon
+layout,0x005C6A52,0x005C6A57,True,False,"instrumentation inventory, not a fix",0x5c6a52,0x5c6690,candidate: 1 caller edges,1,TWindowResultRanking
+layout,0x005C6AC1,0x005C6AC6,True,False,"instrumentation inventory, not a fix",0x5c6ac1,0x5c6690,candidate: 1 caller edges,1,TWindowResultRanking
+layout,0x005C6B30,0x005C6B35,True,False,"instrumentation inventory, not a fix",0x5c6b30,0x5c6690,candidate: 1 caller edges,1,TWindowResultRanking
+layout,0x005C6BC8,0x005C6BCD,True,False,"instrumentation inventory, not a fix",0x5c6bc8,0x5c6690,candidate: 1 caller edges,1,TWindowResultRanking
+layout,0x005C6CA0,0x005C6CA5,True,False,"instrumentation inventory, not a fix",0x5c6ca0,0x5c6690,candidate: 1 caller edges,1,TWindowResultRanking
+layout,0x005C6D3B,0x005C6D40,True,False,"instrumentation inventory, not a fix",0x5c6d3b,0x5c6690,candidate: 1 caller edges,1,TWindowResultRanking
+layout,0x005C6DAF,0x005C6DB4,True,False,"instrumentation inventory, not a fix",0x5c6daf,0x5c6690,candidate: 1 caller edges,1,TWindowResultRanking
+layout,0x005C6E39,0x005C6E3E,True,False,"instrumentation inventory, not a fix",0x5c6e39,0x5c6690,candidate: 1 caller edges,1,TWindowResultRanking
+layout,0x005C6EAE,0x005C6EB3,True,False,"instrumentation inventory, not a fix",0x5c6eae,0x5c6690,candidate: 1 caller edges,1,TWindowResultRanking
+layout,0x005FC141,0x005FC146,True,False,"instrumentation inventory, not a fix",0x5fc141,0x5fc100,candidate: 0 caller edges,1,TTransWindow
+layout,0x006B77EB,0x006B77F0,True,False,"instrumentation inventory, not a fix",0x6b77eb,0x6b7620,unresolved,0,
+layout_alt,0x004B797F,0x004B7984,True,False,"instrumentation inventory, not a fix",0x4b797f,0x4b78a0,unresolved,0,
+layout_byte,0x004715A5,0x004715AA,True,False,"instrumentation inventory, not a fix",0x4715a5,0x4713c0,unresolved,0,
+layout_byte,0x004715F6,0x004715FB,True,False,"instrumentation inventory, not a fix",0x4715f6,0x4713c0,unresolved,0,
+layout_byte,0x00471656,0x0047165B,True,False,"instrumentation inventory, not a fix",0x471656,0x4713c0,unresolved,0,
+layout_byte,0x004719B3,0x004719B8,True,False,"instrumentation inventory, not a fix",0x4719b3,0x4713c0,unresolved,0,
+layout_byte,0x0061D546,0x0061D54B,True,False,"instrumentation inventory, not a fix",0x61d546,0x61d4d0,candidate: 0 caller edges,1,TWindowMailMessage
+csd_update,0x00493BF5,0x00493BFA,True,False,"instrumentation inventory, not a fix",0x493bf5,0x493b60,candidate: 2 caller edges,60,TAssertWindow; TFukidasiWindow; TGuildCardWindow; TItemExchangeWindowMessage; TLobbyActionMenu; TLogWindow; TMainMenu; TMapAnimeMonitor; TMessageDisp; TRadarMapCompass; TRadarMapCompassLarge; TRadarMapFrame; TRateDispWindow; TSaveWindow; TSaveWindowCtrl; TSlotMenu; TStatusDispMainMenuRight; TWindowAPHelp; TWindowAPSmallHelp; TWindowCP; TWindowCasinoCoin; TWindowCasinoMeseta; TWindowCharaMakeBack; TWindowCharaMakeEdit; TWindowCharaMakeRace; TWindowCommon; TWindowCommonActive; TWindowCompareItem; TWindowCursor; TWindowDialog; TWindowFPS; TWindowFortuneSlip; TWindowKey; TWindowList; TWindowLockOnInfo; TWindowMessage; TWindowMessage2; TWindowMessageNI; TWindowPage; TWindowPossessionParam; TWindowResultCommon; TWindowResultRanking; TWindowResultSection; TWindowResultTotal; TWindowSelect; TWindowSelectClock; TWindowSelectNumber; TWindowSelectNumberCoin; TWindowSelectSirent; TWindowSelectStar; TWindowServerName; TWindowShopName; TWindowSort; TWindowStatusBase; TWindowStatusItem; TWindowStatusPlayer; TWindowStatusProduct; TWindowTextInput; TWindowTitle; TWindowYesNo
+csd_update,0x00495C5D,0x00495C62,True,False,"instrumentation inventory, not a fix",0x495c5d,0x495c50,unresolved,0,
+csd_update,0x0055703A,0x0055703F,True,False,"instrumentation inventory, not a fix",0x55703a,0x557010,unresolved,0,
+csd_update,0x00567715,0x0056771A,True,False,"instrumentation inventory, not a fix",0x567715,0x5676d0,candidate: 0 caller edges,1,TWindowOneShotCSD
+csd_update,0x005691D2,0x005691D7,True,False,"instrumentation inventory, not a fix",0x5691d2,0x569190,unresolved,0,
+csd_update,0x0056A26B,0x0056A270,True,False,"instrumentation inventory, not a fix",0x56a26b,0x56a230,unresolved,0,
+csd_update,0x0056BC39,0x0056BC3E,True,False,"instrumentation inventory, not a fix",0x56bc39,0x56bc00,candidate: 0 caller edges,1,TWindowActionPalette
+csd_update,0x0056C45F,0x0056C464,True,False,"instrumentation inventory, not a fix",0x56c45f,0x56c3a0,candidate: 0 caller edges,1,TWindowAP
+csd_update,0x0056EFD9,0x0056EFDE,True,False,"instrumentation inventory, not a fix",0x56efd9,0x56ee40,candidate: 0 caller edges,1,TWindowAPHelp
+csd_update,0x0056F458,0x0056F45D,True,False,"instrumentation inventory, not a fix",0x56f458,0x56f330,candidate: 0 caller edges,1,TWindowAPSmallHelp
+csd_update,0x00570197,0x0057019C,True,False,"instrumentation inventory, not a fix",0x570197,0x570130,candidate: 0 caller edges,1,TWindowCP
+csd_update,0x005701AB,0x005701B0,True,False,"instrumentation inventory, not a fix",0x5701ab,0x570130,candidate: 0 caller edges,1,TWindowCP
+csd_update,0x0057184A,0x0057184F,True,False,"instrumentation inventory, not a fix",0x57184a,0x571810,candidate: 1 caller edges,1,TAssertWindow
+csd_update,0x005727A2,0x005727A7,True,False,"instrumentation inventory, not a fix",0x5727a2,0x5726e0,candidate: 0 caller edges,1,TNextPage
+csd_update,0x005734CB,0x005734D0,True,False,"instrumentation inventory, not a fix",0x5734cb,0x5733c0,unresolved,0,
+csd_update,0x005736B1,0x005736B6,True,False,"instrumentation inventory, not a fix",0x5736b1,0x573690,candidate: 0 caller edges,38,TAssertWindow; TFukidasiWindow; TItemExchangeWindowMessage; TLobbyActionMenu; TLogWindow; TMessageDisp; TRateDispWindow; TSaveWindow; TSlotMenu; TStatusDispMainMenuRight; TWindowCommon; TWindowCommonActive; TWindowCompareItem; TWindowDialog; TWindowFortuneSlip; TWindowList; TWindowLockOnInfo; TWindowMessage; TWindowMessage2; TWindowMessageNI; TWindowPage; TWindowResultCommon; TWindowResultRanking; TWindowResultSection; TWindowResultTotal; TWindowSelect; TWindowSelectClock; TWindowSelectNumber; TWindowSelectNumberCoin; TWindowSelectSirent; TWindowSelectStar; TWindowSort; TWindowStatusBase; TWindowStatusItem; TWindowStatusPlayer; TWindowStatusProduct; TWindowTextInput; TWindowYesNo
+csd_update,0x00573700,0x00573705,True,False,"instrumentation inventory, not a fix",0x573700,0x5736e0,candidate: 0 caller edges,38,TAssertWindow; TFukidasiWindow; TItemExchangeWindowMessage; TLobbyActionMenu; TLogWindow; TMessageDisp; TRateDispWindow; TSaveWindow; TSlotMenu; TStatusDispMainMenuRight; TWindowCommon; TWindowCommonActive; TWindowCompareItem; TWindowDialog; TWindowFortuneSlip; TWindowList; TWindowLockOnInfo; TWindowMessage; TWindowMessage2; TWindowMessageNI; TWindowPage; TWindowResultCommon; TWindowResultRanking; TWindowResultSection; TWindowResultTotal; TWindowSelect; TWindowSelectClock; TWindowSelectNumber; TWindowSelectNumberCoin; TWindowSelectSirent; TWindowSelectStar; TWindowSort; TWindowStatusBase; TWindowStatusItem; TWindowStatusPlayer; TWindowStatusProduct; TWindowTextInput; TWindowYesNo
+csd_update,0x00573731,0x00573736,True,False,"instrumentation inventory, not a fix",0x573731,0x573710,candidate: 0 caller edges,37,TAssertWindow; TFukidasiWindow; TItemExchangeWindowMessage; TLobbyActionMenu; TMessageDisp; TRateDispWindow; TSaveWindow; TSlotMenu; TStatusDispMainMenuRight; TWindowCommon; TWindowCommonActive; TWindowCompareItem; TWindowDialog; TWindowFortuneSlip; TWindowList; TWindowLockOnInfo; TWindowMessage; TWindowMessage2; TWindowMessageNI; TWindowPage; TWindowResultCommon; TWindowResultRanking; TWindowResultSection; TWindowResultTotal; TWindowSelect; TWindowSelectClock; TWindowSelectNumber; TWindowSelectNumberCoin; TWindowSelectSirent; TWindowSelectStar; TWindowSort; TWindowStatusBase; TWindowStatusItem; TWindowStatusPlayer; TWindowStatusProduct; TWindowTextInput; TWindowYesNo
+csd_update,0x00573D16,0x00573D1B,True,False,"instrumentation inventory, not a fix",0x573d16,0x573ca0,candidate: 0 caller edges,20,TAssertWindow; TItemExchangeWindowMessage; TLobbyActionMenu; TWindowCommonActive; TWindowDialog; TWindowFortuneSlip; TWindowList; TWindowMessage; TWindowMessage2; TWindowMessageNI; TWindowResultRanking; TWindowSelect; TWindowSelectClock; TWindowSelectNumber; TWindowSelectNumberCoin; TWindowSelectSirent; TWindowSelectStar; TWindowSort; TWindowTextInput; TWindowYesNo
+csd_update,0x00574784,0x00574789,True,False,"instrumentation inventory, not a fix",0x574784,0x5746e0,unresolved,0,
+csd_update,0x00574F0E,0x00574F13,True,False,"instrumentation inventory, not a fix",0x574f0e,0x574eb0,candidate: 1 caller edges,3,TWindowSelect; TWindowSelectSirent; TWindowSort
+csd_update,0x0057D521,0x0057D526,True,False,"instrumentation inventory, not a fix",0x57d521,0x57d4e0,candidate: 0 caller edges,1,TWindowPage
+csd_update,0x0057D54F,0x0057D554,True,False,"instrumentation inventory, not a fix",0x57d54f,0x57d4e0,candidate: 0 caller edges,1,TWindowPage
+csd_update,0x00581F04,0x00581F09,True,False,"instrumentation inventory, not a fix",0x581f04,0x581ea0,candidate: 0 caller edges,2,TWindowServerName; TWindowTitle
+csd_update,0x0058A23D,0x0058A242,True,False,"instrumentation inventory, not a fix",0x58a23d,0x58a200,candidate: 0 caller edges,1,TFukidasiWindow
+csd_update,0x0058B0D0,0x0058B0D5,True,False,"instrumentation inventory, not a fix",0x58b0d0,0x58ae20,candidate: 0 caller edges,1,TWindowKey
+csd_update,0x0058D3CA,0x0058D3CF,True,False,"instrumentation inventory, not a fix",0x58d3ca,0x58d290,unresolved,0,
+csd_update,0x0058E6CD,0x0058E6D2,True,False,"instrumentation inventory, not a fix",0x58e6cd,0x58e570,unresolved,0,
+csd_update,0x0058E6F2,0x0058E6F7,True,False,"instrumentation inventory, not a fix",0x58e6f2,0x58e570,unresolved,0,
+csd_update,0x00590836,0x0059083B,True,False,"instrumentation inventory, not a fix",0x590836,0x590690,candidate: 0 caller edges,1,TMainMenu
+csd_update,0x00595942,0x00595947,True,False,"instrumentation inventory, not a fix",0x595942,0x5957f0,candidate: 0 caller edges,1,TWindowLevelUp
+csd_update,0x00596870,0x00596875,True,False,"instrumentation inventory, not a fix",0x596870,0x596830,candidate: 0 caller edges,2,TWindowStatusBase; TWindowStatusPlayer
+csd_update,0x0059B45F,0x0059B464,True,False,"instrumentation inventory, not a fix",0x59b45f,0x59b420,candidate: 0 caller edges,1,TWindowFPS
+csd_update,0x0059B497,0x0059B49C,True,False,"instrumentation inventory, not a fix",0x59b497,0x59b420,candidate: 0 caller edges,1,TWindowFPS
+csd_update,0x0059BEEB,0x0059BEF0,True,False,"instrumentation inventory, not a fix",0x59beeb,0x59be90,candidate: 0 caller edges,1,TWindowLockOnInfo
+csd_update,0x0059BFA6,0x0059BFAB,True,False,"instrumentation inventory, not a fix",0x59bfa6,0x59be90,candidate: 0 caller edges,1,TWindowLockOnInfo
+csd_update,0x0059C078,0x0059C07D,True,False,"instrumentation inventory, not a fix",0x59c078,0x59be90,candidate: 0 caller edges,1,TWindowLockOnInfo
+csd_update,0x0059DA53,0x0059DA58,True,False,"instrumentation inventory, not a fix",0x59da53,0x59d8c0,candidate: 0 caller edges,1,TRadarMapCompass
+csd_update,0x0059DDD5,0x0059DDDA,True,False,"instrumentation inventory, not a fix",0x59ddd5,0x59dd50,candidate: 0 caller edges,1,TRadarMapCompassLarge
+csd_update,0x0059E1F9,0x0059E1FE,True,False,"instrumentation inventory, not a fix",0x59e1f9,0x59e190,candidate: 0 caller edges,1,TRadarMapFrame
+csd_update,0x0059EB9F,0x0059EBA4,True,False,"instrumentation inventory, not a fix",0x59eb9f,0x59eb90,candidate: 0 caller edges,2,TWindowPossessionParam; TWindowShopName
+csd_update,0x005A2C67,0x005A2C6C,True,False,"instrumentation inventory, not a fix",0x5a2c67,0x5a2c50,candidate: 0 caller edges,1,TLogWindow
+csd_update,0x005A5A9A,0x005A5A9F,True,False,"instrumentation inventory, not a fix",0x5a5a9a,0x5a56f0,unresolved,0,
+csd_update,0x005A7AA0,0x005A7AA5,True,False,"instrumentation inventory, not a fix",0x5a7aa0,0x5a7a10,unresolved,0,
+csd_update,0x005A89D0,0x005A89D5,True,False,"instrumentation inventory, not a fix",0x5a89d0,0x5a8850,candidate: 0 caller edges,1,TWindowCharaMakeBack
+csd_update,0x005A93B3,0x005A93B8,True,False,"instrumentation inventory, not a fix",0x5a93b3,0x5a9180,candidate: 0 caller edges,1,TWindowCharaMakeEdit
+csd_update,0x005ACAAF,0x005ACAB4,True,False,"instrumentation inventory, not a fix",0x5acaaf,0x5aca60,candidate: 0 caller edges,1,TWindowCharaMakeRace
+csd_update,0x005AD332,0x005AD337,True,False,"instrumentation inventory, not a fix",0x5ad332,0x5ace80,unresolved,0,
+csd_update,0x005AE31C,0x005AE321,True,False,"instrumentation inventory, not a fix",0x5ae31c,0x5ae270,unresolved,0,
+csd_update,0x005AE770,0x005AE775,True,False,"instrumentation inventory, not a fix",0x5ae770,0x5ae730,candidate: 0 caller edges,4,TMessageDisp; TWindowResultCommon; TWindowResultSection; TWindowResultTotal
+csd_update,0x005AEA85,0x005AEA8A,True,False,"instrumentation inventory, not a fix",0x5aea85,0x5aea40,candidate: 0 caller edges,1,TRateDispWindow
+csd_update,0x005B3D77,0x005B3D7C,True,False,"instrumentation inventory, not a fix",0x5b3d77,0x5b3cc0,candidate: 0 caller edges,1,TStatusDispMainMenuRight
+csd_update,0x005B5F4E,0x005B5F53,True,False,"instrumentation inventory, not a fix",0x5b5f4e,0x5b5ef0,candidate: 0 caller edges,1,TWindowCompareItem
+csd_update,0x005B6B1A,0x005B6B1F,True,False,"instrumentation inventory, not a fix",0x5b6b1a,0x5b6a70,unresolved,0,
+csd_update,0x005BB17A,0x005BB17F,True,False,"instrumentation inventory, not a fix",0x5bb17a,0x5bb0d0,unresolved,0,
+csd_update,0x005BBC4A,0x005BBC4F,True,False,"instrumentation inventory, not a fix",0x5bbc4a,0x5bbc00,unresolved,0,
+csd_update,0x005BE02A,0x005BE02F,True,False,"instrumentation inventory, not a fix",0x5be02a,0x5bdfa0,unresolved,0,
+csd_update,0x005C724E,0x005C7253,True,False,"instrumentation inventory, not a fix",0x5c724e,0x5c71e0,candidate: 0 caller edges,1,TWindowResultRanking
+csd_update,0x005CA2F4,0x005CA2F9,True,False,"instrumentation inventory, not a fix",0x5ca2f4,0x5ca270,candidate: 0 caller edges,1,TSaveWindowCtrl
+csd_update,0x005CA46C,0x005CA471,True,False,"instrumentation inventory, not a fix",0x5ca46c,0x5ca270,candidate: 0 caller edges,1,TSaveWindowCtrl
+csd_update,0x005D1714,0x005D1719,True,False,"instrumentation inventory, not a fix",0x5d1714,0x5d1700,unresolved,0,
+csd_update,0x0061AC20,0x0061AC25,True,False,"instrumentation inventory, not a fix",0x61ac20,0x61ac10,candidate: 0 caller edges,1,TGuildCardWindow
+csd_update,0x00647DA3,0x00647DA8,True,False,"instrumentation inventory, not a fix",0x647da3,0x647d50,unresolved,0,
+csd_update,0x00647DC8,0x00647DCD,True,False,"instrumentation inventory, not a fix",0x647dc8,0x647d50,unresolved,0,
+csd_update,0x00647DDD,0x00647DE2,True,False,"instrumentation inventory, not a fix",0x647ddd,0x647d50,unresolved,0,
+csd_update,0x00647E05,0x00647E0A,True,False,"instrumentation inventory, not a fix",0x647e05,0x647d50,unresolved,0,
+csd_update,0x006496FC,0x00649701,True,False,"instrumentation inventory, not a fix",0x6496fc,0x6495f0,unresolved,0,
+csd_update,0x0064970F,0x00649714,True,False,"instrumentation inventory, not a fix",0x64970f,0x6495f0,unresolved,0,
+csd_update,0x00649735,0x0064973A,True,False,"instrumentation inventory, not a fix",0x649735,0x6495f0,unresolved,0,
+csd_update,0x00649742,0x00649747,True,False,"instrumentation inventory, not a fix",0x649742,0x6495f0,unresolved,0,
+csd_update,0x0064A427,0x0064A42C,True,False,"instrumentation inventory, not a fix",0x64a427,0x64a410,unresolved,0,
+csd_update,0x0064A625,0x0064A62A,True,False,"instrumentation inventory, not a fix",0x64a625,0x64a5b0,unresolved,0,
+csd_update,0x0064D182,0x0064D187,True,False,"instrumentation inventory, not a fix",0x64d182,0x64d000,unresolved,0,
+csd_update,0x0064D1D5,0x0064D1DA,True,False,"instrumentation inventory, not a fix",0x64d1d5,0x64d000,unresolved,0,
+csd_update,0x0064DC9A,0x0064DC9F,True,False,"instrumentation inventory, not a fix",0x64dc9a,0x64dc60,unresolved,0,
+csd_update,0x0064DCAF,0x0064DCB4,True,False,"instrumentation inventory, not a fix",0x64dcaf,0x64dc60,unresolved,0,
+csd_update,0x0064DCEF,0x0064DCF4,True,False,"instrumentation inventory, not a fix",0x64dcef,0x64dc60,unresolved,0,
+csd_update,0x0069C732,0x0069C737,True,False,"instrumentation inventory, not a fix",0x69c732,0x69c670,unresolved,0,
+csd_update,0x006A0EE2,0x006A0EE7,True,False,"instrumentation inventory, not a fix",0x6a0ee2,0x6a0ea0,candidate: 0 caller edges,1,TMapAnimeMonitor
+csd_update,0x006A1274,0x006A1279,True,False,"instrumentation inventory, not a fix",0x6a1274,0x6a10f0,candidate: 0 caller edges,1,TMapAreaInvation
+csd_update,0x006A188D,0x006A1892,True,False,"instrumentation inventory, not a fix",0x6a188d,0x6a17c0,candidate: 0 caller edges,1,TMapIconPoint
+csd_update,0x006A1B09,0x006A1B0E,True,False,"instrumentation inventory, not a fix",0x6a1b09,0x6a1b00,candidate: 0 caller edges,2,TMapIcon; TMapIconSelect
+csd_update,0x006A967D,0x006A9682,True,False,"instrumentation inventory, not a fix",0x6a967d,0x6a9670,unresolved,0,
+csd_update,0x006B6131,0x006B6136,True,False,"instrumentation inventory, not a fix",0x6b6131,0x6b6040,unresolved,0,
+icon_enqueue,0x00576D88,0x00576D8D,True,False,"instrumentation inventory, not a fix",0x576d88,0x576c30,candidate: 1 caller edges,5,TLobbyActionMenu; TWindowList; TWindowSelect; TWindowSelectSirent; TWindowSort
+icon_enqueue,0x0058A3D0,0x0058A3D5,True,False,"instrumentation inventory, not a fix",0x58a3d0,0x58a2b0,candidate: 0 caller edges,1,TFukidasiWindow
+icon_enqueue,0x0058E50D,0x0058E512,True,False,"instrumentation inventory, not a fix",0x58e50d,0x58e460,unresolved,0,
+icon_enqueue,0x0058F730,0x0058F735,True,False,"instrumentation inventory, not a fix",0x58f730,0x58f680,unresolved,0,
+icon_enqueue,0x0058F76D,0x0058F772,True,False,"instrumentation inventory, not a fix",0x58f76d,0x58f680,unresolved,0,
+icon_enqueue,0x00594F3F,0x00594F44,True,False,"instrumentation inventory, not a fix",0x594f3f,0x594ea0,unresolved,0,
+icon_enqueue,0x0059503D,0x00595042,True,False,"instrumentation inventory, not a fix",0x59503d,0x594f50,unresolved,0,
+icon_enqueue,0x0059A428,0x0059A42D,True,False,"instrumentation inventory, not a fix",0x59a428,0x59a370,candidate: 1 caller edges,1,TWindowStatusProduct
+icon_enqueue,0x0059A457,0x0059A45C,True,False,"instrumentation inventory, not a fix",0x59a457,0x59a370,candidate: 1 caller edges,1,TWindowStatusProduct
+icon_enqueue,0x0059A492,0x0059A497,True,False,"instrumentation inventory, not a fix",0x59a492,0x59a370,candidate: 1 caller edges,1,TWindowStatusProduct
+icon_enqueue,0x0059A4B5,0x0059A4BA,True,False,"instrumentation inventory, not a fix",0x59a4b5,0x59a370,candidate: 1 caller edges,1,TWindowStatusProduct
+icon_enqueue,0x0059A4E4,0x0059A4E9,True,False,"instrumentation inventory, not a fix",0x59a4e4,0x59a370,candidate: 1 caller edges,1,TWindowStatusProduct
+icon_enqueue,0x0059A51E,0x0059A523,True,False,"instrumentation inventory, not a fix",0x59a51e,0x59a370,candidate: 1 caller edges,1,TWindowStatusProduct
+icon_enqueue,0x0059A53F,0x0059A544,True,False,"instrumentation inventory, not a fix",0x59a53f,0x59a370,candidate: 1 caller edges,1,TWindowStatusProduct
+icon_enqueue,0x0059A560,0x0059A565,True,False,"instrumentation inventory, not a fix",0x59a560,0x59a370,candidate: 1 caller edges,1,TWindowStatusProduct
+icon_enqueue,0x0059A59B,0x0059A5A0,True,False,"instrumentation inventory, not a fix",0x59a59b,0x59a370,candidate: 1 caller edges,1,TWindowStatusProduct
+icon_enqueue,0x0059A5BF,0x0059A5C4,True,False,"instrumentation inventory, not a fix",0x59a5bf,0x59a370,candidate: 1 caller edges,1,TWindowStatusProduct
+icon_enqueue,0x0059A5DE,0x0059A5E3,True,False,"instrumentation inventory, not a fix",0x59a5de,0x59a370,candidate: 1 caller edges,1,TWindowStatusProduct
+icon_enqueue,0x0059A648,0x0059A64D,True,False,"instrumentation inventory, not a fix",0x59a648,0x59a370,candidate: 1 caller edges,1,TWindowStatusProduct
+icon_enqueue,0x0059A674,0x0059A679,True,False,"instrumentation inventory, not a fix",0x59a674,0x59a370,candidate: 1 caller edges,1,TWindowStatusProduct
+icon_enqueue,0x0059A696,0x0059A69B,True,False,"instrumentation inventory, not a fix",0x59a696,0x59a370,candidate: 1 caller edges,1,TWindowStatusProduct
+icon_enqueue,0x0059A6ED,0x0059A6F2,True,False,"instrumentation inventory, not a fix",0x59a6ed,0x59a370,candidate: 1 caller edges,1,TWindowStatusProduct
+icon_enqueue,0x0059A718,0x0059A71D,True,False,"instrumentation inventory, not a fix",0x59a718,0x59a370,candidate: 1 caller edges,1,TWindowStatusProduct
+icon_enqueue,0x0059A73E,0x0059A743,True,False,"instrumentation inventory, not a fix",0x59a73e,0x59a370,candidate: 1 caller edges,1,TWindowStatusProduct
+icon_enqueue,0x0059A77E,0x0059A783,True,False,"instrumentation inventory, not a fix",0x59a77e,0x59a370,candidate: 1 caller edges,1,TWindowStatusProduct
+icon_enqueue,0x0059A7A1,0x0059A7A6,True,False,"instrumentation inventory, not a fix",0x59a7a1,0x59a370,candidate: 1 caller edges,1,TWindowStatusProduct
+icon_enqueue,0x0059A7C4,0x0059A7C9,True,False,"instrumentation inventory, not a fix",0x59a7c4,0x59a370,candidate: 1 caller edges,1,TWindowStatusProduct
+icon_enqueue,0x0059A7F3,0x0059A7F8,True,False,"instrumentation inventory, not a fix",0x59a7f3,0x59a370,candidate: 1 caller edges,1,TWindowStatusProduct
+icon_enqueue,0x0059CC64,0x0059CC69,True,False,"instrumentation inventory, not a fix",0x59cc64,0x59cb60,candidate: 1 caller edges,1,TWindowLockOnInfo
+icon_enqueue,0x0059CCE6,0x0059CCEB,True,False,"instrumentation inventory, not a fix",0x59cce6,0x59cb60,candidate: 1 caller edges,1,TWindowLockOnInfo
+icon_enqueue,0x0059CD1D,0x0059CD22,True,False,"instrumentation inventory, not a fix",0x59cd1d,0x59cb60,candidate: 1 caller edges,1,TWindowLockOnInfo
+icon_enqueue,0x0059CD5F,0x0059CD64,True,False,"instrumentation inventory, not a fix",0x59cd5f,0x59cb60,candidate: 1 caller edges,1,TWindowLockOnInfo
+icon_enqueue,0x0059CE15,0x0059CE1A,True,False,"instrumentation inventory, not a fix",0x59ce15,0x59cb60,candidate: 1 caller edges,1,TWindowLockOnInfo
+icon_enqueue,0x0059CE97,0x0059CE9C,True,False,"instrumentation inventory, not a fix",0x59ce97,0x59cb60,candidate: 1 caller edges,1,TWindowLockOnInfo
+icon_enqueue,0x0059CF3B,0x0059CF40,True,False,"instrumentation inventory, not a fix",0x59cf3b,0x59cb60,candidate: 1 caller edges,1,TWindowLockOnInfo
+icon_enqueue,0x0059CFDC,0x0059CFE1,True,False,"instrumentation inventory, not a fix",0x59cfdc,0x59cb60,candidate: 1 caller edges,1,TWindowLockOnInfo
+icon_enqueue,0x0059D084,0x0059D089,True,False,"instrumentation inventory, not a fix",0x59d084,0x59cb60,candidate: 1 caller edges,1,TWindowLockOnInfo
+icon_enqueue,0x005A01F5,0x005A01FA,True,False,"instrumentation inventory, not a fix",0x5a01f5,0x5a0130,unresolved,0,
+icon_enqueue,0x005A021C,0x005A0221,True,False,"instrumentation inventory, not a fix",0x5a021c,0x5a0130,unresolved,0,
+icon_enqueue,0x005A0266,0x005A026B,True,False,"instrumentation inventory, not a fix",0x5a0266,0x5a0130,unresolved,0,
+icon_enqueue,0x005A02A2,0x005A02A7,True,False,"instrumentation inventory, not a fix",0x5a02a2,0x5a0130,unresolved,0,
+icon_enqueue,0x005A02CD,0x005A02D2,True,False,"instrumentation inventory, not a fix",0x5a02cd,0x5a0130,unresolved,0,
+icon_enqueue,0x005A02F5,0x005A02FA,True,False,"instrumentation inventory, not a fix",0x5a02f5,0x5a0130,unresolved,0,
+icon_enqueue,0x005A031C,0x005A0321,True,False,"instrumentation inventory, not a fix",0x5a031c,0x5a0130,unresolved,0,
+icon_enqueue,0x005A033F,0x005A0344,True,False,"instrumentation inventory, not a fix",0x5a033f,0x5a0130,unresolved,0,
+icon_enqueue,0x005A0372,0x005A0377,True,False,"instrumentation inventory, not a fix",0x5a0372,0x5a0130,unresolved,0,
+icon_enqueue,0x005A03B4,0x005A03B9,True,False,"instrumentation inventory, not a fix",0x5a03b4,0x5a0130,unresolved,0,
+icon_enqueue,0x005A03E7,0x005A03EC,True,False,"instrumentation inventory, not a fix",0x5a03e7,0x5a0130,unresolved,0,
+icon_enqueue,0x005A0413,0x005A0418,True,False,"instrumentation inventory, not a fix",0x5a0413,0x5a0130,unresolved,0,
+icon_enqueue,0x005A0448,0x005A044D,True,False,"instrumentation inventory, not a fix",0x5a0448,0x5a0130,unresolved,0,
+icon_enqueue,0x005A1D03,0x005A1D08,True,False,"instrumentation inventory, not a fix",0x5a1d03,0x5a1a50,candidate: 0 caller edges,1,TLogWindow
+icon_enqueue,0x005A2B4D,0x005A2B52,True,False,"instrumentation inventory, not a fix",0x5a2b4d,0x5a2ab0,candidate: 0 caller edges,1,TLogWindowSelect
+icon_enqueue,0x005A2BA4,0x005A2BA9,True,False,"instrumentation inventory, not a fix",0x5a2ba4,0x5a2ab0,candidate: 0 caller edges,1,TLogWindowSelect
+icon_enqueue,0x005A2BF5,0x005A2BFA,True,False,"instrumentation inventory, not a fix",0x5a2bf5,0x5a2ab0,candidate: 0 caller edges,1,TLogWindowSelect
+icon_enqueue,0x005A2C31,0x005A2C36,True,False,"instrumentation inventory, not a fix",0x5a2c31,0x5a2ab0,candidate: 0 caller edges,1,TLogWindowSelect
+icon_enqueue,0x005A3D2A,0x005A3D2F,True,False,"instrumentation inventory, not a fix",0x5a3d2a,0x5a3b70,unresolved,0,
+icon_enqueue,0x005A3E15,0x005A3E1A,True,False,"instrumentation inventory, not a fix",0x5a3e15,0x5a3b70,unresolved,0,
+icon_enqueue,0x005A3E83,0x005A3E88,True,False,"instrumentation inventory, not a fix",0x5a3e83,0x5a3b70,unresolved,0,
+icon_enqueue,0x005A3EB7,0x005A3EBC,True,False,"instrumentation inventory, not a fix",0x5a3eb7,0x5a3b70,unresolved,0,
+icon_enqueue,0x005AFFED,0x005AFFF2,True,False,"instrumentation inventory, not a fix",0x5affed,0x5afed0,unresolved,0,
+icon_enqueue,0x005B0047,0x005B004C,True,False,"instrumentation inventory, not a fix",0x5b0047,0x5afed0,unresolved,0,
+icon_enqueue,0x005B1B4B,0x005B1B50,True,False,"instrumentation inventory, not a fix",0x5b1b4b,0x5b1ac0,unresolved,0,
+icon_enqueue,0x005B1BAA,0x005B1BAF,True,False,"instrumentation inventory, not a fix",0x5b1baa,0x5b1ac0,unresolved,0,
+icon_enqueue,0x005B1BE6,0x005B1BEB,True,False,"instrumentation inventory, not a fix",0x5b1be6,0x5b1ac0,unresolved,0,
+icon_enqueue,0x005B1BFF,0x005B1C04,True,False,"instrumentation inventory, not a fix",0x5b1bff,0x5b1ac0,unresolved,0,
+icon_enqueue,0x005B1C4C,0x005B1C51,True,False,"instrumentation inventory, not a fix",0x5b1c4c,0x5b1ac0,unresolved,0,
+icon_enqueue,0x005B1C84,0x005B1C89,True,False,"instrumentation inventory, not a fix",0x5b1c84,0x5b1ac0,unresolved,0,
+icon_enqueue,0x005B1DA9,0x005B1DAE,True,False,"instrumentation inventory, not a fix",0x5b1da9,0x5b1cd0,unresolved,0,
+icon_enqueue,0x005B1DBB,0x005B1DC0,True,False,"instrumentation inventory, not a fix",0x5b1dbb,0x5b1cd0,unresolved,0,
+icon_enqueue,0x005B2358,0x005B235D,True,False,"instrumentation inventory, not a fix",0x5b2358,0x5b21f0,unresolved,0,
+icon_enqueue,0x005B4489,0x005B448E,True,False,"instrumentation inventory, not a fix",0x5b4489,0x5b4390,unresolved,0,
+icon_enqueue,0x005B458B,0x005B4590,True,False,"instrumentation inventory, not a fix",0x5b458b,0x5b4390,unresolved,0,
+icon_enqueue,0x005B459D,0x005B45A2,True,False,"instrumentation inventory, not a fix",0x5b459d,0x5b4390,unresolved,0,
+icon_enqueue,0x005B4ACE,0x005B4AD3,True,False,"instrumentation inventory, not a fix",0x5b4ace,0x5b49d0,unresolved,0,
+icon_enqueue,0x005B52D1,0x005B52D6,True,False,"instrumentation inventory, not a fix",0x5b52d1,0x5b51d0,candidate: 2 caller edges,1,TStatusDispMainMenuRight
+icon_enqueue,0x005B8C42,0x005B8C47,True,False,"instrumentation inventory, not a fix",0x5b8c42,0x5b8b90,unresolved,0,
+icon_enqueue,0x005B8C6B,0x005B8C70,True,False,"instrumentation inventory, not a fix",0x5b8c6b,0x5b8b90,unresolved,0,
+icon_enqueue,0x005BA873,0x005BA878,True,False,"instrumentation inventory, not a fix",0x5ba873,0x5ba7f0,unresolved,0,
+icon_enqueue,0x005BA929,0x005BA92E,True,False,"instrumentation inventory, not a fix",0x5ba929,0x5ba7f0,unresolved,0,
+icon_enqueue,0x005BA98B,0x005BA990,True,False,"instrumentation inventory, not a fix",0x5ba98b,0x5ba7f0,unresolved,0,
+icon_enqueue,0x005BED8F,0x005BED94,True,False,"instrumentation inventory, not a fix",0x5bed8f,0x5bec30,unresolved,0,

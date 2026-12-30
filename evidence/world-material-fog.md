@@ -1,0 +1,9 @@
+# World material fog — Track C follow-up
+
+E35 parent 2351ebea. Earlier supplied historical three-frame log has 336 main-target depth-writing SceneC1T1 draws and fixed-function world draws, including a fogged two-stage contract. Do not treat this as current runtime evidence. #93 and #101 remain separate pending fixes.
+
+The common auxiliary geometry transaction did not turn off native fog. Disable D3DRS_FOGENABLE during depth/normal encoding and restore the prior value with all other state. This prevents the native table fog stage from altering the encoded normal/depth channels. Explicit fog in ordinary material shading remains unchanged.
+
+For supported fixed-function diffuse contracts, recognize valid table fog (linear, exp, exp2) with symmetric perspective. Preserve the ordinary base draw and re-shade with direct material AO followed by original fog colour and factor, rather than copying/resolving already fogged scene colour. Keep additive texture term outside the AO multiplier. Use original captured state, existing W-fog capability convention, projection coefficients for Z fog, and explicit shader registers c75–77. Unsupported vertex-only fog or invalid parameters retain the existing fallback. Original nonfog base replacement remains unchanged; no new patch sites or INI options. No expansion of the exact native programmable shader identity gate.
+
+Local ASan/UBSan CPU helper test: 132000 scalar fog/material comparisons across both handedness conventions, W/Z depth, three modes, AO identity and zero-fog visibility; invalid state rejection and colour unpack checks. Exact tested helper/test blob hashes verified. Extended existing depth transaction, fixed contract and live replay fixtures; these updated suites, x86 build and HLSL runtime compilation remain unexecuted here. Windows validation still required. This is a further independently identified defect, not proof of the cause of the user's current screenshot.

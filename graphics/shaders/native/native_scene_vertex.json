@@ -1,0 +1,19 @@
+{
+  "SceneC1T0_vs": "SceneC1T0VS",
+  "SceneC1T1_vs": "SceneC1T1VS",
+  "SceneC1T2_Desert_vs": "SceneDesertVS",
+  "SceneC1T2_vs": "SceneC1T2VS",
+  "SceneC2T0_vs": "SceneC2T0VS",
+  "SceneC2T1_vs": "SceneC1T1VS",
+  "SceneC2T1Add_vs": "SceneC1T1VS",
+  "SceneC2T2_vs": "SceneC2T2VS",
+  "SceneN_vs": "SceneNVS",
+  "SceneNrm_vs": "SceneNrmVS",
+  "SceneT1_vs": "SceneT1VS",
+  "SceneT1N_vs": "SceneT1NVS",
+  "SceneTex0_vs": "SceneC1T0VS",
+  "SceneTex1_vs": "SceneTex1VS",
+  "SceneTex2_vs": "SceneTex2VS",
+  "SceneUserMatCallback_Desert_vs": "SceneDesertCallbackVS",
+  "SceneUserMatCallback_vs": "SceneC1T2VS"
+}

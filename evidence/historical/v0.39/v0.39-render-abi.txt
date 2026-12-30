@@ -1,0 +1,6 @@
+create: stdcall stack cleanup 28 bytes (1 return paths) PASS
+begin: stdcall stack cleanup 4 bytes (1 return paths) PASS
+end: stdcall stack cleanup 4 bytes (1 return paths) PASS
+present: stdcall stack cleanup 20 bytes (1 return paths) PASS
+reset: stdcall stack cleanup 8 bytes (1 return paths) PASS
+release: stdcall stack cleanup 4 bytes (1 return paths) PASS

@@ -1,0 +1,15 @@
+{
+  "SceneC1T0_ps": "SceneC1T0PS",
+  "SceneC1T1_ps": "SceneT1PS",
+  "SceneC1T2_Desert_ps": "SceneTerrainPS",
+  "SceneC1T2_ps": "SceneInvertedPS",
+  "SceneC2T0_ps": "SceneC2T0PS",
+  "SceneC2T1_ps": "SceneT1StrictPS",
+  "SceneC2T1Add_ps": "SceneT1PS",
+  "SceneC2T2_ps": "SceneTerrainPS",
+  "SceneN_ps": "SceneNPS",
+  "SceneT1_ps": "SceneT1PS",
+  "SceneT1N_ps": "SceneT1NPS",
+  "SceneUserMatCallback_Desert_ps": "SceneDesertCallbackPS",
+  "SceneUserMatCallback_ps": "SceneCallbackPS"
+}

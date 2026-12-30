@@ -1,0 +1,33 @@
+va	kind	label	abi_or_type	evidence
+0x004B6220	function	Font_Startup	AL success	0x476F73; FONT.md
+0x004B62E0	function	Font_BindArchive	stack archive; caller cleanup	0x4B62E0-0x4B631B
+0x004B6320	function	Font_Shutdown	unknown	0x4B6320-0x4B63B7
+0x004B65A0	function	Font_ConvertCharacter	stack u16; AX key; caller cleanup	0x4B65A0-0x4B65F6
+0x004B6600	function	FontBoard_Construct	EAX board; EAX result	0x4B6600-0x4B667F
+0x004B66B0	function	FontBoard_UploadBitmap	EAX page; six stack words; RET 0x18	0x4B66B0-0x4B68A2
+0x004B68B0	function	FontBoard_LockPage	ECX board; stack page; RET 4	0x4B68B0-0x4B690C
+0x004B6910	function	FontBoard_UnlockPage	ECX board; stack page; RET 4	0x4B6910-0x4B6952
+0x004B6990	function	FontBoard_Init	ESI board; ECX width; EDX count; stack height	0x4B6990-0x4B6B3E
+0x004B6B40	function	FontBoard_CreateTextures	ESI board; stack count; RET 4	0x4B6B40-0x4B6C63
+0x004B6F10	function	Font_Enqueue	ECX display subobject; ESI list; RET 0x44	0x4B6F10-0x4B6FF4
+0x004B7130	function	Font_DrawAndReset	ECX display subobject; RET	0x4B7130-0x4B7179
+0x004B7180	function	Font_DrawDeferredList	EDI manager; stack filter; cleanup not restated	0x4B7148; 0x4B7180
+0x004B76B0	function	Font_Allocate	EAX manager pointer	0x4B76B0-0x4B771F
+0x004B7720	function	Font_Construct	two stack words; RET 8	0x4B7720-0x4B77FA
+0x004B7CB0	function	Font_UnlockDirtyPages	stack manager pointer; RET 4	0x4B7CB0-0x4B7D0B
+0x004B7D10	function	Font_AdvanceGeneration	ECX display subobject; RET	0x4B7D10-0x4B7D1F
+0x004B7D20	function	Font_PreDrawStage	ECX display subobject; RET	0x4B7D20-0x4B7D40
+0x004B7D50	function	Font_DrawStage	tail jump 0x4B7130	0x4B7D50
+0x004B7E90	function	FontSeek_Construct	two stack words; RET 8	0x4B7E90-0x4B7FE4
+0x004B8DC0	function	Font_LookupMetric	BX character key; EAX index; DL metric	0x4B8DC0-0x4B8E3A
+0x004B8E50	function	Font_SeekCache	EAX manager; key/mode stack; RET 8	0x4B8E50-0x4B8FC1
+0x004B8FD0	function	Font_PopulateCache	ESI manager; key/slot/mode stack; RET 12	0x4B8FD0-0x4B912B
+0x004B9130	function	Font_BindBitmapMetrics	ESI archive; AL success	0x4B9130-0x4B9194
+0x004BA410	function	Font_LayoutMetricLookup	BX key; EAX index; DL metric	0x4BA410-0x4BA49D
+0x004BA4A0	function	Font_BindLayoutMetrics	ESI archive; AL success	0x4BA4A0-0x4BA508
+0x00D5D0A8	global	FontManagerPointer	pointer	0x4B623B
+0x00D5D09C	global	FontConversionPointer	pointer	0x4B630A
+0x00D5D0A0	global	FontConversionCount	u32	0x4B630F
+0x00D51390	global	FontBitmapPointer	pointer	0x4B9150
+0x00D5138C	global	FontMetricPointer	pointer	0x4B9166
+0x00D51388	global	FontMetricCount	u32	0x4B9179

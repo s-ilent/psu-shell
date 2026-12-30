@@ -1,0 +1,4 @@
+site	target	kind	context
+0x004AECCF	0x0071CB40	CALL	TYPDSystem select list/index
+0x0071EBDD	0x00720060	CALL	Native texture record binding
+0x007CA35C	0x007CA2F0	CALL	Recursive attachment eligibility in effect draw dispatch

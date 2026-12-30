@@ -1,0 +1,56 @@
+class	vtable	offset	target	role
+TWindowSelectSirent	0x008B85F4	0x08	0x0057DD10	text
+TWindowSelectSirent	0x008B85F4	0x10	0x0057DF30	graphics
+TWindowSelectSirent	0x008B85F4	0x54	0x0057D790	position
+TWindowSelectSirent	0x008B85F4	0xF8	0x0057D840	row selection
+TWindowCursor	0x008B733C	0x10	0x00574F50	independent graphics
+TStatusDispItem	0x008BDCFC	0x04	0x005B3CC0	update
+TStatusDispItem	0x008BDCFC	0x08	0x005AEB70	text dispatcher
+TStatusDispItem	0x008BDCFC	0x10	0x005AEB80	graphics dispatcher
+TStatusDispItem	0x008BDCFC	0x154	0x005B3020	specialized text
+TStatusDispItem	0x008BDCFC	0x158	0x005B3320	specialized graphics, including rating strip
+TStatusDispEquip	0x008BDB54	0x04	0x005B3CC0	update
+TStatusDispEquip	0x008BDB54	0x08	0x005AEB70	text dispatcher
+TStatusDispEquip	0x008BDB54	0x10	0x005AEB80	graphics dispatcher
+TStatusDispEquip	0x008BDB54	0x154	0x005B0CC0	specialized text
+TStatusDispEquip	0x008BDB54	0x158	0x005B0EE0	specialized graphics, including rating strip
+TRadarMapMainMenu	0x008C2CB8	0x08	0x005D3B30	append icons and text
+TRadarMapFrame	0x008BB904	0x04	0x0059E190	update
+TWindowNumber	0x008BABF4	0x10	0x00595CB0	draw
+TWindowSelectSirent	0x008B85F4	0x04	0x0057DC10	layout update
+TWindowSelectSirent	0x008B85F4	0xC0	0x0057DC40	cursor visibility and animation
+TWindowSelectSirent	0x008B85F4	0xE0	0x0057E0D0	row lookup
+TWindowSelectSirent	0x008B85F4	0x100	0x0057E180	recompute layout
+TWindowSelectSirent	0x008B85F4	0x148	0x0057E310	previous row
+TWindowSelectSirent	0x008B85F4	0x14C	0x0057E4C0	next row
+TWindowSelectSirent	0x008B85F4	0x158	0x0057E650	confirm
+TWindowSelectSirent	0x008B85F4	0x15C	0x005800F0	cancel
+TWindowSelectSirent	0x008B85F4	0x16C	0x0057E100	first active row
+TCamera	0x008ACB94	0x00	0x004885B0	destructor
+TCameraCore	0x008ACB9C	0x00	0x00489AC0	destructor
+TQuestUnitTelop	0x008E8388	0x00	0x00648390	deleting destructor
+TQuestUnitTelop	0x008E8388	0x10	0x00648410	title and underline draw
+TRadarMap	0x008BB5EC	0x00	0x0059D570	scalar deleting destructor
+TRadarMapFrame	0x008BB904	0x00	0x0059DFF0	scalar deleting destructor
+CProject@CSD@Chao	0x008AD2B8	0x00	0x004933D0	scalar deleting destructor
+TStatusDispAbility	0x008BD52C	0x04	0x005B3CC0	common status update
+TStatusDispAbility	0x008BD52C	0x08	0x005AEB70	common status text dispatch
+TStatusDispAbility	0x008BD52C	0x10	0x005AEB80	common status graphics dispatch
+TStatusDispAbility	0x008BD52C	0x154	0x005AFC10	specialized text
+TStatusDispAbility	0x008BD52C	0x158	0x005AFED0	specialized graphics
+TStatusDispMainMenuRight	0x008BD9DC	0x04	0x005B3CC0	common status update
+TStatusDispMainMenuRight	0x008BD9DC	0x08	0x005AEB70	common status text dispatch
+TStatusDispMainMenuRight	0x008BD9DC	0x10	0x005AEB80	common status graphics dispatch
+TStatusDispMainMenuRight	0x008BD9DC	0x154	0x005B28D0	specialized text
+TStatusDispMainMenuRight	0x008BD9DC	0x158	0x005B29E0	specialized graphics
+TWindowCompareItem	0x008BDFFC	0x04	0x005B5EF0	comparison update
+TWindowCompareItem	0x008BDFFC	0x08	0x005B6100	comparison text
+TWindowCompareItem	0x008BDFFC	0x10	0x00573780	common CSD graphics
+TWindowCompareItem	0x008BDFFC	0x54	0x00572B20	native position setter
+TStatusDispItem	0x008BDCFC	0x60	0x00563B60	comparison right-edge position getter
+TStatusDispEquip	0x008BDB54	0x60	0x00563B60	comparison right-edge position getter
+TStatusDispJob	0x008BE20C	0x04	0x005B6A90	Job update
+TStatusDispJob	0x008BE20C	0x08	0x005AEB70	common status text dispatch
+TStatusDispJob	0x008BE20C	0x10	0x005AEB80	common status graphics dispatch
+TStatusDispJob	0x008BE20C	0x154	0x005B6DD0	Job text pages
+TStatusDispJob	0x008BE20C	0x158	0x005B78B0	Job graphics pages
